@@ -1,4 +1,899 @@
 Title,Description,ImageURL,URL,SourceURL,PublishedAt,Rank,Category
+Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months,"A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.
+
+The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png,https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html,https://feeds.feedburner.com/TheHackersNews,2026-12-05T05:55:22Z,0,Cybersecurity
+CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation,"The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.
+
+The vulnerabilities are listed below -
+
+
+  CVE-2026-80325 (CVSS score: 9.3)",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png,https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html,https://feeds.feedburner.com/TheHackersNews,2026-12-05T05:51:09Z,6,Cybersecurity
+"In new SEC filing, Nvidia faults its own bosses as Huang probe continues","Explaining why its quarterly report is late, the company pointed to a problem with the &#34;tone at the top.&#34;
+",,https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/,https://techcrunch.com/feed/,2026-12-05T01:29:08Z,5,Tech
+Attackers exploiting an Acronis backup flaw that allows unauthenticated access,"
+		
+					  
+						
+
+
+
+
+A new Acronis flaw signals that the backup system intended to save an organization could also hand attackers a roadmap to its entire infrastructure.
+
+
+
+The cybersecurity company has disclosed an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extensions. Tracked as CVE-2026-87887, the 7.5-rated high-severity flaw is the result of an incorrect authorization weakness that gives unprivileged remote actors access to sensitive information, with no authentication or interaction required.
+
+
+
+Customers are advised to upgrade the plugins or, rather unusually, in some cases downgrade to a previous version.
+
+
+
+Mitigation actions and CISA warning
+
+
+
+“Backup tools are the spare key under the mat,” said Frank Dickson of Dickson Research. “Attackers check the mat first.”
+
+
+
+The Acronis Backup plugins connect cPanel, WHM, and Plesk web-hosting control panels to Acronis Cyber Protect Cloud. They can back up the entire server and restore websites, files, mailboxes, accounts, and databases.
+
+
+
+Versions impacted by CVE-2026-87887 include Acronis Backup plugin for cPanel &amp; WHM (Linux) before build 1.9.3.1031; Acronis Backup plugin for cPanel &amp; WHM (Linux) version 1.9.4; and Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.
+
+
+
+Users of the Acronis Backup extension for Plesk should upgrade their plugin to build 1.8.12-659 as soon as possible. A hotfix is available for Acronis Backup 1.9.3 for cPanel &amp; WHM, but the company is still working on a fix for version 1.9.4. Until one is available, users should downgrade to 1.9.3.
+
+
+
+Acronis also advises checking for unexpected changes to protection plans, and unknown pre/post commands configured in Backup Options. These could be signs of potential compromise.
+
+
+
+The US Cybersecurity and Infrastructure Security Agency (CISA) has added the vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog and ordered agencies in the Federal Civilian Executive Branch (FCEB), which deliver public services and manage critical federal infrastructure, to secure their systems within two weeks. The agency also urged all organizations, not just those it governs, to adopt risk-based vulnerability management and prioritize remediation of vulnerabilities in the KEV Catalog.
+
+
+
+“This type of vulnerability is a frequent attack vector for malicious cyber actors,” CISA cautioned.
+
+
+
+Backups know where everything is
+
+
+
+A ‘read-only’ flaw in a backup tool is not a small thing, Dickson noted. “A backup tool knows where everything is, because its whole job is to copy everything.”
+
+
+
+Backup plugins have access to database credentials, site configuration files, mail, and possibly the connection to the cloud backup account. Naturally, attackers want access to all of that data, as well as the ability to thwart its recovery after a ransomware attack, he pointed out. And they’re largely successful, he said, citing Veeam’s 2024 ransomware research which found that attackers went after backup repositories in 96% of attacks and got to them in 76%.
+
+
+
+Erik Avakian, technical counselor at Infotech, agreed. “If we think of it from the attacker’s perspective, particularly when it comes to ransomware attacks, one of the primary goals is to remove the organization’s ability to be able to recover,” he said.
+
+
+
+The less capable an organization is of recovering on its own, the more leverage an attacker has, so attackers have been deliberately targeting backup infrastructure for years, he explained, but many organizations still look at backups strictly from a recovery standpoint and not necessarily as an attack surface.
+
+
+
+“We need to be protecting and monitoring those systems just as closely as we do our production systems, particularly nowadays,” Avakian said.
+
+
+
+Attacks leveraging the flaw in CVE-2026-87887 require no login and no user interaction, and the attack is automatable, meaning one script can sweep the internet for exposed servers. cPanel, WHM, and Plesk run on shared hosting, meaning one server may host hundreds of small business websites, their databases, and their mailboxes.
+
+
+
+“Depending on the information they’re able to obtain, it could open the door to a much larger compromise,” Avakian said.
+
+
+
+The paradox of downgrading
+
+
+
+Downgrading to an earlier software version to get a security fix is an unusual ask, but not unheard of, experts note.
+
+
+
+What’s interesting, Avakian pointed out, is that organizations that did the right thing by keeping their software current are now being asked to go back to an earlier, patched version. This goes against the entire idea behind a key premise of cyber hygiene: keeping systems up-to-date.
+
+
+
+From a risk perspective, downgrading software can potentially reintroduce vulnerabilities addressed in a later version. There are also potential compatibility and operational issues to consider. “So that presents a paradox,” Avakian said.
+
+
+
+David Shipley of Beauceron Security agreed that downgrading is “always interesting to see and fairly rare as a move.” The Acronis team was likely rushed to at least roll out a fix for the lower version as they tested whether it could also be a hotfix for the new version.
+
+
+
+So far, he noted, attacks against this flaw have been limited and targeted. But now that it’s in a CVE, AI attackers will likely go looking for it, “so expect activity to skyrocket.”
+
+
+
+“Attacking a backup tool is a huge win for ransomware crews,” he said. “Take that out and the odds of extracting payment skyrocket.”
+
+
+
+Address the vulnerability, and protect for later
+
+
+
+Avakian advised enterprises to follow the vendor’s guidance to make sure their backup and recovery capabilities continue to function as intended. Just as importantly, they should have threat hunting teams look for any indication that the environment may have already been compromised.
+
+
+
+“Simply addressing the vulnerability, while certainly a must, doesn’t address a compromise that may have already taken place,” he cautioned.
+
+
+
+Dickson also advised hosting providers to patch, check the build number, and assume a leak has happened. Then rotate potentially exposed secrets and plugins like database passwords, panel credentials, and backup account tokens, and also ask whether the backup control panel even needs to be reachable from the internet at all.
+
+
+
+Developers with sites living on shared hosting should ask their provider which build of Acronis it runs, he said. If the answer is vague, rotate the database password and any API keys sitting in the site’s configuration files, as those will be in a compromised backup.
+
+
+
+Further, make it a practice to keep one copy of backups offline and immutable, and test to make sure it can be restored before it’s actually required.
+
+
+
+“A backup tool that leaks is not a minor bug. It is a map to everything it protects,” Dickson said.
+",https://www.csoonline.com/wp-content/uploads/2026/12/4257005-0-30761600-1796433905-Acronis-logo-phone.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257005/attackers-exploiting-an-acronis-backup-flaw-that-allows-unauthenticated-access.html,https://www.csoonline.com/feed/,2026-12-05T01:25:06Z,30,Cybersecurity
+OpenAI’s annualized revenue reportedly hovers at $50B,"Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",,https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/,https://techcrunch.com/feed/,2026-12-05T00:14:47Z,5,Tech
+YouTube is cutting off AI music from subscription revenue,"YouTube isn&#39;t banning AI music, but it is taking a step down that path.",https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg,https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/,http://www.engadget.com/rss-full.xml,2026-12-04T23:38:51Z,5,Tech
+Chamberlain is giving itself a permanent license to your data and may use it to train AI,"Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it&#39;s overhauling its Terms of Service to […]",,https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license,https://www.theverge.com/rss/index.xml,2026-12-04T23:32:35Z,5,Tech
+TSMC breaks ground on fifth Arizona chipmaking plant,"Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",,https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm,https://www.theverge.com/rss/index.xml,2026-12-04T22:57:28Z,6,Tech
+Drugs aren’t good for everyone,"You know, I had been hoping that someone else would write this, but it&#39;s been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. […]",,https://www.theverge.com/tldr/1050779/dare-for-adults,https://www.theverge.com/rss/index.xml,2026-12-04T22:57:14Z,0,Tech
+"California to chatbot-weary customers: Starting in 2027, you can demand a human agent",Large companies must offer a real person within 15 minutes or schedule a call.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg,https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/,https://arstechnica.com/feed/,2026-12-04T22:52:03Z,0,Tech
+"DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems","Anduril, Raft, and Snowflake will develop software prototypes to link the Space Force’s fragmented ground architecture.",,https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/,https://www.defenseone.com/rss/all/,2026-12-04T22:36:52Z,0,Defense
+Yo is back to remind us of a time when the internet was fun,"Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",,https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/,https://techcrunch.com/feed/,2026-12-04T22:22:13Z,0,Tech
+Paramount sued for allegedly failing to protect employees from a data breach,A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company&#39;s employee data.,https://www.engadget.com/img/gallery/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/l-intro-1796422454.jpg,https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/,http://www.engadget.com/rss-full.xml,2026-12-04T22:16:37Z,5,Tech
+"Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",LA used 100+ people and 2 helicopters in search for man.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg,https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/,https://arstechnica.com/feed/,2026-12-04T22:14:15Z,0,Tech
+TSMC adds $100B to Arizona factory because everyone is thirsty for chips,You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.,,https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/,https://techcrunch.com/feed/,2026-12-04T22:07:35Z,0,Tech
+G.SKILL website hacked to distribute malware in software downloads,"The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",,https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/,https://www.bleepingcomputer.com/feed/,2026-12-04T21:56:42Z,6,Cybersecurity
+Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook,"Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney&#39;s Office for the Southern District of Texas. The wheel Garcia stole was from NASA&#39;s Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",,https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook,https://www.theverge.com/rss/index.xml,2026-12-04T21:42:36Z,0,Tech
+JetBrains TeamCity flaw exploited in the wild to steal dev credentials,"
+		
+					  
+						
+
+
+
+
+A critical authentication bypass in the popular JetBrains TeamCity CI/CD server is being exploited in the wild, with attackers able to intercept development credentials and access tokens passed to build agents during workflows. The flaw started being exploited within a day of public disclosure, highlighting the shrinking patch windows enterprises face in the age of AI-assisted patch analysis and exploit development.
+
+
+
+The flaw, tracked as CVE-2026-136858, allows an unauthenticated attacker who can reach a TeamCity server over HTTP or HTTPS to pose as an existing authorized build agent without a user account. In addition to capturing credentials and other secrets the impersonated build agents receives from the server, attackers can use their access to falsify build results and publish tampered artifacts that other workflows could later execute.
+
+
+
+Security firm watchTowr, which operates a global network of honeypots, captured exploitation attempts Thursday, less than a day after JetBrains released patches for the vulnerability. The attackers observed so far are simply guessing the ID numbers of long-running build agents, which typically start at 1 and count upward.
+
+
+
+“If we’d told security teams 10 years ago that we’d be measuring how many minutes or hours it takes after disclosure for exploitation to be observed, especially for ‘celebrity’ or ‘attractive’ vulnerabilities affecting edge devices and internet-facing software, they would have laughed,” Jake Knott, head of threat intelligence at watchTowr, told CSO. “This is the new reality, though.”
+
+
+
+All on-premises versions of TeamCity are affected, JetBrains said in its advisory. The company fixed the flaw in versions 2026.1.7, 2026.2.3, and 2026.3 and released a security patch plugin for servers running versions 2021.2 or later that cannot be immediately upgraded. TeamCity Cloud instances have already been patched server-side.
+
+
+
+TeamCity is an attractive target
+
+
+
+This is the second pre-authentication flaw in TeamCity’s agent functionality exploited in the wild this year. The first, CVE-2026-63077, was a critical RCE flaw in the agent polling protocol that JetBrains patched in July. In March 2024, two other TeamCity flaws were mass-exploited within days of disclosure, with attackers creating hundreds of rogue administrator accounts on servers.
+
+
+
+The exploit attempts seen by watchTowr appear to come from a threat actor hunting for high-impact vulnerabilities. The same attacker recently exploited the PHP2Shell flaw against a Palo Alto PAN-OS device in watchTowr’s honeypot network.
+
+
+
+Check servers for compromise
+
+
+
+JetBrains recommends searching teamcity-server.log for entries with the text: of the existing agent, but different authorization token “”. However, only entries that present a non-empty  are suspicious.
+
+
+
+“If you find an entry with a non-empty token, use its timestamp to review the affected agent’s connection history and any builds assigned to it around that time,” the company said. “Verify that the hostname and source IP address match what you expect for that agent. Compare your findings with the build logs, build results, and published artifacts to determine whether the attempt succeeded.”
+
+
+
+As an additional mitigation, organizations could restrict access to the server’s /app/agents/ paths to only the IP addresses they expect legitimate build agents to originate from. If successful exploitation is suspected, any credentials passed to the potentially affected builds should be rotated and the artifacts resulting from those builds should be treated as untrusted and verified.
+",https://www.csoonline.com/wp-content/uploads/2026/07/4203872-0-76252800-1785494803-shutterstock_2580529625.jpg?quality=50&strip=all,https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html,https://www.csoonline.com/feed/,2026-12-04T21:38:13Z,17,Cybersecurity
+10 times Nvidia’s Jensen Huang looked dumb during Senate hearing,Jensen Huang wants to believe Nvidia did nothing wrong.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg,https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/,https://arstechnica.com/feed/,2026-12-04T21:12:07Z,0,Tech
+"OpenAI is restricting its independent evaluators, Apollo Research exec says",OpenAI&#39;s pilot for hosting independent evaluators in its lab is already running into complaints. ,,https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/,https://techcrunch.com/feed/,2026-12-04T21:02:42Z,5,Tech
+India gives global startup investors a clearer tax playbook after Tiger Global setback,Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.,,https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/,https://techcrunch.com/feed/,2026-12-04T20:51:06Z,8,Tech
+"Robo-soldier startup imploding after co-founder firing, missed payrolls",Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”,https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg,https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/,https://arstechnica.com/feed/,2026-12-04T20:37:49Z,3,Tech
+Chrome will stop trusting popular HTTPS certificates in March,Google is suddenly hitting the gas on post-quantum HTTPS.,https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg,https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/,https://arstechnica.com/feed/,2026-12-04T20:09:20Z,0,Tech
+Ars Live: How to make sure AI benefits society,"Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg,https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/,https://arstechnica.com/feed/,2026-12-04T19:48:39Z,5,Tech
+Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine,The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.,https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg,https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/,https://arstechnica.com/feed/,2026-12-04T19:39:23Z,0,Tech
+The Verge’s 2026 holiday gift guide,"Gift-giving isn&#39;t just about grabbing something solid under a determined spending limit. It&#39;s an expression of love, a way to show someone how well you really know them. That doesn&#39;t mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",,https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026,https://www.theverge.com/rss/index.xml,2026-12-04T19:27:07Z,1,Tech
+Critical JetBrains TeamCity flaw exploited to hijack build agents,Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...],,https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/,https://www.bleepingcomputer.com/feed/,2026-12-04T19:18:19Z,14,Cybersecurity
+Jensen Huang’s testimony has made Nvidia’s mess a lot bigger,Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.,,https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/,https://techcrunch.com/feed/,2026-12-04T18:52:15Z,0,Tech
+Trump is flip-flopping on Jensen Huang — or is he?,"President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang&#39;s two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been &#34;nothing criminal, certainly.&#34; Just one day earlier, Trump told The New York Times that &#34;Republicans should […]",,https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth,https://www.theverge.com/rss/index.xml,2026-12-04T18:45:03Z,5,Tech
+FBI cyber chief urges firms to prep for quantum-resistant encryption,Leatherman said cyberattacks seem to have dipped after a crackdown on a group that breached the bureau earlier this year.,,https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/,https://www.defenseone.com/rss/all/,2026-12-04T18:35:00Z,0,Defense
+Commodore (yes that one) just launched an old-school flip phone and a cellular service plan,"This is the same company behind some of the most iconic, though ancient, PCs of all time.",https://www.engadget.com/img/gallery/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/l-intro-1796408917.jpg,https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/,http://www.engadget.com/rss-full.xml,2026-12-04T18:31:49Z,0,Tech
+The European Space Agency is seeking its own human spaceflight program,&#34;There&#39;s a huge uncertainty for Europe if we want to continue exploring space with humans.&#34;,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg,https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/,https://arstechnica.com/feed/,2026-12-04T18:27:06Z,5,Tech
+Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings,"Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",,https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/,https://www.bleepingcomputer.com/feed/,2026-12-04T18:09:49Z,5,Cybersecurity
+Apple’s latest entry-level AirPods are on sale for just $99 today,"Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 […]",,https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-04T17:53:03Z,6,Tech
+Robot dogs and drones win DARPA's disaster triage challenge,How a university team mixed people and tech to decide who needs treatment fast.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg,https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/,https://arstechnica.com/feed/,2026-12-04T17:37:42Z,0,Tech
+Research roundup: 6 cool science stories we almost missed,"Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg,https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/,https://arstechnica.com/feed/,2026-12-04T17:10:18Z,0,Tech
+"US teens, and only teens, can now opt out of the Instagram algorithm",Meta made the change as part of its multibillion-dollar settlement with state attorneys general.,https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796403829.jpg,https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/,http://www.engadget.com/rss-full.xml,2026-12-04T17:04:48Z,0,Tech
+NYC bans the fastest class of e-bikes,The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.,https://www.engadget.com/img/gallery/nyc-bans-the-fastest-class-of-e-bikes/l-intro-1796402461.jpg,https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/,http://www.engadget.com/rss-full.xml,2026-12-04T16:41:51Z,0,Tech
+Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity,Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg,https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/,https://arstechnica.com/feed/,2026-12-04T16:16:49Z,0,Tech
+Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin,"Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.
+
+The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.
+
+EAGERBEE (",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png,https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T16:16:11Z,5,Cybersecurity
+Sonos adds iPhone home screen widgets to its iOS app,"After adding support for iOS&#39; Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you&#39;ve recently enjoyed with a single tap, while Sonos […]",,https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets,https://www.theverge.com/rss/index.xml,2026-12-04T16:00:12Z,2,Tech
+The director of The Incredibles made a slick sci-fi caper for Netflix,"Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film […]",,https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix,https://www.theverge.com/rss/index.xml,2026-12-04T16:00:00Z,1,Tech
+"In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities","Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.
+The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek.
+",,https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/,https://www.securityweek.com/feed/,2026-12-04T15:13:53Z,7,Cybersecurity
+Jensen Huang’s testimony does not compute,"Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]",,https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute,https://www.theverge.com/rss/index.xml,2026-12-04T15:03:43Z,1,Tech
+The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday,"Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors […]",,https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-04T15:01:58Z,1,Tech
+Vibe hacking: AI lowers the bar for tinkerers and attackers,"AI-assisted &#34;vibe hacking&#34; is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",,https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/,https://www.bleepingcomputer.com/feed/,2026-12-04T15:00:10Z,4,Cybersecurity
+Record-breaking El Niño could wreak havoc well into 2027,The weather pattern could push nearly 50 million more people into food insecurity.,https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg,https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/,https://arstechnica.com/feed/,2026-12-04T14:59:01Z,0,Tech
+Boox Picco just might be the no-frills tiny ereader of my dreams,The Boox Picco is an ereader you really can take anywhere. ,https://www.engadget.com/img/gallery/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/l-intro-1796301914.jpg,https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/,http://www.engadget.com/rss-full.xml,2026-12-04T14:30:00Z,0,Tech
+"No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.,,https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/,https://techcrunch.com/feed/,2026-12-04T14:29:53Z,1,Tech
+Hackers use 820 YouTube videos to spread Roblox-themed malware,"A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",,https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/,https://www.bleepingcomputer.com/feed/,2026-12-04T14:15:23Z,3,Cybersecurity
+Data centers and startups face big changes with new permitting bill,The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.,,https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/,https://techcrunch.com/feed/,2026-12-04T14:14:01Z,3,Tech
+The Kindle is finally a great gadget,"I don&#39;t think I&#39;ve ever described a Kindle as an impressive piece of hardware. Come to think of it, I&#39;m not sure I&#39;ve ever really described a Kindle at all. What is there to say? For so many years, Amazon&#39;s wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) […]",,https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review,https://www.theverge.com/rss/index.xml,2026-12-04T14:00:00Z,2,Tech
+DoorDash systems were hacked using ‘automated AI tools’,"DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. &#34;The user data impacted […]",,https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach,https://www.theverge.com/rss/index.xml,2026-12-04T13:57:34Z,5,Tech
+Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor,"This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.",https://www.engadget.com/img/gallery/samsung-odyssey-g8-6k-review-when-more-pixels-dont-make-for-a-better-gaming-monitor/l-intro-1796316678.jpg,https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/,http://www.engadget.com/rss-full.xml,2026-12-04T13:30:00Z,1,Tech
+Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday,"Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.
+The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek.
+",,https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/,https://www.securityweek.com/feed/,2026-12-04T13:18:36Z,7,Cybersecurity
+OpenEMR healthcare software bugs exploited for credential theft,Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...],,https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/,https://www.bleepingcomputer.com/feed/,2026-12-04T13:05:24Z,6,Cybersecurity
+The biggest obstacle to runaway AI is paying for compute,A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.,,https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/,https://techcrunch.com/feed/,2026-12-04T13:00:00Z,5,Tech
+Valve’s canceled indie showcase has left some developers scrambling,"Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty&#39;s Adventure. He planned to showcase the game during Steam&#39;s February Next Fest event, a virtual festival for titles coming to Valve&#39;s PC game store. &#34;Next Fest has always been the plan for […]",,https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled,https://www.theverge.com/rss/index.xml,2026-12-04T13:00:00Z,0,Tech
+"GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers","A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.
+
+Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png,https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T12:02:04Z,3,Cybersecurity
+Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls,"
+		
+					  
+						
+
+
+
+
+A flaw sitting for over 20 years in the Linux kernel’s Netfilter connection-tracking (Conntrack) subsystem could let remote, unauthenticated attackers bypass firewall rules and reach otherwise inaccessible services.
+
+
+
+The vulnerability, tracked as CVE-2026-139281, stems from an integer truncation error in the handling of fragmented IPv6 packets, causing the kernel’s Conntrack workflow to misidentify the destination of network traffic.
+
+
+
+Red Hat has classified the vulnerability as Critical, assigning it a CVSS score of 9.1 out of 10. The attack requires neither authentication nor user interaction, and Red Hat warns that an attacker can exploit it remotely to bypass stateful firewall protections on affected Red Hat Enterprise Linux systems.
+
+
+
+The underlying problem is a mismatch between how the kernel tracks IPv6 packet headers during fragment reassembly and how it subsequently delivers the reassembled traffic. This can leave firewall rules making decisions about a different network connection from the one that ultimately receives the packet.
+
+
+
+A byte-sized variable is creating a large firewall problem
+
+
+
+The problem lies with a function in the kernel’s IPv6 Netfilter Conntrack reassembly code, which was introduced in a January 2006 update. The “find_prev_fhdr()” function identifies the offset of the Next Header field preceding an IPv6 Fragment header, passing that position through an integer pointer.When an IPv6 packet carries a long chain of extension headers, it pushes the relevant header offset beyond 255 bytes. The eight-bit variable, which the function stores the offset in, cannot handle values that large, causing it to wrap around and point to the wrong location.
+
+
+
+When the kernel reassembles the fragments, it uses this incorrect offset to modify the wrong byte in the IPv6 header chain. This can make Netfilter’s Conntrack subsystem see a different destination from the one the kernel ultimately delivers the packet to. In one example, Conntrack identifies the traffic as UDP headed for port 53, while the payload actually reaches a service listening on UDP port 9999, according to an OSV description.
+
+
+
+The mismatch is significant for firewall configurations that allow or restrict traffic based on Conntrack information. A packet that appears to match an allowed service can consequently reach a different, potentially restricted service.
+
+
+
+A small kernel fix, but a broader patching exercise
+
+
+
+The upstream fix is straightforward. The patch changes the local offset variable in find_prev_fhdr() from u8 (the eight-bit variable) to int, aligning it with the function’s output argument and other offset variables in the same code path. This prevents the offset from wrapping when an extended IPv6 header chain places the relevant field beyond the 255-byte boundary.
+
+
+
+The patch was authored by Jeremy Jean and signed off by Pablo Neira Ayuso. Its commit message also identifies the original Netfilter connection-tracking subsystem as the introducing change, linking the underlying bug to longstanding kernel code.
+
+
+
+Affected Linux kernel ranges begin with 2.6.15, with fixes listed for the 5.10, 5.15, 6.1, 6.6, 6.12, 6.18 and 7.3 kernel series. The corresponding fixed releases are 5.10.275, 5.15.226, 6.1.193, 6.12.119, 6.18.65 and 7.3.6, respectively.
+
+
+
+Debian has also flagged the vulnerability in its Bookworm and Trixie releases, while marking it fixed in its unstable (Sid) and Forky branches with kernel version 7.3.6-1. Canonical, too, marked the flaw as affecting the Linux kernel packages in Ubuntu releases dating back to 16.04 LTS, including 20.04, 22.04, 24.04, and the upcoming 26.04 and 26.10 releases.
+
+
+
+Administrators should monitor their respective distribution security advisories for package-specific fixes. Red Hat’s recommended interim mitigation is to disable IPv6 on systems that do not require it. The vendor cautions that doing so disables all IPv6 connectivity, making it unsuitable for systems that depend on the protocol.
+",https://www.csoonline.com/wp-content/uploads/2026/10/4231109-0-02305500-1791281434-shutterstock_2324952281.jpg?quality=50&strip=all,https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html,https://www.csoonline.com/feed/,2026-12-04T12:01:33Z,11,Cybersecurity
+"Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",Help yourself to prizes by helping us raise money for good causes.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg,https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/,https://arstechnica.com/feed/,2026-12-04T12:00:10Z,6,Tech
+Reframing reality,"AI-generated video isn&#39;t real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that&#39;s not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",,https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat,https://www.theverge.com/rss/index.xml,2026-12-04T12:00:00Z,5,Tech
+DoorDash User Information Compromised in AI-Assisted Attack,"The attackers accessed names, email addresses, phone numbers, and delivery locations.
+The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek.
+",,https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/,https://www.securityweek.com/feed/,2026-12-04T11:50:11Z,4,Cybersecurity
+Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data,"Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user&#39;s computer and the agents&#39; own operating instructions.
+
+The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.
+
+Its",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg,https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T11:36:14Z,2,Cybersecurity
+Acquia Data Breach Puts Customer Credentials at Risk,"The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.
+The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.
+",,https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/,https://www.securityweek.com/feed/,2026-12-04T11:34:01Z,6,Cybersecurity
+Meta opens up WhatsApp group chats to third-party EU message apps,Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.,https://www.engadget.com/img/gallery/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/l-intro-1796383578.jpg,https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/,http://www.engadget.com/rss-full.xml,2026-12-04T11:32:04Z,1,Tech
+Googlebooks now let you remap Caps Lock,"Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the […]",,https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping,https://www.theverge.com/rss/index.xml,2026-12-04T11:02:49Z,6,Tech
+"ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway","On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.
+
+The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg,https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T11:01:47Z,1,Cybersecurity
+JetBrains TeamCity Vulnerability Exploited One Day After Disclosure,"Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.
+The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek.
+",,https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/,https://www.securityweek.com/feed/,2026-12-04T10:51:24Z,10,Cybersecurity
+Hackers now exploiting critical Veeam flaws patched in August,"Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",,https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/,https://www.bleepingcomputer.com/feed/,2026-12-04T10:50:25Z,8,Cybersecurity
+UK Advances Targeted Ransomware Payment Ban,"Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.
+The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.
+",,https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/,https://www.securityweek.com/feed/,2026-12-04T10:42:06Z,7,Cybersecurity
+NVIDIA CEO Jensen Huang reportedly had high-level US security clearance,Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.,https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/l-intro-1796380217.jpg,https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/,http://www.engadget.com/rss-full.xml,2026-12-04T10:31:34Z,0,Tech
+How CSOs can outrun the vulnerability tsunami,"
+		
+					  
+						
+
+
+
+
+The patching backlog is not a new problem for security teams, but it is growing faster than ever. Microsoft’s 2026 Digital Defense Report found nearly 40,000 vulnerabilities were published in the first half of 2026, putting this year on track to roughly double 2025’s total. AI is a major driver behind this, and the same report found it is also compressing parts of the attack chain.
+
+
+
+More flaws and less time to act put a fully patched environment even further out of reach. I’d argue it was never the right goal. With monthly reports running to hundreds of pages, what matters is knowing what to do about each risk today, whether or not a fix is available or practical. AI can help, but only if we use it to find the fastest way to reduce exposure for each vulnerability, rather than to produce another severity ranking.
+
+
+
+What AI has changed
+
+
+
+October’s PHP2Shell vulnerabilities show why relying solely on patching no longer works. Amazon’s threat intelligence team logged an attempt to exploit them four days before PHP released a fix. Five days later, CISA added both to its Known Exploited Vulnerabilities (KEV) catalog, confirming attackers were using them. How many of us spent those first few days figuring out where PHP ran in our environments? Researchers used AI to help uncover these flaws, and you can assume attackers are doing the same.
+
+
+
+Google’s threat intelligence group suspects that bad actors are already using the tech to pick apart patches and disclosures and turn them into exploits faster. The data shows how quickly that can happen. After an AI research agent found a flaw in BeyondTrust’s remote access software, Google saw one group of attackers exploiting it within four days of disclosure and five more within a week.
+
+
+
+Consider what happened with PaperCut, a print management tool widely used in education. Soon after a new vulnerability was disclosed, an attacker used AI tools to develop an exploit, testing it first in a lab and then against a few live targets. That took about four hours. Once the exploit worked, the attacker hit several hundred sites in 26 seconds and compromised 11 of them.
+
+
+
+On our side, AI is turning up more flaws, faster. I believe that’s a positive, since I’d rather know about a weakness before anyone else does. The challenge is that every new disclosure adds to an already overflowing backlog, and few organizations have the headcount to keep up.
+
+
+
+So, the backlog keeps growing as the window to act shrinks, and the teams I talk to are already patching as fast as their maintenance schedules and staffing allow. Since they can’t address everything, they rank by severity and start at the top. But a high score doesn’t capture which issues are actually exploitable in their environment or what to do about the ones they won’t get to this month.
+
+
+
+Why mitigation beats patch panic
+
+
+
+Most vulnerabilities are never exploited. Google’s research found that less than 1% of those disclosed in the first eight months of 2026 are known to have been used in attacks. A critical score on an isolated server can matter less than a medium one on an internet-facing app. CISA’s latest directive reflects this and tells federal agencies to fix the highest-risk issues fast and defer action on lower-risk ones. And for some systems, patching isn’t an option.
+
+
+
+One manufacturer I’ve worked with runs its production workflows on Windows servers stuck on an ancient build, because it’s the only version its process control software supports. With patching off the table, it segmented those servers and added network detection and response built for operational technology, which kept production running. It’s a common situation and mitigation is often the only realistic answer.
+
+
+
+Of course, widely used, well-maintained software is not immune. With PHP2Shell, the PHP project only shipped fixes for versions 8.2 and later, leaving anyone on an older release without a solution. When another PHP vulnerability surfaced days later, the interim guidance was a configuration change. Patching was urgent but mitigation had to carry part of the load.
+
+
+
+The most urgent requirement for each vulnerability is reducing exposure immediately, even if only temporarily. That might mean isolating the system, tightening access controls, monitoring it closely or scheduling the code fix for the next maintenance window. Often it’s a combination, and sometimes the right call is to accept and document the risk. Whatever you choose, decide in advance what would change the plan: a public exploit, a CISA KEV listing, signs of attack or a change that exposes the system to the internet. An accepted risk without a trigger to revisit it is just an ignored one.
+
+
+
+It’s also worth asking whether the system needs to exist at all. AI can comb through usage logs and flag hard-to-patch software that hardly anyone uses, which may be a candidate for retirement. Low usage isn’t the same as low value, though. Disaster recovery and quarter-end processing can sit idle for months and still be essential, and giving an AI agent broad access to logs creates another security problem.
+
+
+
+With the volume of issues, AI can aid efforts significantly by matching each one to the fixes and workarounds available in your environment and how quickly each can be put in place. It can also filter out findings that can’t be exploited where they sit and flag when a trigger is hit. The team sets the rules, and AI applies them.
+
+
+
+Another use is attack path analysis. An LLM can read your network topology, firewall and segmentation rules, SBOM data and similar inputs, then map the routes an attacker could take to reach protected resources and the attacks those resources may be exposed to. Often the most effective mitigation is confirming a system isn’t reachable at all, or tightening rules to limit the blast radius if it is compromised.
+
+
+
+The result is fewer fire drills and less burnout. When a new disclosure lands, there’s already a plan for how to handle it, so the team can stay focused on its existing work.
+
+
+
+Make mitigation the baseline
+
+
+
+Fixing code still matters; it just shouldn’t be the main KPI. Many vulnerability programs focus on reporting the share of critical flaws resolved within 30 days or mean time to remediate. These metrics lead to prioritizing closing tickets rather than looking at whether exposure went down. They also make it hard to break the patch-panic cycle.
+
+
+
+Instead, security teams should track how quickly each exposure was reduced, how many accepted risks have defined triggers and how many systems are isolated or monitored. Policies that set fixed deadlines need the same rethink, so a documented compensating control meets the policy instead of counting as an exception.
+
+
+
+Measuring impact, not just activity, also changes the conversation at the board level. When usage data shows how heavily the business relies on a system that can’t be patched, that’s a funding argument the board will act on.
+",https://www.csoonline.com/wp-content/uploads/2026/10/4242174-0-34629500-1793350972-shutterstock_2710227815.jpg?quality=50&strip=all,https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html,https://www.csoonline.com/feed/,2026-12-04T10:03:03Z,16,Cybersecurity
+Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns,"Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
+
+From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA&#39;s key in the chain, not a",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg,https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T09:56:39Z,5,Cybersecurity
+"Meta faces massive EU fine over Facebook, Instagram scam ads",The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...],,https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/,https://www.bleepingcomputer.com/feed/,2026-12-04T09:44:22Z,0,Cybersecurity
+DoorDash confirms user data was lost in AI-enabled data breach,It&#39;s the latest big organization to lose user data thanks to an AI-enabled hack.,https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg,https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/,http://www.engadget.com/rss-full.xml,2026-12-04T09:20:18Z,5,Tech
+What one political campaign’s inbox says about email security,"
+		
+					  
+						
+
+
+
+
+Cybersecurity threats grow during election season. Political campaigns are particularly vulnerable. One of the main vectors of attack and biggest dangers has been email, because it’s a primary outreach channel that is essentially free to use and read by nearly everyone daily. With the quick pace of campaign messaging and immense output volume, people can be tricked into believing that a campaign email is legitimate.
+
+
+
+To show the extent of this threat, our analysis looked at one campaign for a state-level office over 30 days. Mailbox providers reported 550 messages claiming to come from the campaign’s domain. All 550 failed Domain-based Message Authentication, Reporting and Conformance (DMARC), an email security protocol, and they came from 413 overseas IP addresses.
+
+
+
+A high security door, left wide open
+
+
+
+Because the campaign’s DMARC was in monitor-only mode (p=none), nothing in its policy asked providers to block these messages. Most of the 550s arrived within a few days. Failed authentication from overseas addresses does not prove malicious activity, since misconfiguration or legitimate forwarding can also cause failures, but a burst of this size is a pattern that should lead to further investigation.
+
+
+
+A monitoring-only setting (p=none) does check each message and report failures, but it asks providers to take no action. That is the problem: of the 3,756 campaign domains reviewed as of Aug. 21, only 17.9% enforced DMARC. About 82% either had no DMARC record or were in monitor-only mode, so nothing in their policies asked providers to block failing messages.
+
+
+
+Two things keep the door unlocked: a misunderstanding of how DMARC works and concern that legitimate emails will be blocked by mistake. Nothing sets a clear expectation that campaigns enforce it, so email security stays largely voluntary, with each organization on its own. And it’s not just election efforts that are facing this problem; it happens with enterprises as well.
+
+
+
+Addressing this vulnerability requires clearer expectations for enforcement, set through closer public and private cooperation.  
+
+
+
+DMARC works, if it’s implemented properly
+
+
+
+The tragedy is that the campaign’s DMARC reports showed these failures, yet because it was set to monitor only (p=none), nothing in its policy requested providers to block them. More clearly defined expectations for enforcement, through public/private cooperation, would benefit campaigns and the voting public. Much like seat belts that are left unused, we have the solution; we just need to use it.
+
+
+
+Only 17.9% of all campaigns analyzed were in fact “at enforcement”, in other words, locked down properly. More specifically, across the 3,756 political campaign domains in the analysis, 43.6% had no DMARC record at all. Another 38.4% had implemented DMARC but only to monitor (a setting of p=none, which reports authentication failures and takes no action), while only 17.9% were enforcing. Enforcement means publishing settings to quarantine or reject unverified emails.
+
+
+
+DMARC enforcement was higher among gubernatorial (31.6%) and U.S. Senate candidates’ domains (30.9%) but was lower among U.S. House (21.7%) and state legislature candidates’ domains (13.3%). Democratic and Republican campaign domains both showed low enforcement rates.
+
+
+
+For context, the incomplete enforcement of DMARC extends beyond the political sphere: proper DMARC enforcement is at only 9.09% across the top 10 million domains and 42% among corporate senders, according to our research. Campaign domains are in between, at 17.9%, ahead of the wider internet and well behind business.
+
+
+
+DMARC settings
+
+
+
+Most phishing attempts start with the sender lying about who they are. When was the last time you received a phishing email that states “I’m a criminal impersonating someone you trust, so please do XYZ”?
+
+
+
+That’s what DMARC addresses. Email senders use DMARC to tell receiving mail servers what to do with messages that can’t be verified. There are three actions they can tell recipients to take: none, quarantine or reject. Only Quarantine and Reject ask providers to act on failed messages.
+
+
+
+
+p=none means mailbox providers report the failures but take no action, so failing messages are still delivered. Some providers may still filter messages using their own signals.
+
+
+
+p=quarantine means failing messages are routed to spam or junk instead of the inbox. This is one form of enforcement.
+
+
+
+p=reject means providers are asked to refuse these messages. This is the other form of enforcement.
+
+
+
+
+AI multiplier effect
+
+
+
+AI can impersonate individuals and produce massive volumes of fraudulent emails. AI-driven phishing is three times more effective than traditional phishing, according to a Microsoft report.
+
+
+
+This has made the scale of the challenge larger than ever before.
+
+
+
+DMARC is a unique solution because it uses a zero-trust check on where an email comes from and AI has a hard time fooling it. It doesn’t look at the message content, only whether the sender is authorized to send as the domain it claims to come from, so AI-produced emails that spoof a protected domain are blocked or sent to spam, no matter how true to life they sound. If that email isn’t really from your bank, it doesn’t really matter what it says – it should never make it into your inbox.
+
+
+
+Enterprises and AI agents
+
+
+
+Corporate email senders face some of the same issues as political campaigns in terms of the dangers presented by phishing. DMARC scans show their average enforcement rates are higher than typical campaigns, at around 42%, though there is clearly a long way to go to claim victory.
+
+
+
+More corporate leaders are aware of the issues with phishing and how to address them, and they have more resources than campaigns. Still, most are not enforcing. The reason?
+
+
+
+
+Misunderstanding of the standard. Many think they are done and move on, leaving the “door” open.
+
+
+
+Without the proper approach and solution, locking DMARC down can block good email while letting bad email through. This problem has been solved – pick a highly regarded DMARC vendor and hold them accountable for getting you to enforcement.
+
+
+
+Sloppy configuration can lead to “leaks”. Overly permissive policies allow bad actors to scan for the “holes” and still send fake emails as you.
+
+
+
+
+This is especially urgent because of the proliferation of AI agents. Just as many people cannot identify whether emails are coming from their purported legitimate sources, many systems cannot identify whether agents actually represent who they claim. An unverified agent could cause serious breaches by gaining direct access to customer or company data. By learning from the mistakes we’ve made (and continue to make) in email security, we have an opportunity to get in front of the coming epidemic of fake and malicious AI agents.
+
+
+
+Public/private collaboration
+
+
+
+Industry-wide technical challenges of this magnitude often require government agencies and private industry to work together to find a solution – and hold each other accountable. We did this with seat belts, air travel, credit card transactions, etc. Email has a baseline, with Google, Yahoo and Microsoft requiring DMARC for bulk senders, but only at p=none, so enforcement is still lacking. There is little reason we cannot do this with both email and AI agents. And because this problem affects such a wide range of stakeholders across government and the private sector, coordination is critical.
+
+
+
+In aviation, every airline has its own safety team. But the Federal Aviation Administration is responsible for the whole sky and setting the shared rules. Email security doesn’t currently have an equivalent. The National Institute of Standards and Technology (NIST), the Cybersecurity and Infrastructure Security Agency (CISA), and other agencies are primed to help here, they need the resources and directive. In the meantime, each campaign and each company decides on its own patchwork of inconsistent implementations.
+
+
+
+No single actor can solve this problem. CISA, which connects government and industry, does recommend that campaigns and other election-related organizations configure DMARC, along with SPF and DKIM to protect their email from spoofing and phishing. NIST is another body that has worked with industry on shared technical standards.
+
+
+
+What you can do now
+
+
+
+Even without broad industry coordination, there are steps you can take to protect yourself.
+
+
+
+Check your own domain’s DMARC policy and move from p=none to enforcement. That’s the simplest fix and doesn’t have to take long with the proper technology and vendor.
+
+
+
+Before moving to reject, confirm every legitimate sender is authorized, so that real mail isn’t blocked. For campaigns, there are industry sources where they can check their status.
+
+
+
+Moving forward
+
+
+
+Protecting email is a straightforward and economically inexpensive fix, but most campaigns have not made it. Companies are further along, though many have not taken steps either.
+
+
+
+The current state of email security is the result of this being left to each organization on its own. With AI making impersonation much easier, clearer expectations for enforcement matter more with each election cycle. Standards for email security have historically come from government and industry working together. And that work needs to start before the next vote is taken.
+",https://www.csoonline.com/wp-content/uploads/2026/09/4224923-0-44435800-1790082704-shutterstock_1302585142.jpg?quality=50&strip=all,https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html,https://www.csoonline.com/feed/,2026-12-04T09:00:00Z,19,Cybersecurity
+F5 Bets $700 Million on AI Agent Security With Zenity Deal,"This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.
+The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek.
+",,https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/,https://www.securityweek.com/feed/,2026-12-04T08:54:17Z,1,Cybersecurity
+A former textile factory in Lithuania aims to become Europe’s largest tech campus,"Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania&#39;s burgeoning tech scene is scaling up.",,https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/,https://techcrunch.com/feed/,2026-12-04T08:50:43Z,5,Tech
+Woolworths discloses data breach affecting 14 million Australians,"Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",,https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/,https://www.bleepingcomputer.com/feed/,2026-12-04T08:38:40Z,7,Cybersecurity
+SOAPA modernizes the SOC for the agentic era,"
+		
+					  
+						
+
+
+
+
+Back in 2016, as a principal analyst at the Enterprise Strategy Group, I conducted several qualitative and quantitative research projects on security operations and found some disturbing issues. Chronically short-staffed and burdened by a plethora of dull manual processes, security operations center (SOC) teams had to contend with multiple point tools and a disconnected technology stack glued together through API spaghetti. Security data volume was exploding, leading to tremendous engineering efforts, poor query performance, and extremely high costs. Moreover, organizations were transitioning business operations to the cloud, adding complexities to the security operations morass.
+
+
+
+Something had to change.
+
+
+
+To address these challenges, I came up with a new architectural suggestion: a security operations and analytics platform architecture (SOAPA). I started my SOAPA journey by focusing on the analysts and engineers doing the actual security operations work. How could they collect, move, and process security data once rather than multiple times? How could they overcome onerous tasks such as connecting tools, modifying parsers, and tuning systems? How could they improve analytics within and among various tools? How could they alleviate manual process monotony through automation? In essence, how could SOC staff become more productive and more valuable to their organizations?
+
+
+
+To achieve this, the technology stack would need a bottom-up refresh, starting with security data, moving through software connectivity, up the stack to analytics, and finally to process automation (see the original SOAPA stack infographic, below). Ten years later, each layer is still critical, but technology innovation, especially agentic AI, has had a profound impact on where SOAPA currently stands.
+
+
+
+			
+				
+			
+		Jon Oltsik / CSO
+
+
+
+The common distributed data services layer
+
+
+
+In 2016, the status quo was to move all security data to central SIEM storage. This led to high costs, complex infrastructure of data forwarders and collectors, and poor performance related to complex queries. To address some of these issues, large enterprises were turning to Apache Kafka for messaging queuing, buffering, publish/subscribe services, and data pipelining and routing.
+
+
+
+Based on Kafka success stories, I proposed common distributed data services as part of SOAPA. In this model, the data pipeline does a lot of the underlying work, enabling the data to be distributed rather than centralized. Leaning on my past experience in the storage market, I harkened back to a 1990s concept, hierarchical storage management (HSM). The data could be distributed and tiered based on its criticality. Logs from critical systems could be routed to the SIEM while compliance data could move to lower cost or cold storage.
+
+
+
+All these principles are still relevant 10 years later, but there’s a new name: the distributed security data fabric. Complex and finicky Kafka has been replaced by commercial data pipelining technologies from companies such as Cribl and Abstract Security. These tools execute Kafka functions and normalize and enrich the data while performing stream processing for real-time threat detection. HSM is also a reality as many SIEM platforms can now implement federated queries across SIEM storage as well as cloud-native data lakes from the likes of Snowflake, Databricks, and AWS. Compliance data can be moved to cheap cloud storage such as AWS S3 buckets.
+
+
+
+In 2026, AI agents take full advantage of the SOAPA data services. For example, a triage agent will connect directly with data streaming services to piece together an attack kill chain across EDR, cloud logs, network telemetry, threat intelligence and frameworks (i.e., MITRE ATT&amp;CK) and identity repositories in real-time. Further investigation reasoning may also pull historical data from distributed sources. An agent’s OODA loop (i.e., observe, orient, decide, act) reasoning may include investigating multiple hypotheses, thus gathering and analyzing real-time and historical data within multiple cognitive scenarios. It will then report its findings and work with other agents for tasks such as threat hunting, detection engineering, and remediation.
+
+
+
+The software services and integration layer
+
+
+
+Ten years ago, the state of security operations technology prompted me to ask several key questions. How can disparate tools connect and “talk” to one another more gracefully (i.e., understand each other’s syntax)? How can all security operations tools access and use the same data? It’s true that Kafka was performing some of these functions, but with SOAPA, I wanted to go further.
+
+
+
+Looking down at the data services layer, I proposed that SIEM, EDR, and NDR vendors cooperate on a standard telemetry and instrumentation framework (along the lines of OpenTelemetry), a data schema standard, and API specifications. Combined, these standards could perform traditional middleware functions, such as creating a joint ingestion layer, establishing a common data dictionary, and exposing standardized, machine-readable interfaces.
+
+
+
+In 2026, much of my stretch — and what seemed like unrealistic aspirational goals — have come to fruition. The Open Cybersecurity Schema Framework (OCSF) has become the “lingua franca” of security operations tools, joining existing standards such as STIX/TAXII and MITRE ATT&amp;CK, used for threat intelligence descriptions and mapping. Intelligent pipelines parse, filter, and map raw telemetry into semantic schemas. Common API contract can coordinate microservices, process orchestration, and fulfill various security operations tasks using standard REST/Open APIs. In this way, SOAPA connectivity can go beyond syntax to semantics (i.e., one tool can tell another what it wants it to do).
+
+
+
+From an agentic AI perspective, multiple specialized SOC agents coordinate and communicate activities, findings, and hypotheses over a distributed message bus. Meanwhile, data pipelining and common data schemas make reasoning agents and individual agent actions more accurate, timely, and performant. The modern SOAPA integration layer can also enforce centralized AI agent policy, authentication, and rate-limiting around all API actions.
+
+
+
+The analytics layer
+
+
+
+In 2016, the analytics layer was a function of event correlation, query, and detection rules across disparate tools (SIEM, EDR, NDR, early CDR, etc.). As such, improvement depended on access to data and tools (i.e., the software services and data layers), and process automation (i.e., the security operations platform layer). Therefore, providing seamless connectivity and interoperability between the layers was a key SOAPA objective.
+
+
+
+Aside from improving static rules, alert enrichment, and tools integration, everyone was gaga over UEBA (user and entity behavior analytics) in 2016. Splunk acquired UEBA pioneer Caspida, Elastic grabbed Prelert, and startups like Exabeam and Securonix were pitching UEBA as a SIEM alternative. While UEBA required constant tuning, it introduced machine learning (and AI) into the SOAPA stack. Anomaly detection could be the key signal indicating an attack in progress.
+
+
+
+In SOAPA 2026, things have really advanced. The analytics layer serves as the goal-driven reasoning core for a mesh of specialized AI agents. Analysts no longer wait for something to happen before triaging alerts, investigating kill chains, or threat hunting. Rather, proactive agents monitor SOAPA data, looking for TTPs and then use cognitive reasoning to propose scenarios about what’s happening and whether disparate activities are malicious on their own, combine to equate to a malicious attack, or are just benign actions.
+
+
+
+It should be noted that the SOAPA analytics layer in 2026 requires appropriate guardrails for controlling what agents can and cannot do (i.e., policies, non-human identity monitoring, auditing, etc.). This wasn’t even on the radar 10 years ago.
+
+
+
+The security operations platform layer
+
+
+
+Like UEBA, security orchestration, automation, and response (SOAR) tools were a big deal in 2016. Phantom Cyber was declared the most innovative startup at the RSA Conference; IBM acquired Resilient Systems, and FireEye purchased Invotas.
+
+
+
+Back in 2016, security operations were a series of manual processes and mundane repetitive tasks — enriching alerts, IoC lookups, email parsing, etc. By crafting scripts within SOAR tools, the SOC team could automate these actions, bolstering analyst efficiency and productivity. Given this potential, SOAR and its kissing cousin, incident response platforms (IRPs), were the icing on the cake of the SOAPA stack. As one analyst told me at the time, “Yeah, we have SIEM, EDR, NDR, and lots of other tools, but I spend about 80% of my time using SOAR.”
+
+
+
+In 2026, the SOAPA operations platform layer has evolved from static/brittle scripts to dynamic context-aware orchestration. The platform now automates the workflow on the fly based on the specific context of the threat. In other words, the operations layer now orchestrates goal-oriented agents that dynamically plan investigation steps, call tools via standardized protocols (such as Model Context Protocol and MCP-style tool interfaces), and adapt to investigations, environments, and policy boundaries.
+
+
+
+Because of its dynamic and proactive nature, SOAPA 2026 operations have also become more useful for automating remediation and incident response requirements. This remains a bit of a work-in-progress with enterprises giving agents permission to take low-level actions while requiring a human-in-the-loop for more business-critical decisions. This is where security operations meet AI governance, policy enforcement, and auditing.
+
+
+
+There’s been a lot written about the future of security operations with the analyst role evolving from cognitive engine to agent supervisor. As this change occurs, SOC personnel will truly live in the 2026 version of the operations layer.
+
+
+
+To paraphrase Steve Jobs, “the way to design products is to start with the customer experience and then work backward to the technology.” That was my initial intent with SOAPA in 2016, and this is still true in 2026. With the introduction of agents however, human analysts evolve from cognitive engine to process architects and agent supervisors.
+
+
+
+As part of SOAPA 2026, security operations may include dozens of agents working together on tasks such as alert triage, investigations, threat hunting, and incident response. This will happen in real-time, proactively, and in some cases, actions will move from reactive (i.e., What just happened?) to predictive (i.e., Given all I know about current threats, internal vulnerabilities, and business processes: What type of cyber-attacks should we anticipate?). All the while, SOAPA will continue to underpin agentic security operations, albeit in a somewhat different way than I imagined 10 years ago.
+",https://www.csoonline.com/wp-content/uploads/2026/12/4256534-0-45518100-1796372861-verne-ho-0LAJfSNa-xQ-unsplash.jpg?quality=50&strip=all,https://www.csoonline.com/article/4256534/soapa-modernizes-the-soc-for-the-agentic-era.html,https://www.csoonline.com/feed/,2026-12-04T08:27:42Z,15,Cybersecurity
+Another Acronis Backup Plugin Zero-Day Exploited in Attacks,"A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.
+The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/,https://www.securityweek.com/feed/,2026-12-04T08:02:45Z,12,Cybersecurity
+Hackers exploit new Acronis Backup vulnerability in the wild,"Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",,https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-04T07:37:14Z,6,Cybersecurity
+New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets,"An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.
+
+The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.
+
+Zimbra released version 10.1.22 the same day, but the",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png,https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T07:26:58Z,6,Cybersecurity
+"U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs","The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
+
+As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png,https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T07:08:57Z,3,Cybersecurity
+Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign,"The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg,https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html,https://feeds.feedburner.com/TheHackersNews,2026-12-04T04:19:14Z,8,Cybersecurity
+Microsoft 365 attackers are bypassing password resets by registering their own rogue devices,"
+		
+					  
+						
+
+
+
+
+A new phishing campaign targeting Microsoft 365 is giving attackers something more valuable than stolen passwords: Persistent access that can survive a reset.
+
+
+
+Researchers at managed detection and response (MDR) company Huntress have identified an active device code phishing campaign that registered hundreds of rogue devices in Microsoft 365 environments.
+
+
+
+The team surfaced more than 450 such devices in Microsoft Entra ID across 305 organizations. Attackers registered devices to 326 different identities.
+
+
+
+Alarmingly, password resets alone do not remove their access; rogue devices must be manually deleted from Entra ID. Otherwise, attackers are able to maintain persistent access through single sign-on (SSO).
+
+
+
+The ongoing campaign began in November, and the target seems to be data theft from OneDrive, SharePoint, and Exchange, the researchers explained.
+
+
+
+“This device code campaign is super sneaky,” said Frank Dickson of Dickson Research. “The attacker gets in with the victim’s blessing and establishes persistence after a password reset.”
+
+
+
+However, the attacker “does leave fingerprints that are easy to find.”
+
+
+
+How this campaign works
+
+
+
+In this campaign, attackers trick victims into approving a sign-in code on a legitimate Microsoft authentication page, the Huntress researchers explained. They then obtain access and session tokens that they immediately use to register a rogue Windows device in the victim’s Microsoft Entra ID environment.
+
+
+
+A device registered to a compromised account gets a Primary Refresh Token (PRT), a long-lived credential that signs a user into Microsoft 365 apps without prompting again. “That token came from the phished session,” Dickson explained. “The password never entered into it.”
+
+
+
+Thus, changing the password leaves the token working, and it can even satisfy Conditional Access rules that require a registered device.
+
+
+
+The threat actors appear to use a public toolkit, ROADtools, to register devices in Entra ID environments, Huntress explained. ROADtools is a popular open-source framework for analyzing and interacting with Microsoft Entra ID that was initially designed for defenders.
+
+
+
+Once inside a compromised environment, attackers usually log into Azure Active Directory and Microsoft Office, then pivot to resources like OneDrive, SharePoint, or Exchange.
+
+
+
+“That is everything a business email compromise needs: The mailbox, the files, and a trusted identity to send from,” Dickson said.
+
+
+
+This could give them the ability to access sensitive emails and other documents, exfiltrate data, impersonate employees, and move even further into an organization’s environment.
+
+
+
+Why device code phishing is still so effective
+
+
+
+Device code phishing attacks are not new, Dickson emphasized. In February 2025, for instance, Microsoft documented a suspected Russia-aligned group phishing device codes and then registering devices to obtain PRTs. And in April 2026, Redmond described a phishing-as-a-service (PHaaS) kit that generates the code the moment the victim clicks, defeating the 15-minute expiration that used to limit such lures.
+
+
+
+“Nation-state tradecraft is now available for rent,” he noted.
+
+
+
+Device code phishing works because the victim never visits a fake site or types a password into a fake form, and personally approves the MFA prompt, Dickson said. The most dangerous part of this campaign is that the standard first move in incident response, resetting the password, does not end it. “Changing the locks does not help when the burglar installed his own door.”
+
+
+
+Nothing is broken into, he pointed out. The device code flow exists so smart TVs and printers, which lack a keyboard, can sign in. The attacker starts a legitimate sign-in, then tricks the victim into entering the sign-in approval code on a genuine Microsoft page. The victim does the authenticating. The attacker collects the token. “It is a clever implementation of a social engineering attack,” he said.
+
+
+
+Threat actors disguise the approval request as a routine business activity, such as accessing a document or joining a meeting, explained Ahmad Jowhar, senior research analyst at Infotech. “This makes the attack difficult to recognize and highlights how traditional MFA can be bypassed through social engineering.”
+
+
+
+What security teams should do now
+
+
+
+Enterprises who discover rogue devices should immediately delete them from Entra ID, revoke the users’ sessions, and reset their credentials, the Huntress researchers advised. Users, meanwhile, should only enter device codes when they begin the sign-in process themselves, or know for sure that it was initiated by a trusted party.
+
+
+
+Security teams should search both interactive and non-interactive Entra sign-in logs for suspicious device code authentications, the researchers emphasized. Also, audit for any suspicious inbox rules, as well as a compromised identity’s registered devices and MFA methods. Any unrecognized ones should be promptly removed.
+
+
+
+Adopting an identity-first security approach is important, Infotech’s Jowhar added. This means restricting or disabling device code authentication through Microsoft Entra Conditional Access policies wherever it is not operationally required. Enterprises should also implement phishing-resistant MFA, such as the use of FIDO2 security keys or passkeys, strengthen device registration controls, and monitor for suspicious sign-ins and unauthorized devices.
+
+
+
+Incident response procedures should also be considered, and must account for compromised tokens and persistent sessions, Jowhar advised. Active sessions and refresh tokens should be revoked, rogue device registrations removed, and potentially compromised accounts and applications reviewed.
+
+
+
+Employee awareness training is also critical, and enterprises need to treat identity as a security perimeter and continuously validate the users, devices, and authentication sessions accessing corporate resources, he said.
+
+
+
+Dickson agreed that security teams should turn off device code sign-ins for every user who does not need them. “In reality,” he said, “most users do not.”
+
+
+
+Organizations with Entra ID P1 licensing or above can block device code sign-ins with Conditional Access and require managed, compliant devices to authenticate, not only registered ones, he added. Companies should limit who can register devices, cap how many each user can add, and require MFA to register one.
+
+
+
+But the cleanup of a compromise is more than just “delete the device,” he emphasized. While a necessary step, it is only the start. Remove the device, kill the user’s sessions, then change the password. After that, look for anything else the attacker planted, such as a new MFA method or an inbox rule.
+
+
+
+He complimented Huntress on its overview of the attack: the researchers published the naming pattern, the infrastructure, and the exact log sequence that defenders can monitor for. They were also candid about the fact that they were not yet able to tie the activity to a named actor.
+
+
+
+Ultimately, Dickson noted, in Microsoft 365, “the password is no longer the key, the device is. Find the rogue device, delete it, and then reset everything else.”
+",https://www.csoonline.com/wp-content/uploads/2025/08/4031659-0-39105500-1754550139-shutterstock_2365286613.jpg?quality=50&strip=all,https://www.csoonline.com/article/4256610/microsoft-365-attackers-are-bypassing-password-resets-by-registering-their-own-rogue-devices.html,https://www.csoonline.com/feed/,2026-12-04T03:04:44Z,11,Cybersecurity
 DoorDash discloses data breach caused by AI-powered cyberattack,DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&#39;s systems and steal customer information. [...],,https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/,https://www.bleepingcomputer.com/feed/,2026-12-04T01:08:48Z,10,Cybersecurity
 T. Rowe Price raises $880M for late-stage startups,"T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",,https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/,https://techcrunch.com/feed/,2026-12-04T00:38:56Z,8,Tech
 Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate,"Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",,https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/,https://techcrunch.com/feed/,2026-12-04T00:35:52Z,5,Tech
@@ -14,6 +909,7 @@ Killed by a cheesesteak: Man dies from mysterious tick-linked allergy,Researcher
 "Vibe-coding startups look to advertising for growth, but spam risks loom",Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.,,https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/,https://techcrunch.com/feed/,2026-12-03T22:22:38Z,8,Tech
 Fake Meta Ads Manager apps in App Store stole Facebook accounts,Apple has removed 19 fake ad management apps from the App Store that impersonated Meta&#39;s Ad Manager to steal access to Facebook accounts. [...],,https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/,https://www.bleepingcomputer.com/feed/,2026-12-03T22:14:03Z,0,Cybersecurity
 US banks are sharing Social Security numbers with advertising giants Reddit and X,One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.,,https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/,https://techcrunch.com/feed/,2026-12-03T22:10:01Z,1,Tech
+Nvidia CEO says he never reported affair that raised Chinese spying concerns,"Senators grilled Jensen Huang Thursday, asking why a Chinese businesswoman’s close access to him hadn’t raised alarms. He claimed officials never warned him she might have ties to Chinese intelligence.",,https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/,https://www.defenseone.com/rss/all/,2026-12-03T22:06:00Z,1,Defense
 Dune 3 is getting an IMAX projector-shaped popcorn bucket,If only the real ones were this easy to make.,https://www.engadget.com/img/gallery/dune-3-is-getting-its-own-imax-projector-shaped-popcorn-bucket/l-intro-1796334430.jpg,https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/,http://www.engadget.com/rss-full.xml,2026-12-03T21:58:26Z,0,Tech
 Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’,"Tesla and SpaceX aren&#39;t close to reaching a deal to merge, Tesla board chair Robin Denholm said.",,https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/,https://techcrunch.com/feed/,2026-12-03T21:58:21Z,5,Tech
 9 big moments from Jensen Huang’s hearing,"Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]",,https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments,https://www.theverge.com/rss/index.xml,2026-12-03T21:47:18Z,5,Tech
