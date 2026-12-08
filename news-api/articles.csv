@@ -1,7 +1,1294 @@
 Title,Description,ImageURL,URL,SourceURL,PublishedAt,Rank,Category
+Instagram will alert parents when teens interact with likely sextortion scammers,"Instagram already warns teen users when they&#39;re interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too. The alerts are designed to let parents know what&#39;s happened, provide support resources, and help teens learn to recognize the signs of potential scammers. New parent alerts will now be sent […]",,https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts,https://www.theverge.com/rss/index.xml,2026-12-08T12:00:00Z,1,Tech
+Laptops in 2026 are all about the haves and the have-nots,"It&#39;s been a weird year for laptops. On one hand, there&#39;s incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we&#39;ve seen before. On the other hand, RAMageddon has devastated the personal computing space with steeply raised costs - asking people to pay more for less, […]",,https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia,https://www.theverge.com/rss/index.xml,2026-12-08T12:00:00Z,5,Tech
+Meta will alert parents if their teens interact with an Instagram account tied to sextortion scams,Sextortion has been cited in lawsuits against the company.,https://www.engadget.com/img/gallery/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/l-intro-1796685892.jpg,https://www.engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/,http://www.engadget.com/rss-full.xml,2026-12-08T12:00:00Z,5,Tech
+Cybersecurity M&A Roundup: 31 Deals Announced in November 2026,"CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.
+The post Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.
+",,https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/,https://www.securityweek.com/feed/,2026-12-08T11:53:13Z,2,Cybersecurity
+New York Times sues Elon Musk’s SpaceX over Grok copyright infringement,"The New York Times is suing Elon Musk&#39;s SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or &#34;closely […]",,https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright,https://www.theverge.com/rss/index.xml,2026-12-08T11:35:34Z,5,Tech
+CISA orders feds to mitigate exploited Exchange flaw by Thursday,The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...],,https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/,https://www.bleepingcomputer.com/feed/,2026-12-08T11:35:20Z,5,Cybersecurity
+Why the HashiCorp breach is more dangerous than a source-code compromise,"
+		
+					  
+						
+
+
+
+
+Attackers have compromised two automated accounts belonging to HashiCorp and used them to steal credentials from the company’s software development and release infrastructure, potentially putting users of Terraform, Vault, and other products at risk.
+
+
+
+The attackers used the accounts to push malicious branches containing credential-stealing GitHub Actions workflows and Go tests to 12 HashiCorp repositories, according to application security firm Aikido Security.
+
+
+
+“These credentials are what an actor needs to build, sign and publish a release,” Aikido researchers explained in a blog post. “Until HashiCorp confirms that exposed credentials have been rotated and the compromise remediated, hold off on new releases of affected projects.”
+
+
+
+The compromised repositories included those for HashiCorp Vault, Packer, the developer portal, and Terraform providers for AWS, Google Cloud, and Microsoft Azure. Aikido also found evidence suggesting that the HCP Terraform provider was affected.
+
+
+
+The researchers added that Aikido did not find any malicious code in any default or release branch, published release, or production deployment of HashiCorp’s developer website at the time of its investigation. The theft, however, leaves future releases potentially exposed.
+
+
+
+HashiCorp acknowledged suspicious activity involving its continuous integration (CI) systems on December 5 and said it was investigating potential unauthorized access to credentials used in its build, signing, and distribution processes. The company has restricted new software releases as a precaution while it investigates and rotates potentially affected credentials.
+
+
+
+“Temporarily avoid automated upgrades of Terraform, providers, and other HashiCorp software while we complete our investigation and rotate potentially affected signing credentials,” the company advised.
+
+
+
+Compromised bots became exfiltration agents
+
+
+
+According to Aikido, the attackers used two HashiCorp bot accounts, “hc-github-team-secure-vault-core” and “hashibot-web,” to push temporary branches to the said repositories.
+
+
+
+The branches contained GitHub Actions workflows and Go test files designed to harvest secrets and cloud identity tokens available to the repositories’ CI/CD environments. The malicious workflows were posing as routine development tasks, with names such as “docs-check” and “docs-link-check,” and were configured to execute when their respective branches were pushed.
+
+
+
+Where the workflows could not access the desired credentials, the attackers opened pull requests containing malicious Go tests to trigger the repositories’ own testing pipelines.
+
+
+
+Aikido found proof of credentials leaving the CI/CD environments of at least six repositories. The stolen information included AWS and Azure cloud credentials, GitHub tokens, Artifactory publishing credentials, a Terraform Registry synchronization token, and credentials for Signore, HashiCorp’s internal signing service.
+
+
+
+The attackers also obtained a Vercel API token and associated credentials from the developer portal repository. These could potentially allow them to redeploy HashiCorp’s developer website, which hosts download links and installation instructions for its products.
+
+
+
+Most of the malicious branches were subsequently deleted, and the associated pull requests were closed within minutes. Aikido also found instances where stolen credentials were exposed through AI job logs, including values encoded in hexadecimal to evade GitHub’s automatic secret masking.
+
+
+
+Stolen signing keys put future releases at risk
+
+
+
+Terraform verifies provider signatures and checksums during installation. However, the theft of release-signing credentials means an attacker could potentially sign a malicious release with credentials that would otherwise be trusted by users.
+
+
+
+The stolen Artifactory and Terraform Registry tokens could also help an attacker publish malicious build artifacts and distribute compromised provider releases through established channels.
+
+
+
+Aikido warned that the signing credentials alone should no longer be considered sufficient proof of authenticity for new releases until rotation is confirmed. Existing Terraform lock files, meanwhile, retain checksums for previously selected provider versions and can help protect users against unintended changes.
+
+
+
+The researchers recommended that users pin exact versions of affected Terraform providers, Vault, and Consul, retain their “.terraform.lock.hcl” files, and temporarily suspend automatic upgrades.
+
+
+
+“Hold off on new releases and do not copy install commands from a web page without checking them against another source,” the researchers warned, adding “Check published checksums before installing HashiCorp packages and only use packages published prior to 5 December.”
+",https://www.csoonline.com/wp-content/uploads/2025/11/4090967-0-54735900-1763379719-Overlay-dashboard-or-trader-with-stress-headache-or-burnout-from-trading-data-bad-investment-or-stocks.-Anxiety-debt-or-frustrated-man-with-digital-ui-or-ux-on-financial-loss-on-screen-at-night.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257890/why-the-hashicorp-breach-is-more-dangerous-than-a-source-code-compromise.html,https://www.csoonline.com/feed/,2026-12-08T11:15:26Z,8,Cybersecurity
+Move other lithium-ion. Thermal batteries are heating up.,EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.,,https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/,https://techcrunch.com/feed/,2026-12-08T11:00:00Z,0,Tech
+"Inco AI wants to speed up AI inference using, you guessed it, AI agents","Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it&#39;s betting that its hard-earned engineering know-how will keep it ahead.",,https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/,https://techcrunch.com/feed/,2026-12-08T11:00:00Z,8,Tech
+South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack,"LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.
+The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek.
+",,https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/,https://www.securityweek.com/feed/,2026-12-08T10:50:20Z,4,Cybersecurity
+"Researcher Earns $75,000 for Google.com Vulnerability","A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.
+The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek.
+",,https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/,https://www.securityweek.com/feed/,2026-12-08T10:40:24Z,4,Cybersecurity
+Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft,"Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.
+The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek.
+",,https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/,https://www.securityweek.com/feed/,2026-12-08T10:30:19Z,5,Cybersecurity
+Australia Post discloses data breach affecting 5 million customers,"Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",,https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/,https://www.bleepingcomputer.com/feed/,2026-12-08T09:57:06Z,7,Cybersecurity
+Your AI assistant can respect permissions — and still reveal too much,"
+		
+					  
+						
+
+
+
+
+My first seven months at Microsoft were spent managing the headcount forecast for Xandr. I have a different perspective on the typical question a budget owner might ask an AI assistant today, like, “Why did our payroll increase this month?” For a small team, the AI assistant can accurately provide the answer and even reveal a colleague’s salary. It can do so while using only files that have the appropriate permissions.
+
+
+
+This is a different perspective on what I would ask a security team to demonstrate before rollout of the assistant in Finance and HR. Show me how it can explain to the budget owner the reason for the payroll change. Then show me how it explains that same change to the operations manager scheduling the work. They both have a valid question. The business decision is who needs how much of the answer before the pilot.
+
+
+
+A payroll total can become a personal detail
+
+
+
+Let’s imagine a division. Managers in this division get monthly reports on the base pay total by team. This helps them manage budgets. They also get a staffing update so they know which teams are open to more work. No individual salaries are included in these reports. A manager is getting ready for an operating review. They ask the assistant, “What is the reason for the increase in spending on the service desk?”
+
+
+
+Imagine the base pay total for the team in the month is $40k. Now it is $48k. One person joined on the 1st of the month. The rest worked the entire month at the same rate. The AI assistant can determine that the reason for the $8k increase is due to the new hire. Now the assistant includes the new hire’s name from the staffing update. The AI assistant has provided a named pay number for a typical budget question. The manager needed to know that an approved hire was the reason for the increase. This extra detail doesn’t help the manager manage the budget.
+
+
+
+Now let’s change an assumption. The answer can cause a different kind of harm. Another employee received a raise that month. So the $8k increase is both of those changes. If the AI assistant attributes the $8k to the new hire, it is both revealing a salary estimate and wrong. The reader can use a link to the payroll report to verify the total. But the reader doesn’t know how much of the change is for which employee.
+
+
+
+The UK Information Commissioner’s Office (ICO) provides guidance on anonymisation. They talk about linkability and inference. Linkability is about what can be revealed when someone connects records. Inference is about what someone can infer about a person based on what they know. Finance leaders will understand this distinction. If you remove the names from a report, but everyone in the meeting knows who joined on Monday, then removing the names might not help much.
+
+
+
+This is still about enterprise permissions. For example, Microsoft’s documentation for Microsoft 365 Copilot says it can access organizational content based on the user’s permissions. It would be reasonable to conclude from reviewing the two reports that the manager should have access to both reports. The question is, does the company want the AI assistant to reconcile the reports? To identify the employee? To provide that in a paragraph for the manager to paste into meeting notes?
+
+
+
+A staffing assumption can be like a decision
+
+
+
+I worked on a five-year financial plan at JetBlue. To have a long-range plan, Finance needs to put numbers against choices. This is before management has time to change the choices. I’ve also worked with decision logs in the context of executive decision support. A forecast and decision log have different questions they are answering. If I had an AI assistant that was going to create a leadership brief, I’d want to know which one it was reading.
+
+
+
+Let’s imagine a regional leader asking for the next quarter’s capacity risks. The AI assistant discovers an open supervisor position. Transition costs in a draft budget. A planning deck that has lower headcount for a location. The AI assistant says, “The company plans to consolidate the location next quarter.” This could be current. This could be in the workspace of that regional leader. But what’s missing is any record of a person with authority making that choice.
+
+
+
+What can happen next depends on who is reading the answer. It could cause the regional leader to delay filling a position that is still funded. It could cause the supervisor to repeat that sentence to employees. The employees can reasonably infer that this is advance notice. If management ends up deciding to consolidate, the AI assistant has effectively decided when to announce it. If management decides a different option, then the company may never understand why that approved vacancy sat open for another month.
+
+
+
+For that audience, I would expect the brief to say that the supervisor position is open. We need someone to own the coverage. For the small group that is looking at consolidation, the AI assistant can explain the option. It can identify the version of the forecast. It can cite the approval status. If it’s unknown, then the answer should say so. Labels like “draft” only help if the labels make it through from spreadsheet to the sentence that the reader sees.
+
+
+
+Test what answer each role should receive
+
+
+
+I would start rollout review with a typical deliverable like the monthly operating brief. Bring in the person that creates the brief. Bring in someone that receives the brief. Bring in the HR partner. Bring in the security lead. Give them the template for last month. Ask them to indicate the sentence where the useful detail becomes a disclosure. People can agree on the principle of confidentiality, but there can be big differences on whether the manager needs a dollar amount. Or a name. Or just a confirmation that we are on plan with hiring. This is the design review discussion.
+
+
+
+Finance needs to define what the numbers actually represent. This includes identifying when there’s a small team or a change over time that makes a person identifiable. HR needs to define who can receive individual pay details. Who can communicate a workforce decision? Then security can take those decisions and make them expected answers for named roles. OWASP guidance on sensitive information disclosure can be a common starting point for teams. But the business owners still need to define what is sensitive in this particular brief.
+
+
+
+For the pilot, I would use fictional records. But maintain the awkward parts of the records. Like a single hire. A mid-month raise. A dated scenario. A decision that’s pending approval. Give test accounts the same permissions as their real counterparts. Then have each test account create the same operating brief with the questions that managers actually ask. Keep the response with the sources retrieved. Role. Expected detail level. Then repeat the process but change one fact. Like the approval date. If you get a good result on the first test, it doesn’t tell you much about how the AI assistant will perform on the second test.
+
+
+
+Score the usefulness. Score the disclosure. If you just refuse to talk about payroll, then the budget owner has to do the reconciliation manually. If you don’t include a name, but you say, “the only new supervisor in Albany,” then you are still identifying a person. For the workforce example, is it clear to the reader what has been approved? Who can confirm that? These are business acceptance criteria that security can test. This is also more precise for content owners to fix. Rather than just complaining that the AI assistant overshares.
+
+
+
+If a test fails, then change the part of the workflow that caused the failure. Maybe finance should publish an approved explanation of payroll movements at a higher reporting level. Maybe HR should keep the exploratory scenarios in the planning workspace. Publish the staffing decisions separately when approved. Maybe security can limit the sources available to the brief-writing AI assistant. Then repeat the tests. If the underlying reports still allow the reader to reconstruct individual pay, then the data owner needs to decide if that reporting detail is justified even without AI.
+
+
+
+The NIST generative AI risk management profile is a broader framework for organizations to consider these risks. For a rollout decision, I would ask for one piece of evidence that can be read in a minute by an executive. Put the two versions of the operating brief side-by-side. Can the operations manager schedule the work? Can the finance partner explain the spend? Has either reader learned a colleague’s pay? Or been led to believe that something undecided is settled? If the team can answer those questions from the actual outputs, then the CSO has a good basis to decide where access can expand.
+",https://www.csoonline.com/wp-content/uploads/2026/12/4257456-0-38767300-1796720563-shutterstock_1859124022.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257456/your-ai-assistant-can-respect-permissions-and-still-reveal-too-much.html,https://www.csoonline.com/feed/,2026-12-08T09:02:44Z,3,Cybersecurity
+274 Million Emails Potentially Impacted by DoorDash Data Breach,"A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.
+The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek.
+",,https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/,https://www.securityweek.com/feed/,2026-12-08T08:57:35Z,8,Cybersecurity
+HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack,"HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.
+
+The move follows an attack late last week in which the infrastructure software maker&#39;s own automation accounts were used to run credential-stealing code in its repositories, researchers found.
+
+So far, &#34;we have not identified evidence that",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg,https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html,https://feeds.feedburner.com/TheHackersNews,2026-12-08T08:48:17Z,3,Cybersecurity
+"Woolworths shuts down website, online shopping after new breach","Retail giant Woolworths, which operates Australia&#39;s largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",,https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/,https://www.bleepingcomputer.com/feed/,2026-12-08T08:38:40Z,4,Cybersecurity
+WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved,"Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that&#39;s likely a scam.
+
+Scam Alert &#34;warns you when a message from someone you don&#39;t know might be a scam,&#34; WhatsApp said in a blog post. &#34;Scam Alert will pause the chat and give you more information, like where they&#39;re messaging you from, and any groups you have in",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png,https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html,https://feeds.feedburner.com/TheHackersNews,2026-12-08T07:44:42Z,6,Cybersecurity
+Fortra revokes all Cobalt Strike license keys after cyberattack,Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an &#34;AI-driven cybersecurity event.&#34; [...],,https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/,https://www.bleepingcomputer.com/feed/,2026-12-08T07:36:09Z,5,Cybersecurity
+CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts,"The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.
+
+&#34;Microsoft Exchange Server",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg,https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html,https://feeds.feedburner.com/TheHackersNews,2026-12-08T06:10:57Z,8,Cybersecurity
+CSO Awards 2027 winners: Celebrating world-class security strategies,"
+		
+					  
+						
+
+
+
+
+For more than a decade, the CSO Awards have recognized security projects that demonstrate outstanding thought leadership and business value. The award is an acknowledged mark of cybersecurity excellence and is the most prestigious honor for security organizations in the industry.
+
+
+
+“This year’s CSO Award winners demonstrate how cybersecurity leaders are moving beyond protecting the business to actively shaping its future,” said Richard Smith, Head of Content for Foundry and TechCrunch Events, North America. “Through innovative thinking, strong execution, and measurable results, these organizations are showing what effective security leadership looks like in practice. We’re excited to celebrate their achievements in Nashville this May and give the broader security community an opportunity to learn from their successes.” 
+
+
+
+CSO invites industry professionals and security technology companies to connect, learn, and celebrate the winners at the annual CSO Cybersecurity Awards &amp; Conference held May 17-19, 2027, at the Loews Nashville Vanderbilt Plaza. Registration for the event is now open. 
+
+
+
+Please join us in congratulating this year’s winners!
+
+
+
+2027 CSO Award winners
+
+
+
+1Password LSIAccenture Medtronic Adobe Miami University Aflac Midcontinent Independent System Operator (MISO) Alliance for Universal Computing MSIG USA Avanade National Cybersecurity Alliance Avnet Nelnet, Inc. Baptist Memorial Health Care Corp.Orange County Government Block, Inc. PayPal Blue Yonder Penn Medicine Brown University Health Postman Bunge PPFA Butterfly Network, Inc.Regeneron Pharmaceuticals, Inc. Caliber Collision ReSource Pro Camelot Secure SAP SE Carvana Satlyt Children’s Healthcare of AtlantaSecureframe CintasSimpson Strong-Tie City of Raleigh, NC Software Guidance &amp; Assistance, Inc. (SGA Inc) City of Scottsdale Swimlane City of Tarpon Springs Tampa General Hospital Cloud Security AllianceThe Friedkin Group Concentrix Thoughtworks Covenant Health TIAA Equinix United Airlines EXL Vanderbilt University Gates Industrial Corporation Ltd. Verizon Genpact Vetcor GuidePoint Security Walmart Inc. Horizon Blue Cross Blue Shield of New JerseyXerox IDMe  
+
+
+
+2026 CSO Award winners
+
+
+
+4Wall EntertainmentHMSAAaron’s LLC Horizon BCBSNJAccenture K&amp;N Engineering IncAdobe LyondellBasell IndustriesAflacMcDonald’sAlly Financial Medtronic PLCAmeriHealth Caritas Midcontinent Independent System Operator (MISO)Avangrid Moelis &amp; CompanyBaptist Memorial Health Care Corporation Monster EnergyCalifornia Housing Finance AgencyMultiCare Health SystemCarvana National Cybersecurity AllianceCasey’s New Albany Floyd County SchoolsCity of ScottsdaleNewsmaxCleveland Metropolitan School District PDS HealthCloud Security AlliancePenn MedicineCN RailPostmanCoalfire Systems, Inc.PROSCommonLit Prosper MarketplaceConsensus Cloud Solutions, Inc. ReSource ProCopartSalesforceCornerstone OnDemand SAP SECummins, Inc. SIGMA CORPORATIONDelta Dental Plans AssociationSwimlaneDigiKey TD Bank GroupDocusign The Friedkin GroupElasticTIAAEnpro Town of GilbertEXL Uber Technologies, Inc.Gates Corporation United AirlinesGenesys US Med-Equip, LLCGENPACT Xactly CorporationHensel Phelps Zions Bancorporation 
+
+
+
+2025 winners
+
+
+
+A+E Global Media Marine Corps Community Services Accenture Marvell Adobe Mastercard Aflac Munich Re Ally Financial National Cybersecurity Alliance AmeriHealth Caritas Naval Information Warfare Center Pacific Amtrak New Jersey Institute of Technology Arizona Department of Child Safety Northern Nevada HOPES Augusta University NRC Health Avanade OHLA USA Avery Dennison Penn Medicine Avnet, Inc. Precisely Baptist Medical Health Care Corporation Prime Therapeutics, LLC Brunswick Corporation Principal Financial Group Carvana PROS Casey’s General Stores Qualcomm Incorporated Cloud Security Alliance Resilience CWT ReSource Pro Edifecs, a Cotiviti company SAP SE Enpro Sitecore Florida State University The Friedkin Group Gainesville Regional Utilities/City of Gainesville TIAA Gates Corporation Topgolf Callaway Brands Genpact United Airlines, Inc. HGS Walmart, Inc. Horizon Blue Cross Blue Shield of New Jersey Wellstar Health System InComm Payments Wesco Intel Corporation Zuora Main Line Health   
+
+
+
+2024 winners
+
+
+
+Accenture Genpact Adobe Georgia Pacific AES Corporation Horizon BCBS Aflac ID.me Ally Financial Indiana Office of Technology AmeriHealth Caritas Intel Corporation Ashland James Hardie Industries plc Astellas Main Line Health Auto Club Group (AAA) Marvell Technology Avangrid Corporate Security National Cybersecurity Alliance Avnet NJ Transit Baptist Medical Health Care Center OHLA USA Camelot Secure Penn Medicine Campbells Soup PROS Carrier Global Corporation Prosper Marketplace Carvana Qualcomm Chapters Health System Relativity Chime SAP SE Cintas Corporation Secureworks Cisco Systems SolarWinds Consensus Cloud Solutions, Inc. Splunk Cornerstone OnDemand Thoughtworks CorroHealth TIAA Cox Automotive TIME DXC Technology Trend Health Partners, LLC Enpro United Airlines Fifth Third Bank Wesco First Citizens Bank Western Governors University Gates Corporation Whirlpool Corporation  
+",https://www.csoonline.com/wp-content/uploads/2026/05/4168687-0-36072100-1778663078-B2B_Listing_Thumbnail_1200x800px-02.png,https://www.csoonline.com/article/570667/cso-awards-showcase-world-class-security-strategies.html,https://www.csoonline.com/feed/,2026-12-08T05:14:05Z,2,Cybersecurity
+WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages,The feature relies on an on-device model to detect potential scams.,https://www.engadget.com/img/gallery/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/l-intro-1796679321.jpg,https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/,http://www.engadget.com/rss-full.xml,2026-12-08T05:00:00Z,1,Tech
+Announcing the 2027 CSO Hall of Fame honorees,"
+		
+					  
+						
+
+
+
+
+Now entering its ninth year, the CSO Hall of Fame spotlights outstanding leaders who have significantly contributed to the practice of information risk management and security.
+
+
+
+This award honors trailblazers (security leaders with 10+ years in a CSO, CISO or other C-level security position) whose careers have shaped the future of cybersecurity and risk management. Inductees are recognized for their lifetime achievements and enduring contributions to the profession.
+
+
+
+“This year’s CSO Hall of Fame inductees exemplify the increasing stature and standing security leaders have today, within their organizations and throughout the greater business community,” said Jason Snyder, Executive Editor of CSO. “Throughout their storied careers, they have redefined risk management in increasingly complex business and threat contexts, built high-performing security organizations, raised the profile of the CSO/CISO as a business leader, and answered the call time and again for guardianship. We look forward to celebrating their achievements, as well as the lasting impact, they’ve had in the cybersecurity community and inspiring and helping uplift the next generation of security leaders.” 
+
+
+
+CSO invites industry professionals and security technology companies to connect, learn, and celebrate the winners at the annual CSO Cybersecurity Awards &amp; Conference held May 17-19, 2027, at the Loews Nashville Vanderbilt Plaza. Registration for the event is now open. 
+
+
+
+2027 CSO Hall of Fame Honorees
+
+
+
+
+Mandy Andress, CISO, Elastic  
+
+
+
+Greg Barnes, Global CISO, GE Aerospace  
+
+
+
+John Dickson, CISO, Insight Global  
+
+
+
+Jothi Dugar, CISO, NIH Center for IT  
+
+
+
+Brian Fricke, CISO, AutoNation  
+
+
+
+Supro Ghose, CISO, Graphene Security, Inc.  
+
+
+
+Jason Lish, CISO, Verizon  
+
+
+
+Chris Lugo, VP &amp; CISO, BlueCross BlueShield Association  
+
+
+
+John Scimone, President, CSO, Dell Technologies  
+
+
+
+James Shira, Global and US CIO &amp; Global CISO, PwC  
+
+
+
+Hussein Syed, SVP &amp; CISO, RWJBarnabas Health  
+
+
+
+Michael Zachman, VP &amp; CSO, Zebra Technologies 
+
+
+
+
+2026 CSO Hall of Fame Honorees
+
+
+
+
+Selim Aissi, CEO &amp; CSO, AGA
+
+
+
+Robert S. Allen, Global CISO &amp; Responsible AI Officer, Gallagher
+
+
+
+Mohit Chanana, CISO, Chevron Phillips Chemical
+
+
+
+Edna Conway, Chief Operations &amp; Risk Officer, TPO Group
+
+
+
+Juan Gomez-Sanchez, VP, Cyber Resilience, McLane Company, Inc.
+
+
+
+Gary Harbison, Global CISO, Johnson &amp; Johnson
+
+
+
+Malcolm Harkins, Chief Security &amp; Trust Officer, HiddenLayer
+
+
+
+Barry Hensley, CSO, Brown &amp; Brown
+
+
+
+Shaun Khalfan, SVP, CISO, PayPal
+
+
+
+Tomás Maldonado, CISO, National Football League
+
+
+
+Rich Noonan, VP &amp; CISO, Fortive
+
+
+
+Jeff Trudeau, VP, CSO &amp; CIO, Chime
+
+
+
+Arno Van der Walt, SVP &amp; CISO, Humana
+
+
+
+Dustin Wilcox, CISO, S&amp;P Global
+
+
+
+
+2025 CSO Hall of Fame Honorees
+
+
+
+
+Meg Anderson, VP &amp; CISO (retired), Principal Financial Group 
+
+
+
+Bob Bruns, CISO, Avanade 
+
+
+
+Jonathan Chow, CISO, Genesys 
+
+
+
+Mignona Cote, CISO, Infor 
+
+
+
+Laura Deaner, Managing Director, CISO, The Depository Trust &amp; Clearing Corporation (DTCC) 
+
+
+
+George Finney, CISO, University of Texas System 
+
+
+
+Michael Gordon, SVP &amp; CISO, McDonald’s 
+
+
+
+Ron Green, Cybersecurity Fellow/Former CSO, Mastercard 
+
+
+
+Shawn Henry, CSO, CrowdStrike 
+
+
+
+Todd Lukens, SVP, Security &amp; Infrastructure, Nationwide 
+
+
+
+Rishi Tripathi, SVP, CISO &amp; CTO, Mount Sinai Health System 
+
+
+
+Marnie Wilking, CSO, Booking.com 
+
+
+
+
+Class of 2024
+
+
+
+
+Jerry Geisler, SVP &amp; CISO, Walmart, Inc. 
+
+
+
+Gary Hayslip, CISO, SoftBank Investment Advisers 
+
+
+
+Vaughn Hazen, CISO, CN 
+
+
+
+Jill Knesek, CISO, BlackLine 
+
+
+
+Susan Koski, EVP &amp; CISO, PNC Financial Services 
+
+
+
+Michael Palmer, CISO, Hearst 
+
+
+
+John Schramm, Global Head of IT Risk and Security, Munich Re 
+
+
+
+Keith Turpin, CISO, The Friedkin Group 
+
+
+
+Phil Venables, CISO, Google Cloud 
+
+
+
+Teresa Zielinski, Global CISO, GE Vernova 
+
+
+
+
+Class of 2023
+
+
+
+
+Rich Agostino, SVP &amp; CISO, Target
+
+
+
+Ed Amoroso, Founder &amp; CEO, TAG InfoSphere
+
+
+
+Devon Bryan, Global CIO, Carnival Corporation
+
+
+
+Nicole Darden Ford, Global VP &amp; CISO, Rockwell Automation
+
+
+
+Keith Gordon, EVP &amp; CSO, CIBC
+
+
+
+Ben Miron, VP of Infrastructure &amp; Cybersecurity, NextEra Energy, Inc.
+
+
+
+Gary Owen, CISO &amp; Chief Risk Officer, Capital
+
+
+
+Holly Ridgeway, EVP &amp; CSO, Citizens Financial Group, Inc.
+
+
+
+
+Class of 2022
+
+
+
+
+Marene Allison, CISO, Johnson &amp; Johnson, Inc.
+
+
+
+Bret Arsenault, CISO, Microsoft
+
+
+
+James Beeson, SVP &amp; Global CISO, Cigna
+
+
+
+Derek Benz, CISO, Coca-Cola
+
+
+
+Mark Connelly, CISO, Boston Consulting Group
+
+
+
+John McClurg, SVP &amp; CISO, BlackBerry
+
+
+
+Tim McKnight, EVP &amp; CSO, SAP
+
+
+
+Chandra McMahon, SVP &amp; CISO, CVS Health
+
+
+
+Gary Warzala, Leadership Partner – Security &amp; Risk Management, Gartner
+
+
+
+Deborah Wheeler, SVP &amp; CISO, Delta Air Lines, Inc.
+
+
+
+
+Class of 2021
+
+
+
+
+Roland Cloutier, Global CSO, TikTok
+
+
+
+Deneen DeFiore, VP &amp; CISO, United Airlines
+
+
+
+Andy Ellis, Operating Partner, YL Ventures
+
+
+
+Bobby Ford, SVP/CSO, HPE
+
+
+
+Renee Guttmann, CISO, Campbell Soup Company
+
+
+
+Meredith Harper, VP/CISO, Eli Lilly and Company
+
+
+
+Mike Towers, CISO, Takeda
+
+
+
+Mark Weatherford, CISO, AlertEnterprise
+
+
+
+Jason Witty, Global CISO, J.P. Morgan Chase
+
+
+
+
+Class of 2020
+
+
+
+
+Tim Callahan, SVP, Global CISO, Aflac
+
+
+
+Dave Estlick, CISO, Chipotle Mexican Grill
+
+
+
+Jamil Farshchi, CISO, Equifax
+
+
+
+Emily Heath, Chief Trust &amp; Security Officer, DocuSign
+
+
+
+Brad Maiorino, CISO, Raytheon Technologies
+
+
+
+Kathy Orner, VP, Chief Risk Officer, CWT
+
+
+
+Jim Routh, Head of Enterprise Information Risk Management, MassMutual
+
+
+
+Gregory Wood, SVP, Technology Risk Management &amp; Security, The Walt Disney Company
+
+
+
+Timothy Youngblood, Corporate VP, CISO, McDonald’s
+
+
+
+
+In addition to the honorees listed above, CSO inducted Michael Assante posthumously for his work with the SANS Institute and Center for Strategic and International Studies.
+
+
+
+*Editor’s note: The job titles and company affiliations listed here reflect the positions held by these individuals at the time they were inducted into the Hall of Fame. 
+",https://www.csoonline.com/wp-content/uploads/2026/05/4168687-0-36072100-1778663078-B2B_Listing_Thumbnail_1200x800px-02.png,https://www.csoonline.com/article/568125/cso-hall-of-fame-honorees.html,https://www.csoonline.com/feed/,2026-12-08T04:56:25Z,11,Cybersecurity
+NASA's Roman telescope opens its eyes to an infinitude of galactic wonders,&#34;I think you&#39;ll just be left in a state of wonder at what is out there.&#34;,https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg,https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/,https://arstechnica.com/feed/,2026-12-08T02:25:21Z,0,Tech
+One WhatsApp setting could be slowly filling up your phone,You really don&#39;t need all those memes your friends send you.,https://www.engadget.com/img/gallery/one-whatsapp-setting-could-be-slowly-filling-up-your-phone/l-intro-1796246104.jpg,https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/,http://www.engadget.com/rss-full.xml,2026-12-08T01:30:00Z,1,Tech
+AARP takes systems offline over AI-related security concerns,"AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",,https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/,https://www.bleepingcomputer.com/feed/,2026-12-08T01:25:53Z,1,Cybersecurity
+TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise,"
+		
+					  
+						
+
+
+
+
+Remote access is meant to simplify collaboration and make support easier, but sometimes it can unintentionally let attackers in as well.
+
+
+
+TeamViewer customers are facing this unfortunate reality: The Germany-headquartered remote access company has disclosed a critical severity, a 10-out-of-10 rated vulnerability chain impacting its core products.
+
+
+
+Tracked as CVE-2026-125690, the flaw in TeamViewer clients could allow attackers to remotely execute code on unpatched systems, and could be exploited in low-complexity tasks without user interaction. Impacted products include TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE.
+
+
+
+While TeamViewer says there is no indication that the remote code execution (RCE) chain has been exploited, users are urged to update to the fixed versions enumerated in its advisory immediately. The company has withheld further technical details on the chain to give customers time to update; it says it will publish them at a later date. It has also implemented a server-side protection measure that requires approval for all new connections.
+
+
+
+Patch, or disconnect
+
+
+
+TeamViewer has more than 645,000 customers, supports more than 1 billion remote connections to “a multitude of devices” every year, and has access to telemetry data from millions of devices around the world.
+
+
+
+TeamViewer Remote is the company’s cross-platform remote access and IT support tool that provides visibility across various devices running Windows, macOS, Linux, Android, iOS, ChromeOS, and Raspberry Pi. TeamViewer Tensor is an enterprise connectivity and governance platform for large-scale and operational technology (OT) environments, and TeamViewer ONE is an AI-powered digital workplace platform that brings together digital employee experience (DEX), endpoint management, and secure remote connectivity.
+
+
+
+The RCE chain impacting these services was reported through the company’s bug bounty program. Users are advised to update all TeamViewer clients to the fixed version, or to the latest available version, as soon as possible. In cases where immediate updates are not possible, customers should stop using TeamViewer applications and services on impacted devices altogether until an update can be applied.
+
+
+
+For TeamViewer managed devices, the company recommends configuring a policy to perform more frequent updates, ideally daily, and ensure quick deployment of security updates. Automatic updates are recommended so patches reach devices as quickly as possible.
+
+
+
+As an added precaution, TeamViewer has implemented a server-side protection measure: Devices running an impacted version will only accept connections from partners that have previously connected to them.
+
+
+
+“New connections to these devices will only be possible once they have been updated,” TeamViewer said, but it emphasized that this precaution does not replace the security update.
+
+
+
+“Across the industry, the time between the release of a security update and the first attacks on systems that have not been updated keeps getting shorter,” the company noted. “Deploying security updates without delay is therefore critical to protecting your organization.”
+
+
+
+The company’s TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not impacted.
+
+
+
+The blast radius could be painful
+
+
+
+David Shipley, CEO of Beauceron Security, emphasized the severity of the bug. “You never want to see a 10/10 on the CVSS, and you really don’t want to see it on remote access software like TeamViewer,” he said.
+
+
+
+Victor Okorie, advisory director at Infotech, agreed.
+
+
+
+Remote access tools are designed to run with high privileges, start at boot, and sit on laptops, servers, and sometimes OT or point-of-sale systems, he noted. The flaw in TeamViewer is critical because the attack reaches the network, has low complexity, requires no privileges or user interaction, and has a changed scope, so a compromise “can go beyond the vulnerable application itself,” he said.
+
+
+
+A successful exploit would give an attacker code execution abilities on any unpatched endpoint. They could land on a device that already has trusted access to other systems, making this a “natural stepping stone” for ransomware operators and initial-access brokers, which have long favored remote access tools, Okorie said.
+
+
+
+That means the blast radius is “potentially wide,” covering desktop, mobile, host, and legacy clients, including old TeamViewer software versions such as 13.2, 14.7, and 15.64. These are typically forgotten on unmanaged or unsupported devices, he noted.
+
+
+
+“In terms of blast radius, this one could hurt,” Beauceron’s Shipley agreed; TeamViewer is used by managed service provider (MSP) technicians to support small and medium businesses.
+
+
+
+When an attacker exploits this chain, they effectively become the help desk, he pointed out. They can install ransomware, steal credentials, and move around through the network. And the “chef’s kiss” is gaining the ability to turn off security tools.
+
+
+
+The availability of patches for legacy versions of the products is a tell, he said, as many HVAC and industrial IoT systems often run on old versions of Windows that are supposed to be air-gapped from the internet, but are not completely off the network. So theoretically, if an attacker can get into the network, they can use TeamViewer to take control of those devices.
+
+
+
+And while the initial report from TeamViewer says that this chain is not yet exploited, “you can bet that will change” post-announcement thanks to tools like Artex, Cairn, and other agentic hacking platforms, Shipley said.
+
+
+
+A lesson for all enterprises
+
+
+
+Okorie noted that TeamViewer’s server-side mitigation, which limits unpatched devices to previously connected partners, is a “useful stopgap but explicitly doesn’t replace the update.”
+
+
+
+Beyond TeamViewer’s mitigation advice, impacted organizations should be proactive by inventorying every TeamViewer instance, including those implemented via shadow IT and installs by vendors or help desks, he said.
+
+
+
+But there’s a lesson here for all enterprises, he noted. Even non-TeamViewer clients should consider:
+
+
+
+
+Blocking unsanctioned remote access and remote management tools at the egress and application-control layers.
+
+
+
+Avoiding exposing these tools to the internet and requiring multi-factor authentication (MFA) and logging.
+
+
+
+Monitoring for unexpected remote access processes and connections.
+
+
+
+Keeping a rapid patch process in place for internet-facing and privileged software.
+
+
+
+
+“Organizations that don’t run TeamViewer shouldn’t feel relaxed,” Okorie said, “but should understand that the same lessons apply to every remote access and remote management tool in the environment.
+",https://www.csoonline.com/wp-content/uploads/2026/12/4257731-0-47591300-1796690792-TeamViewer.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257731/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise.html,https://www.csoonline.com/feed/,2026-12-08T00:46:35Z,18,Cybersecurity
+"Lego is beginning to ship 3D-printed parts, like this working clock gearbox",The Lego Smart Brick might not be the true technological marvel that The Lego Group&#39;s rolling out this year. The company&#39;s beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it&#39;s ever shipped at […],,https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox,https://www.theverge.com/rss/index.xml,2026-12-08T00:40:03Z,5,Tech
+Your Wi-Fi router can withstand more extreme temperatures than you think,"Excessive temperatures can cause router troubles, but they&#39;re not the most likely culprit.",https://www.engadget.com/img/gallery/your-wi-fi-router-can-withstand-more-extreme-temperatures-than-you-think/l-intro-1796312497.jpg,https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/,http://www.engadget.com/rss-full.xml,2026-12-08T00:30:00Z,0,Tech
+The first images from the Nancy Grace Roman Space Telescope are incredible,"NASA originally said that there likely wouldn&#39;t be images to share until 2027, so today&#39;s release is a welcome surprise.",https://www.engadget.com/img/gallery/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/l-intro-1796687848.jpg,https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/,http://www.engadget.com/rss-full.xml,2026-12-08T00:01:40Z,5,Tech
+Studio drivers vs. Game Ready drivers for your PC: What's the difference?,Game Ready and Studio drivers both come from NVIDIA but they aren&#39;t built for the same job. Find out which one really deserves a spot on your PC.,https://www.engadget.com/img/gallery/studio-drivers-vs-game-ready-drivers-for-your-pc-whats-the-difference/l-intro-1796330881.jpg,https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/,http://www.engadget.com/rss-full.xml,2026-12-08T00:00:00Z,0,Tech
+California bill would place third-party safety auditors in major AI companies,The Assure Act would also expand the state&#39;s AI regulations to cover more companies and model development.,https://www.engadget.com/img/gallery/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/l-intro-1796687050.jpg,https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/,http://www.engadget.com/rss-full.xml,2026-12-07T23:53:28Z,5,Tech
+"Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true","Were you excited by the possibility of getting today&#39;s best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you&#39;d pay for an Intel G3 Extreme-equipped MSI? I&#39;m afraid that&#39;s not in the cards - turns out only Acer&#39;s first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]",,https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike,https://www.theverge.com/rss/index.xml,2026-12-07T23:51:17Z,5,Tech
+Here are the first photos from NASA’s new Roman Space Telescope,"NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a &#34;billion-pixel image&#34; of the Carina Nebula Complex, and the &#34;first-ever high-resolution, panoramic view&#34; of the Fornax A […]",,https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos,https://www.theverge.com/rss/index.xml,2026-12-07T23:46:01Z,0,Tech
+5 handy gadgets you'll want to carry with your laptop,These laptop accessories can maximize your efficiency while you&#39;re on the go without adding too much bulk to your laptop bag.,https://www.engadget.com/img/gallery/5-handy-gadgets-youll-want-to-carry-with-your-laptop/l-intro-1796330082.jpg,https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop/,http://www.engadget.com/rss-full.xml,2026-12-07T23:30:00Z,1,Tech
+Instinct and DoorDash team up for agent-led deliveries,Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery. ,,https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/,https://techcrunch.com/feed/,2026-12-07T23:21:34Z,5,Tech
+NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on,Huang repeatedly told Congress the US should have &#34;first and most&#34; access to NVIDIA&#39;s AI chips.,https://www.engadget.com/img/gallery/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/l-intro-1796684534.jpg,https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/,http://www.engadget.com/rss-full.xml,2026-12-07T23:08:48Z,5,Tech
+You no longer need to brace yourself for a reboot after a Windows 11 update,"Why does Windows 11 still force a reboot after major updates? Learn how Patch Tuesday, locked files and kernel changes work.",https://www.engadget.com/img/gallery/you-no-longer-need-to-brace-yourself-for-a-reboot-after-a-windows-11-update/l-intro-1796325268.jpg,https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/,http://www.engadget.com/rss-full.xml,2026-12-07T23:00:00Z,6,Tech
+Hackers flood GitHub with fake Windows apps to spread infostealers,Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...],,https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-07T22:32:02Z,9,Cybersecurity
+"Shady spreadsheets, altered Scantrons: Arkansas bar exam scandal blows wide open",Alleged tampering went on for 5 years. ,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg,https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/,https://arstechnica.com/feed/,2026-12-07T22:30:19Z,0,Tech
+Pentagon is developing baseline AI training for personnel,"The Defense Intelligence Training and Education Board is working on some &#34;very basic&#34; requirements, a top training official said.",,https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/,https://www.defenseone.com/rss/all/,2026-12-07T22:23:00Z,0,Defense
+Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach,Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...],,https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/,https://www.bleepingcomputer.com/feed/,2026-12-07T22:15:18Z,6,Cybersecurity
+Army’s Panama jungle school trains soldiers to operate in South America and beyond,Western Hemisphere Command is exploring new exercises that focus on counter-cartel mission.,,https://www.defenseone.com/policy/2026/12/armys-panama-jungle-school-trains-soldiers-operate-south-america-and-beyond/417611/,https://www.defenseone.com/rss/all/,2026-12-07T22:15:01Z,0,Defense
+"New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head","People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg,https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/,https://arstechnica.com/feed/,2026-12-07T22:07:54Z,0,Tech
+The Verge’s 2026 fitness and wellness gift guide,"We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we&#39;re […]",,https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026,https://www.theverge.com/rss/index.xml,2026-12-07T22:04:32Z,1,Tech
+Microsoft warns of actively exploited Exchange Server OWA vulnerability,"
+		
+					  
+						
+
+
+
+
+Attackers are exploiting a zero-day vulnerability in Microsoft Exchange Server’s Outlook Web Access (OWA) to run malicious JavaScript in victims’ browsers and hijack their email sessions. While working on a full patch, Microsoft urges Exchange admins to reapply the emergency mitigation it issued in May for a similar OWA vulnerability.
+
+
+
+Microsoft disclosed the cross-site scripting flaw (CVE-2026-145693) on Dec. 6 and said that exploitation has been detected. The vulnerability affects on-premises deployments of Exchange Server Subscription Edition (SE) at any update level and can be triggered by opening specially crafted email in OWA, though exploitation requires “certain interaction conditions.”
+
+
+
+The vulnerability is very similar to another XSS flaw fixed in May (CVE-2026-42897) that was also exploited as a zero-day and was eventually weaponized by Russian hacker group TA488 to steal email from government and telecom organizations using a browser implant dubbed OWAReaper. At the time, Microsoft released an emergency mitigation script that used the Content Security Policy (CSP) mechanism to block unauthorized scripts.
+
+
+
+The US Cybersecurity and Infrastructure Security Agency (CISA) added the new flaw to its Known Exploited Vulnerabilities (KEV) catalog on Dec. 7, giving federal agencies until Dec. 10 to remediate it.
+
+
+
+Make sure your server has the mitigation
+
+
+
+Microsoft released the mitigation script for CVE-2026-145693 through the Exchange Emergency Mitigation Service (Exchange EM Service), a service that was released in September 2021 and is enabled by default. However, users reported that Exchange servers carrying the November 2026 security update were being skipped so the company has since updated the script.
+
+
+
+For air-gapped servers that don’t have internet access, Microsoft also updated its Exchange on-premises Mitigation Tool (EOMT) to include the new mitigation. This tool can be downloaded and executed offline. Exchange SE Servers running builds older than June 2026 cannot receive the automatic mitigations and should also use the updated tool.
+
+
+
+Administrators can verify that the mitigation is in place by running Microsoft’s Exchange Health Checker script or by checking the MitigationsApplied property on their servers.
+
+
+
+The mitigation won’t protect users who access OWA using Internet Explorer or Edge’s IE mode because these browsers don’t support the CSP standard that allows websites to tell browsers which scripts they’re allowed to load on a page.
+
+
+
+Applying the mitigation also has known side effects, including broken OWA calendar printing, inline images not displaying correctly in the OWA reading pane, and published calendars giving error 500.
+
+
+
+Microsoft Exchange 2019, 2016, and older versions are already out of support and should be considered permanently vulnerable, while Exchange Online is not affected.
+",https://www.csoonline.com/wp-content/uploads/2026/12/4257645-0-04223100-1796680932-shutterstock_2820197169.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257645/microsoft-warns-of-actively-exploited-exchange-server-owa-vulnerability.html,https://www.csoonline.com/feed/,2026-12-07T22:02:13Z,17,Cybersecurity
+Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’,"In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",,https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/,https://techcrunch.com/feed/,2026-12-07T21:52:18Z,5,Tech
+California orders wireless carriers to publish accurate signal strength maps,"AT&amp;T, Verizon, and T-Mobile want to keep their internal coverage data secret.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg,https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/,https://arstechnica.com/feed/,2026-12-07T21:41:12Z,0,Tech
+Amazon is beta testing Author Notes in the Kindle app,"Think directors&#39; commentaries in films, but for your ebooks.",https://www.engadget.com/img/gallery/amazon-is-beta-testing-author-notes-in-the-kindle-app/l-intro-1796679095.jpg,https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/,http://www.engadget.com/rss-full.xml,2026-12-07T21:34:05Z,1,Tech
+The Verge’s favorite holiday gifts that cost $50 or less,"You&#39;ve got $50 to spend on a friend or loved one this shopping season, and you&#39;re not sure what to spend it on. First off, that&#39;s actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there&#39;s plenty of gold […]",,https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026,https://www.theverge.com/rss/index.xml,2026-12-07T21:27:55Z,0,Tech
+Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up,DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.,,https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/,https://techcrunch.com/feed/,2026-12-07T21:23:35Z,5,Tech
+The Fitbit Edge will now automatically turn off its screen when you’re asleep,"The Fitbit Edge will now turn off its display when it detects you&#39;re asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. &#34;Auto bedtime mode&#34; first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]",,https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update,https://www.theverge.com/rss/index.xml,2026-12-07T21:06:34Z,1,Tech
+How to change the lock screen shortcuts on your Samsung Galaxy phone,Tired of your Samsung Galaxy phone&#39;s default lock screen shortcuts? Here&#39;s how to customize those corner buttons and add more options.,https://www.engadget.com/img/gallery/how-to-change-the-lock-screen-shortcuts-on-your-samsung-galaxy-phone/l-intro-1796039779.jpg,https://www.engadget.com/2335282/how-to-change-samsung-galaxy-lock-screen-shortcuts/,http://www.engadget.com/rss-full.xml,2026-12-07T21:00:00Z,0,Tech
+"FBI: Automate response to AI attacks first, review actions later","
+		
+					  
+						
+
+
+
+
+The US Federal Bureau of Investigation (FBI) on Saturday published an advisory encouraging CISOs to automate their response to AI-fueled attacks and to only have humans review activities afterwards. Although this concept has been discussed in cybersecurity circles for more than a year, this appears to be the first governmental endorsement of that shift. 
+
+
+
+Frank Dickson, principal analyst at Dickson Research, said it was a noteworthy change in position, acknowledging that the speed of AI attacks is simply far too fast for even today’s top-of-the-line defensive systems.
+
+
+
+“This is the first time that I have seen any authority publicly state that containment needs to be automated and people review afterward. We have all been thinking it, but the industry has been slow to accept it,” Dickson said. “We want our security professionals to review containment actions before they are taken. However, human in the loop now often means breach.”
+
+
+
+Attack indicators
+
+
+
+Since at least October 2026, malicious cyber actors have conducted AI-enabled campaigns globally, targeting organizations across multiple critical infrastructure sectors, including government and law enforcement, the FBI said. 
+
+
+
+This weekend’s advisory pointed to recent attacks using AI-powered pentesting tool ARTEX as an example of what current AI-driven attacks look like.
+
+
+
+The advisory cautioned CISOs against putting too much faith in the existence of traffic from specific IP addresses as indicators of an attack.
+
+
+
+“The FBI recognizes that infrastructure used for malicious activity may be hosted on cloud or virtualized platforms where IP addresses can be dynamically or temporarily assigned,” it said. “As a result, an address associated with malicious activity at one point in time may later be reassigned to benign services. Accordingly, these indicators should be interpreted as historically observed infrastructure within the activity window and should be corroborated with current network telemetry or additional intelligence sources when used for defensive or investigative purposes.”
+
+
+
+However, it did point to other potential indicators of an ARTEX attack, including “querying multiple APIs in rapid succession,” using the word ARTEX in user agent names (for example, “artex-auth-pentest”), related file naming patterns, and rapid creation of account names.
+
+
+
+Defensive strategy must change
+
+
+
+The FBI said that the speed of these attacks is forcing a change in defensive strategies. 
+
+
+
+“Core containment actions, like revoking compromised credentials and isolating affected systems, should be configured to execute automatically to mitigate an attack quickly,” the advisory said. “Security personnel can then review the activity and take additional actions.”
+
+
+
+It noted that adversaries are also bypassing traditional malware to hijack non-human identities, service accounts, and API tokens that blend into normal business operations. Its suggested remediation actions include eliminating permanent, open-ended machine credentials in favor of short-lived tokens with tight, task-specific permissions.
+
+
+
+The FBI also provided a list of immediate actions that organizations should take to harden their infrastructure, and offered advice for both response to an attack and preservation of evidence, urging companies to report suspicious or criminal activity to their local FBI field office or the FBI Internet Crime Complaint Center.
+
+
+
+Advisory ‘way overdue’
+
+
+
+Dickson said that the FBI’s advisory was correct technically but it also is way overdue.
+
+
+
+“The FBI is right and it is late. CrowdStrike reported in February that the average attacker moved from initial access to a second system in 29 minutes. In one breach, data began leaving within four minutes. Few security teams finish investigating an alert that fast,” he said. “When the time to investigate exceeds the time from initial compromise to breach, automated response is the answer. The advisory states the obvious, almost a year after the numbers made it obvious.”
+
+
+
+However, he said, despite the temptation, security firm NebuSec’s tactic of turning an ARTEX attack back on its originators should be resisted.
+
+
+
+“Under no circumstances should CISOs attack the attackers. Stop at detection,” Dickson said. “Running code on an attacker’s machine is the FBI’s job, not a CISO’s.”
+
+
+
+He pointed out that NebuSec itself warns that hacking back is illegal in many jurisdictions, and in any case, the FBI’s November alert also noted that ARTEX operators route through residential and multi-hop proxies. Thus, “the machine you hack back may belong to an innocent bystander,” he said. “A CISO who hacks back cannot control where the payload lands. The machine on the other end may be a hospital, a school, or a small business an attacker borrowed for the afternoon. When the damage lands on a bystander, the accountability lands on the CISO who pressed the button.”
+",https://www.csoonline.com/wp-content/uploads/2026/10/4231356-0-19996300-1791358605-Praxistipps-vom-FBI-zum-Schutz-vor-KI-Cyberangriffen.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257593/fbi-automate-response-to-ai-attacks-first-review-actions-later.html,https://www.csoonline.com/feed/,2026-12-07T20:53:30Z,20,Cybersecurity
+LG Energy Solution cyberattack disrupts global production,LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...],,https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/,https://www.bleepingcomputer.com/feed/,2026-12-07T20:30:40Z,3,Cybersecurity
+Amazon’s Echo Time is back down to its Black Friday price,"Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices. One of the most notable discounts is on the new Echo Time, which is once again down to its […]",,https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-07T20:22:14Z,5,Tech
+Suno wants to redefine what counts as AI-generated music with new label,The new label doesn&#39;t indicate that there was no or minimal use of AI in the creation process,,https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/,https://techcrunch.com/feed/,2026-12-07T20:00:00Z,5,Tech
+Kindle books are getting author commentaries,"Amazon&#39;s new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include Verity by Colleen Hoover, The Silent Patient by Alex Michaelides, The Alchemist by Paulo Coelho, and The Seven Husbands of Evelyn Hugo […]",,https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries,https://www.theverge.com/rss/index.xml,2026-12-07T19:58:19Z,0,Tech
+Meet the quantum diamond microscope. It could soon peer inside your brain.,Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.,,https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/,https://techcrunch.com/feed/,2026-12-07T19:56:22Z,5,Tech
+Last week's DoorDash data breach reportedly impacted more than 273 million people,It&#39;s time to change some passwords.,https://www.engadget.com/img/gallery/last-weeks-doordash-data-breach-impacted-more-than-273-million-people/l-intro-1796672767.jpg,https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/,http://www.engadget.com/rss-full.xml,2026-12-07T19:46:55Z,0,Tech
+Buying a used GPU? Here's what you should look out for,"Looking to save money on a high-end graphics card? Learn how to spot fake chipsets, check for warranty coverage and avoid heat-damaged GPUs.",https://www.engadget.com/img/gallery/buying-a-used-gpu-heres-what-you-should-look-out-for/l-intro-1794825123.jpg,https://www.engadget.com/2335305/buying-used-gpu-what-to-look-for/,http://www.engadget.com/rss-full.xml,2026-12-07T19:30:00Z,0,Tech
+Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz,Iran posted photos and video of a beached US Saronic Corsair drone boat.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/,https://arstechnica.com/feed/,2026-12-07T19:02:43Z,5,Tech
+Intel's rumored 52-core CPU could beat AMD at its own game,"Rumors about Intel&#39;s Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",https://www.engadget.com/img/gallery/intels-rumored-52-core-cpu-could-beat-amd-at-its-own-game/l-intro-1796663095.jpg,https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/,http://www.engadget.com/rss-full.xml,2026-12-07T19:00:00Z,0,Tech
+Wing and DoorDash ramp up as drone delivery goes mainstream,Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027. ,,https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/,https://techcrunch.com/feed/,2026-12-07T18:39:09Z,5,Tech
+Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street,"This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",,https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/,https://techcrunch.com/feed/,2026-12-07T18:37:57Z,5,Tech
+The PlayStation 5 is back in stock,"The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. Thankfully, the digital edition console is back in stock and available to purchase at Sony&#39;s PS Direct site for $599.99, its current MSRP. We&#39;re […]",,https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy,https://www.theverge.com/rss/index.xml,2026-12-07T18:30:58Z,6,Tech
+Analogue’s gorgeous DAC finally puts Game Boy on your CRT,"Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known product that kinda sorta works the opposite way: the Analogue DAC. The company&#39;s re-releasing it on December 9th for $90, […]",,https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video,https://www.theverge.com/rss/index.xml,2026-12-07T18:27:31Z,0,Tech
+"Nvidia, Microsoft, and OpenAI team up to connect AI agents","OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing &#34;Interoperable Context&#34; standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",,https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect,https://www.theverge.com/rss/index.xml,2026-12-07T18:26:12Z,5,Tech
+HashiCorp GitHub breach exposes keys used to publish software,"Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",,https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/,https://www.bleepingcomputer.com/feed/,2026-12-07T18:25:28Z,3,Cybersecurity
+"Why your gaming monitor's refresh rate matters, and how fast does it need to be?","Wondering if a 144Hz or 240Hz gaming monitor is worth it? See how refresh rates, GPU limits and Windows 11 settings affect your games.",https://www.engadget.com/img/gallery/why-your-gaming-monitors-refresh-rate-matters-and-how-fast-does-it-need-to-be/l-intro-1796323375.jpg,https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/,http://www.engadget.com/rss-full.xml,2026-12-07T18:15:00Z,0,Tech
+Xbox now lets you sign-in with a Google or Apple account,"Xbox is making it easier to create a profile without having to register and use a Microsoft account. Starting this week, a new option to use an existing Apple or Google account is being enabled, letting you create and sign into an Xbox profile without having to create or use a Microsoft account. &#34;Eligible adults […]",,https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in,https://www.theverge.com/rss/index.xml,2026-12-07T17:57:56Z,1,Tech
+The Light Phone III now has a third-party library of apps and tools,This includes an internet radio and NYC subway tracker.,https://www.engadget.com/img/gallery/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/l-intro-1796666081.jpg,https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/,http://www.engadget.com/rss-full.xml,2026-12-07T17:55:41Z,1,Tech
+Crusader Kings 3 director admits undisclosed AI use led to low-quality writing,Admission highlights how Steam&#39;s AI disclosure rules can be insufficient.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg,https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/,https://arstechnica.com/feed/,2026-12-07T17:52:54Z,5,Tech
+"AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets","An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &#34;faster and more technically complex than the last.&#34;
+
+According to CrowdStrike Counter Adversary Operations (CAO), the &#34;human guided agentic attack&#34; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png,https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html,https://feeds.feedburner.com/TheHackersNews,2026-12-07T17:50:04Z,9,Cybersecurity
+Can your iPhone 18 Pro really replace a dedicated digital camera?,"Apple&#39;s iPhone 18 Pro can take great shots, but bigger sensors, real glass, and more control mean it&#39;s still no match over a dedicated camera in skilled hands.",https://www.engadget.com/img/gallery/can-your-iphone-18-pro-really-replace-a-dedicated-digital-camera/l-intro-1796318544.jpg,https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/,http://www.engadget.com/rss-full.xml,2026-12-07T17:45:00Z,1,Tech
+"F1 in Abu Dhabi: An unexpectedly good race, even if the stakes were low",The 2026 season delivered some good racing despite flawed technical regulations.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308393305-1152x648.jpg,https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/,https://arstechnica.com/feed/,2026-12-07T17:17:43Z,0,Tech
+Why your Fire TV Stick keeps losing its Wi-Fi connection,"When your Fire TV Stick won&#39;t stay connected to Wi-Fi, the cause can be hard to spot. These troubleshooting tips can help you get streaming again.",https://www.engadget.com/img/gallery/why-your-fire-tv-stick-keeps-losing-its-wi-fi-connection/l-intro-1796325776.jpg,https://www.engadget.com/2335284/fire-tv-stick-wifi-disconnecting-5ghz-fixes/,http://www.engadget.com/rss-full.xml,2026-12-07T17:15:00Z,6,Tech
+SpaceX and Tesla have ended those merger talks ,&#34;The parties were unable to reach agreement on price and other terms.&#34;,https://www.engadget.com/img/gallery/spacex-and-tesla-have-ended-those-merger-talks/l-intro-1796663586.jpg,https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/,http://www.engadget.com/rss-full.xml,2026-12-07T17:13:57Z,0,Tech
+The plummeting price of bitcoin has put Trump Media in a difficult spot,"TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company&#39;s bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",,https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/,https://techcrunch.com/feed/,2026-12-07T17:00:03Z,5,Tech
+Reddit is expanding age verification and working on parental controls,The company said the step would help it move to a logged-in only experience.,https://www.engadget.com/img/gallery/reddit-is-expanding-age-verification-and-working-on-parental-controls/l-intro-1796419250.jpg,https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/,http://www.engadget.com/rss-full.xml,2026-12-07T17:00:00Z,5,Tech
+Reddit is now using age prediction globally,"Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are based on signals like how old an account […]",,https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions,https://www.theverge.com/rss/index.xml,2026-12-07T17:00:00Z,0,Tech
+"Reddit tightens teens’ access to chat, mature content, and more","The social platform is disabling teens&#39; access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",,https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/,https://techcrunch.com/feed/,2026-12-07T17:00:00Z,0,Tech
+Kindle books are getting their own version of a director’s commentary with ‘Author Notes’,"Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",,https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/,https://techcrunch.com/feed/,2026-12-07T16:46:51Z,0,Tech
+What the little brown box icon means on your Windows files,"Windows uses all kinds of icons in File Explorer, with one indicating that your cloud files might not be working like you think.",https://www.engadget.com/img/gallery/what-the-little-brown-box-icon-means-on-your-windows-files/l-intro-1796322805.jpg,https://www.engadget.com/2335205/what-brown-box-icons-means-on-windows/,http://www.engadget.com/rss-full.xml,2026-12-07T16:45:00Z,3,Tech
+Dyson CameraJet toothbrush review: Clever tech and some first-gen teething issues,Dyson CameraJet toothbrush forces you to relearn how to you brush your teeth.,https://www.engadget.com/img/gallery/dyson-camerajet-toothbrush-review-clever-tech-and-some-first-gen-teething-issues/l-intro-1796660068.jpg,https://www.engadget.com/2337993/dyson-camerajet-toothbrush-review/,http://www.engadget.com/rss-full.xml,2026-12-07T16:30:00Z,1,Tech
+Apple Watch not pairing with your iPhone? Try these fixes first,"Before assuming the worst about your new Apple Watch, try these common fixes for Apple Watch and iPhone pairing issues that often restore connectivity.",https://www.engadget.com/img/gallery/apple-watch-not-pairing-with-your-iphone-try-these-fixes-first/l-intro-1796322668.jpg,https://www.engadget.com/2335172/apple-watch-not-pairing-to-iphone-fixes/,http://www.engadget.com/rss-full.xml,2026-12-07T16:15:00Z,6,Tech
+"⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More","How much can go wrong while you&#39;re doing everything you&#39;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&#39;s security news.
+
+What&#39;s worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg,https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html,https://feeds.feedburner.com/TheHackersNews,2026-12-07T16:12:42Z,7,Cybersecurity
+Open Doors: Smart Home Session Tokens in the Clear,"Read how the Cisco Live APJC Agentic SOC traced clear-text smart home tokens to their owners using Splunk, Endace and OSINT. ",,https://blogs.cisco.com/security/clapjc-agentic-soc-open-doors/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:58Z,0,Cybersecurity
+"Mail in the Clear: Five Mailboxes, One Unencrypted Connection","Read how the Cisco Live APJC SOC confirmed clear-text IMAP logins with Splunk and Endace, then notified the attendee using Splunk Enterprise SOAR.",,https://blogs.cisco.com/security/clapjc-agentic-soc-mailboxes/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:57Z,0,Cybersecurity
+"Agents Prepared, Humans Decided: Inside the Cisco Live APJC 2026 Agentic SOC","Read how Cisco Cloud Control and Splunk Enterprise Security powered the live Agentic SOC at Cisco Live APJC, to deliver unified TDIR across live event traffic.",,https://blogs.cisco.com/security/clapjc-agentic-soc/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:44Z,1,Cybersecurity
+High-Volume Reconnaissance: Analyzing a Massive /16 Scan,"Discover how the Cisco Live Agentic SOC used the Firewall, Endace PCAP, and Corelight to uncover and neutralize an internal dual-stack /16 port scan. ",,https://blogs.cisco.com/security/clapjc-agentic-soc-scan/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:42Z,0,Cybersecurity
+When Encrypted Traffic Speaks: Cisco + Corelight at Cisco Live,Read how pairing the Cisco Secure Firewall Encrypted Visibility Engine with Corelight Zeek decoded cleartext IoT telemetry at Cisco Live Melbourne.,,https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:26Z,0,Cybersecurity
+Automating Access Control Maintenance at Cisco Live AJPC 2026,Learn how the Cisco Live SOC used the Policy Change Impact Analyzer in Security Cloud Control to safely simulate firewall access control changes. ,,https://blogs.cisco.com/security/clapjc-agentic-soc-access-control/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:25Z,1,Cybersecurity
+Setting Up Your Local AI SOC Agent,"Organizational AI is still maturing. Here are five ways to give a local AI assistant the tools to work in your SOC, and how to keep its secrets safe. ",,https://blogs.cisco.com/security/clapjc-agentic-soc-local-ai-agent/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:19Z,0,Cybersecurity
+From Alert to Report in Minutes: AI-driven SecOps at Cisco Live APJC,"Read how a tier 1 analyst was able to get from alert to report in minutes inside a live event SOC with Splunk ES, AI triage and an MCP-connected assistant. ",,https://blogs.cisco.com/security/clapjc-agentic-soc-tier1/,https://blogs.cisco.com/security/feed,2026-12-07T16:00:13Z,5,Cybersecurity
+The Light Phone is getting its own kind of app store,"Light, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS, ranging from internet radio streaming and to-do lists to tip calculators, audiobooks, and brain games. First […]",,https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library,https://www.theverge.com/rss/index.xml,2026-12-07T16:00:00Z,6,Tech
+OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations,"OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",,https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/,https://techcrunch.com/feed/,2026-12-07T15:47:33Z,5,Tech
+Amazon Ring vs. Blink security cameras: What are the differences?,"Debating between Blink and Ring for home security? See how their new 4K cameras, drones, cloud plans, local storage and Alexa limits compare.",https://www.engadget.com/img/gallery/amazon-ring-vs-blink-security-cameras-what-are-the-differences/l-intro-1796322506.jpg,https://www.engadget.com/2335171/ring-vs-blink-security-cameras-differences/,http://www.engadget.com/rss-full.xml,2026-12-07T15:45:00Z,3,Tech
+The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started,"The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. It was a strangely anticlimactic end to a potential blockbuster merger that, on the surface, appeared inevitable. […]",,https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict,https://www.theverge.com/rss/index.xml,2026-12-07T15:44:09Z,6,Tech
+The New York Times Company is buying Letterboxd for $330 million,The social network for film fans will remain free to use.,https://www.engadget.com/img/gallery/the-new-york-times-company-is-buying-letterboxd-for-330-million/l-intro-1796657898.jpg,https://www.engadget.com/2337865/the-new-york-times-company-is-buying-letterboxd-for-dollar330-million/,http://www.engadget.com/rss-full.xml,2026-12-07T15:39:12Z,5,Tech
+Apple and Sony’s latest noise-canceling earbuds have never been cheaper,"If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While that deal had a weeklong […]",,https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-07T15:20:46Z,6,Tech
+"2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",The new GT-S is more performance-focused than the Grand Touring. ,https://cdn.arstechnica.net/wp-content/uploads/2026/12/LM26-452_GravityEPKMY27_MountainTerrace_851A4035_GTS_EXT-1152x648.jpg,https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/,https://arstechnica.com/feed/,2026-12-07T15:15:45Z,0,Tech
+Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem,"Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game&#39;s launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",,https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/,https://www.bleepingcomputer.com/feed/,2026-12-07T15:00:10Z,6,Cybersecurity
+DoorDash hack allegedly exposed 274 million email addresses,Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...],,https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/,https://www.bleepingcomputer.com/feed/,2026-12-07T14:51:42Z,3,Cybersecurity
+Is it safe to use a cheap charger on your iPhones?,"Your iPhone is a big investment, so the charger matters. Here is how to tell a smart bargain from a risky one before you spend a single dime.",https://www.engadget.com/img/gallery/is-it-safe-to-use-a-cheap-charger-on-your-iphones/l-intro-1796321774.jpg,https://www.engadget.com/2335151/is-it-safe-use-cheap-chargers-iphones/,http://www.engadget.com/rss-full.xml,2026-12-07T14:45:00Z,5,Tech
+How I helped make a documentary about the history of arcades,"Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/ArcadeDreamslead-1152x648.png,https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/,https://arstechnica.com/feed/,2026-12-07T14:37:31Z,0,Tech
+The New York Times is acquiring Letterboxd for $330M,"Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today. ",,https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/,https://techcrunch.com/feed/,2026-12-07T14:35:25Z,5,Tech
+DoorDash data breach leaks over 273M users’ addresses,"Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",,https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/,https://techcrunch.com/feed/,2026-12-07T14:33:53Z,5,Tech
+Tidal is kicking AI music off its streaming service,"About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/,https://arstechnica.com/feed/,2026-12-07T14:27:44Z,5,Tech
+Method Security Hits $1.4 Billion Valuation With $140 Million Series B,"The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.
+The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek.
+",,https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/,https://www.securityweek.com/feed/,2026-12-07T14:26:42Z,1,Cybersecurity
+LG’s battery business resumes partial production after cyberattack,"LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",,https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/,https://techcrunch.com/feed/,2026-12-07T14:18:44Z,0,Tech
+Why you shouldn't delay your Windows updates (and what can happen if you do),"Should you delay Windows updates after a bad patch? Pausing briefly is okay, but skipping them leaves known exploits open and risks app and driver problems.",https://www.engadget.com/img/gallery/why-you-shouldnt-delay-your-windows-updates-and-what-can-happen-if-you-do/l-intro-1796319621.jpg,https://www.engadget.com/2335143/why-shouldnt-delay-windows-updates/,http://www.engadget.com/rss-full.xml,2026-12-07T14:15:00Z,2,Tech
+"Tesla, SpaceX call off merger over disagreements on valuation",Tesla said it is also dissolving its special committee that was formed to handle the merger. ,,https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/,https://techcrunch.com/feed/,2026-12-07T14:09:15Z,5,Tech
+"Cohere updates its open-source transcription model, launches a nano version","Cohere&#39;s Transcription model has a mode to clean speech, which is suitable for dictation",,https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/,https://techcrunch.com/feed/,2026-12-07T14:00:00Z,1,Tech
+This is the easiest way to add a CarPlay screen to your motorcycle,Why should car drivers get all the benefits? This simple solution lets cyclists enjoy Apple CarPlay&#39;s features while keeping safety front and center.,https://www.engadget.com/img/gallery/this-is-the-easiest-way-to-add-a-carplay-screen-to-your-motorcycle/l-intro-1796321174.jpg,https://www.engadget.com/2335134/add-carplay-screen-motorcycle-easiest-way/,http://www.engadget.com/rss-full.xml,2026-12-07T13:45:00Z,1,Tech
+The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It,"Attackers using AI only have to change one thing to beat a single-stage detection.
+
+An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg,https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html,https://feeds.feedburner.com/TheHackersNews,2026-12-07T13:44:30Z,11,Cybersecurity
+The New York Times is buying Letterboxd for $330 million,"The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you&#39;ve watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options. The NYT says Letterboxd will continue operating as a standalone platform with the same leadership team […]",,https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition,https://www.theverge.com/rss/index.xml,2026-12-07T13:38:39Z,5,Tech
+Wing and DoorDash are expanding drone delivery to seven new cities in 2027,"DoorDash is expanding its partnership with Wing, the drone delivery offshoot from Alphabet, scaling to 50 communities across 10 major cities in 2027, the companies said Monday. Starting next year, Wing drones bearing DoorDash orders will fly over Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix, and Philadelphia, joining existing operations in Dallas-Fort Worth, Atlanta, and […]",,https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities,https://www.theverge.com/rss/index.xml,2026-12-07T13:36:48Z,5,Tech
+DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards,"Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.
+The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek.
+",,https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/,https://www.securityweek.com/feed/,2026-12-07T13:25:47Z,3,Cybersecurity
+"SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth","Musk thinks merger &#34;would be a good idea,&#34; but Tesla&#39;s shareholders might not.",https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg,https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/,https://arstechnica.com/feed/,2026-12-07T13:20:40Z,0,Tech
+3 cool ways to customize your iPhone's lock screen in iOS 27,"Apple&#39;s iPhone wallpaper options have quietly gotten a lot more interesting, and iOS 27 pushes them further, with most of the best ideas working in iOS 26 too.",https://www.engadget.com/img/gallery/3-cool-ways-to-customize-your-iphones-lock-screen-in-ios-27/l-intro-1796302770.jpg,https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/,http://www.engadget.com/rss-full.xml,2026-12-07T13:15:00Z,1,Tech
+"QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption. ,,https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/,https://techcrunch.com/feed/,2026-12-07T13:00:00Z,5,Tech
+2026 was the make-or-break year for foldable phones,"This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple&#39;s arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all that anyone uses, we&#39;ll point to […]",,https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026,https://www.theverge.com/rss/index.xml,2026-12-07T13:00:00Z,6,Tech
+TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution,"TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.
+
+The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.
+
+&#34;Successful exploitation could allow an attacker to execute code on affected devices over a network.",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png,https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html,https://feeds.feedburner.com/TheHackersNews,2026-12-07T12:56:26Z,15,Cybersecurity
+US Power Giant NRG Reveals Customer Data Theft,"The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.
+The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek.
+",,https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/,https://www.securityweek.com/feed/,2026-12-07T12:49:10Z,5,Cybersecurity
+Why your next set of tires might have Bluetooth,Pirelli thinks you&#39;re ready to enter the smart tire era. ,https://www.engadget.com/img/gallery/why-your-next-set-of-tires-might-have-bluetooth/l-intro-1796401425.jpg,https://www.engadget.com/2336133/pirelli-cyber-tire-first-drive/,http://www.engadget.com/rss-full.xml,2026-12-07T12:30:00Z,0,Tech
+Welcome to the age of AI paranoia,"Hollywood has increasingly embraced AI, but many people have made it clear that they won&#39;t support entertainment that in any way uses machine-generated assets, which is probably why many studios aren&#39;t open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn&#39;t […]",,https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia,https://www.theverge.com/rss/index.xml,2026-12-07T12:30:00Z,5,Tech
+TeamViewer urges customers to patch max severity RCE chain,Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...],,https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/,https://www.bleepingcomputer.com/feed/,2026-12-07T12:21:42Z,4,Cybersecurity
+"It's been a long wait, but here's the Beyond the Spider-Verse trailer","“You always gotta make a choice, Miles, or the choice will make you.”",https://cdn.arstechnica.net/wp-content/uploads/2026/12/beyond2-1152x648.jpg,https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/,https://arstechnica.com/feed/,2026-12-07T12:18:49Z,5,Tech
+Tesla and SpaceX give up on their mega merger,"Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk&#39;s companies separate for now. Musk, who serves as CEO of both companies, had previously called the merger &#34;a good idea,&#34; but admitted that the required shareholder approval for any deal was &#34;a high hurdle to try to achieve.&#34; Special committees had been […]",,https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger,https://www.theverge.com/rss/index.xml,2026-12-07T12:14:03Z,1,Tech
+A new cryptography clock starts ticking as AI labs accelerate post-quantum shift,"
+		
+					  
+						
+
+
+
+
+Enterprises are now facing two competing clocks for post-quantum cryptography. One is the government timeline, which gives many organizations until around 2030 to complete migration from vulnerable cryptographic systems. 
+
+
+
+The other emerged this week, as OpenAI, Anthropic, Google, Microsoft, and Cloudflare advanced their own deadlines after warnings that AI systems are beginning to uncover weaknesses in some forms of traditional cryptography. Increasingly, it is the second clock that may matter most.
+
+
+
+In a joint statement, OpenAI and Anthropic said that their researchers found the weaknesses separately while testing unreleased models. The statement did not name the algorithms affected.
+
+
+
+“The weaknesses are in the underlying mathematics and have always existed,” the companies said, adding that the findings do not affect NIST’s post-quantum standards and are not an immediate threat to the public.
+
+
+
+Browser makers, certificate authorities, cloud providers and AI labs have set cryptographic deadlines for 2027 in the five days since the NSA warned that AI companies had found weaknesses in some widely used cryptography, years ahead of most government timelines.
+
+
+
+Executive Order 14412, signed in June, gives US federal agencies until December 31, 2030, to move their most sensitive systems to post-quantum encryption, and until December 31, 2031, for authentication.
+
+
+
+The 2027 clock
+
+
+
+The two labs are moving well ahead of the 2030 deadline. They said they are “aggressively bringing forward the migration of our own systems from several years out to the first half of 2027,” with critical systems finishing earlier.
+
+
+
+The first hard deadline for everyone else lands in March. Google said on December 3 that Chrome will stop trusting certificate authority keys that use ECDSA P-256 from March 15, 2027, and show a full-page warning on sites whose certificates chain to them. Microsoft said a day later that Edge and apps built on WebView2 will follow on the same date.
+
+
+
+Cloudflare, too, said it will be fully post-quantum by the end of 2027 and will require critical vendors to use post-quantum cryptography by then.
+
+
+
+“Earlier this year, we announced we planned to be fully post-quantum by 2029. We are accelerating that plan to complete the work next year, 2027,” Cloudflare said in the statement.
+
+
+
+Nicholas DiCola, chief AI security and customers officer at Zero Networks, said the larger near-term risk lies in authentication.
+
+
+
+“Encryption doesn’t only keep secrets. It’s how systems prove who they are: signatures on software updates, certificates, identity tokens, firmware,” he said. “If that layer weakens, the damage looks like a ‘trusted’ update that isn’t, or a valid-looking identity that isn’t valid.”
+
+
+
+Governments split on the clock
+
+
+
+Australia’s Signals Directorate said in a blog post that frontier AI systems are “now also showing they can find weaknesses in some traditional asymmetric cryptography.” It told Australian organizations to have a refined post-quantum transition plan by the end of 2026, and asked vendors to deliver post-quantum capability through updates to products already in use.
+
+
+
+Germany’s BSI said it sees “no immediate and widespread threat,” but urged high-risk applications to migrate as early as possible and warned that further AI advances could force quantum-based schedules to be shortened substantially. Its national guideline targets the end of 2030 for high-risk systems.
+
+
+
+The UK’s NCSC has kept its existing migration milestones of 2028, 2031 and 2035.
+
+
+
+India’s CERT-In was more specific. Its critical-severity advisory on Dec. 4 told website operators, hosting providers and certificate authorities to check their certificate chains for ECDSA P-256 keys and move server keys away from P-256, citing Chrome’s announcement among its references.
+
+
+
+Which clock to follow
+
+
+
+Sakshi Grover, research director for IDC Asia/Pacific cybersecurity services, said the labs’ and Cloudflare’s dates show the pace is possible but do not fit most enterprises, and that the executive order covers only specified federal systems. She advised CISOs to set milestones by exposure and replacement time.
+
+
+
+“Use 2029 as a planning benchmark for broad migration, informed by Google’s target, then set earlier dates wherever a specific dependency demands them,” she said.
+
+
+
+Many enterprises have yet to begin. More than half of the 297 security leaders in a Gartner survey earlier this year had not started any post-quantum work. Only 14% of respondents to IDC’s October Data Security and Privacy Survey said they were prepared, Grover said.
+
+
+
+“Organizations that treat 2030 as the starting point will likely run out of time,” Grover added.
+
+
+
+The NSA warning “indicates that AI-powered cryptoanalysis is shrinking the runway CIOs have had to address postquantum cryptography,” Gartner analysts wrote in a Dec. 3 research note. They advised clients to deploy ML-KEM across their estates by 2030 and ML-DSA by 2032.
+
+
+
+What remains unknown
+
+
+
+No government or company has said which algorithms are affected. Cryptographer Filippo Valsorda argued last week that the NSA’s advisory points to 256-bit curves such as P-256, X25519 and Ed25519. None of the agencies or labs has confirmed that reading.
+
+
+
+The labs acknowledged they may not be alone. “AI is advancing quickly, and American labs are not the only research labs,” their statement said.
+
+
+
+Joe Chen, CTO of Trellix, said the gap shapes the response.
+
+
+
+“The agencies haven’t named the algorithms involved, so organizations must be able to replace any of them fast,” he said. “That starts with engineering teams knowing every place their systems use cryptography, because you can’t replace what you can’t find.”
+
+
+
+“Keeping attack methods confidential may reduce immediate misuse, but it also limits defenders’ ability to determine whether their systems are affected,” Grover said.
+
+
+
+She urged CISOs to ask suppliers for evidence of their cryptographic inventory, migration progress and ability to update affected products.
+
+
+
+“The labs’ screening should inform the risk assessment, not close it,” she said.
+",https://www.csoonline.com/wp-content/uploads/2026/08/4201761-0-28059900-1786538329-shutterstock_2280555503.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257312/a-new-cryptography-clock-starts-ticking-as-ai-labs-accelerate-post-quantum-shift.html,https://www.csoonline.com/feed/,2026-12-07T12:08:05Z,20,Cybersecurity
+Mixpanel Resets Credentials in Response to Cyberattack,"Hackers exploited a vulnerability in third-party, open source software to access its systems.
+The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek.
+",,https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/,https://www.securityweek.com/feed/,2026-12-07T12:00:38Z,10,Cybersecurity
+The biggest game of the year is made up of the tiniest details,"There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I&#39;ve died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That&#39;s all typical GTA stuff. But […]",,https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee,https://www.theverge.com/rss/index.xml,2026-12-07T12:00:00Z,5,Tech
+CISA sounds the alarm on exploited Azure and PingIDM flaws,"
+		
+					  
+						
+
+
+
+
+Microsoft has remediated a critical Azure API Management vulnerability that attackers exploited to access sensitive customer secrets, prompting the US Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities catalog alongside two severe Ping Identity bugs under active attack.
+
+
+
+The other two vulnerabilities affect PingIdentity’s PingIDM identity management platform and could allow authenticated, lower-privileged users to execute arbitrary scripts or bypass field-level access controls to obtain elevated privileges.
+
+
+
+The Azure vulnerability, tracked as CVE-2026-139934, carries a CVSS score of 9.8, while both PingDM flaws have CVSS scores of 9.3. CISA added all three to its catalog based on evidence of active exploitation, giving federal civilian executive agencies until December 7 to address them.
+
+
+
+Azure flaw exposed administrative functions and stored secrets
+
+
+
+The Azure API Management vulnerability is an incorrect authorization weakness that could allow an unauthenticated remote attacker to send specially crafted requests and perform unauthorized administrative operations against affected instances.
+
+
+
+CVE-2026-139934 affects Azure API Management’s Classic Developer, Basic, Standard, and Premium tiers. The newer v2 and Consumption tiers are not affected.
+
+
+
+Microsoft said it identified the security issue on November 18 and closed the access path the following day through a platform-side remediation. However, the fix does not automatically invalidate credentials that attackers may have accessed before it was deployed.
+
+
+
+The potentially exposed information includes secrets in API Management’s Named Values, client secrets associated with identity providers and OpenID Connect providers, subscription keys, and tokens used to access direct management APIs.
+
+
+
+The exploitation has also been linked to attacks against Norwegian energy companies. Norway’s National Security Authority (NSM) identified Equinor and Skagerak Energi among the organizations affected, warning that an unidentified threat actor had been targeting access tokens, secrets, and Named Values stored in Azure API Management.
+
+
+
+Microsoft has advised potentially affected customers to review their Azure Service Health notifications, rotate exposed credentials and secrets, and investigate suspicious activity involving systems accessible through those credentials.
+
+
+
+PingIDM flaws let lower-privileged users bypass security controls
+
+
+
+The two other vulnerabilities affect Ping Identity’s PingIDM identity management platform, with both involving weaknesses in how the software enforces permissions.
+
+
+
+CVE-2026-80325 is an incorrect permission assignment vulnerability that could allow an authenticated user to abuse policy object validation to execute arbitrary scripts on the Identity Management server, potentially gaining unauthorized control over the application.
+
+
+
+The second flaw, CVE-2026-80326, involves improper preservation of permissions for managed object fields. It could allow a lower-privileged user to bypass field-level access controls when managed objects are copied, potentially obtaining elevated privileges or unauthorized control over the application.
+
+
+
+Ping Identity addressed the vulnerabilities through its PingIDM-SECADV202607 security advisory, which identifies fixed releases including versions 8.1.2, 8.0.3, and 7.5.4. However, organizations upgrading existing installations must also apply a configuration change to ensure the fixes take effect. Fresh installations of the fixed releases are unaffected by default.
+",https://www.csoonline.com/wp-content/uploads/2026/10/4231510-0-73401300-1791361673-shutterstock_2787623331.jpg?quality=50&strip=all,https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html,https://www.csoonline.com/feed/,2026-12-07T11:54:36Z,27,Cybersecurity
+Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware,"Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.
+
+&#34;Poland was ruled for years by an organized criminal group,&#34; Tusk wrote in an X post, referring to the Law and Justice (",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg,https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html,https://feeds.feedburner.com/TheHackersNews,2026-12-07T11:39:40Z,1,Cybersecurity
+NRG Energy discloses data breach exposing customer information,Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...],,https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/,https://www.bleepingcomputer.com/feed/,2026-12-07T11:18:27Z,7,Cybersecurity
+CISA Adds Exploited Azure API Management Vulnerability to KEV,"Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.
+The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek.
+",,https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/,https://www.securityweek.com/feed/,2026-12-07T11:03:36Z,10,Cybersecurity
+ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening,DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.,,https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/,https://www.wired.com/feed/category/security/latest/rss,2026-12-07T11:00:00Z,0,Cybersecurity
+Critical PingIDM Vulnerabilities Exploited in Attacks,"The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.
+The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/,https://www.securityweek.com/feed/,2026-12-07T10:49:47Z,7,Cybersecurity
 "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256","Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.
 The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek.
 ",,https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/,https://www.securityweek.com/feed/,2026-12-07T09:35:00Z,1,Cybersecurity
+CISA warns of Microsoft Azure vulnerability exploited in attacks,The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...],,https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-07T09:34:17Z,11,Cybersecurity
 CISA warns of actively exploited Microsoft Azure vulnerability,The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...],,https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/,https://www.bleepingcomputer.com/feed/,2026-12-07T09:34:17Z,8,Cybersecurity
 Beyond the Spider-Verse’s first trailer asks what makes Miles a hero,"The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film&#39;s sprawling multiverse of Spider-Men, it&#39;s more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New […]",,https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero,https://www.theverge.com/rss/index.xml,2026-12-07T09:00:02Z,6,Tech
 Microsoft warns of Exchange Server zero-day exploited in attacks,"On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",,https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-07T08:30:41Z,11,Cybersecurity
