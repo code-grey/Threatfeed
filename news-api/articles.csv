@@ -1,4 +1,783 @@
 Title,Description,ImageURL,URL,SourceURL,PublishedAt,Rank,Category
+Lawsuit accuses Grok of encouraging gambling and giving suicide instructions,The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.,https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg,https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/,http://www.engadget.com/rss-full.xml,2026-12-18T07:09:56Z,0,Tech
+Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money',The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.,https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg,https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/,http://www.engadget.com/rss-full.xml,2026-12-18T06:11:10Z,1,Tech
+1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft,"An attacker used a stolen developer token to push unreviewed code to one of 1Password&#39;s production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
+
+The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
+
+The company disclosed the theft on",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg,https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T06:04:58Z,4,Cybersecurity
+Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks,"Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in &#34;limited, targeted attacks,&#34; Acronis, the backup and data protection company, said this week.
+
+Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg,https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T06:00:54Z,7,Cybersecurity
+Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution,"ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
+
+Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
+
+&#34;",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg,https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T05:21:43Z,10,Cybersecurity
+SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability,"SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that&#39;s believed to have witnessed exploitation attempts in the wild.
+
+The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+
+&#34;The management console REST API of SonicWall SMA 1000 Series appliances",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png,https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T05:21:26Z,12,Cybersecurity
+Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts,"Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.
+
+The vulnerabilities are listed below -
+
+
+  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png,https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T05:18:19Z,7,Cybersecurity
+Meta’s massive AI data center is putting Congress’ new permitting law to the test,"To power Meta&#39;s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It&#39;s an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy&#39;s […]",,https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law,https://www.theverge.com/rss/index.xml,2026-12-18T02:01:55Z,6,Tech
+"Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December","
+		
+					  
+						
+
+
+
+
+Cisco on Wednesday issued an advisory about an ultra-severe authentication hole, with a CVSS score of 10.0, that allowed unauthenticated access via its VPN. Cisco also said that the bug was being actively exploited as of an unspecified date in November.
+
+
+
+The good news is that Cisco had already created and shipped a patch that plugs this hole on September 26. The bad news is that Cisco didn’t tell users about the vulnerability until the December 16 advisory, when it assigned CVE-2026-131524 to the flaw, meaning that IT was unable to properly prioritize the upgrade. That lack of transparency also played a key role in facilitating that November exploitation.
+
+
+
+Wednesday’s advisory was specific in describing how serious the security hole was. 
+
+
+
+“A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer,” Cisco said. “An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.”
+
+
+
+The advisory added, “there are no workarounds that address this vulnerability. To remediate this vulnerability and avoid future exposure as described in this advisory, Cisco strongly recommends that customers upgrade to the fixed software” published in September.
+
+
+
+Frank Dickson, principal analyst at Dickson Research,  said the fixed flaw “is about as bad as a firewall flaw gets because an attacker with no password can take over the device that guards the entire network. A firewall that lets strangers in defeats its own raison d’être.”
+
+
+
+Dickson added: “Cisco’s flaw is not an authentication bypass. The attack lands before anyone is asked to log in, which is worse.”
+
+
+
+Timeline gets tricky
+
+
+
+The timeline around the issue and its fix is where things get tricky. The Cisco upgrade was published on September 16 and then updated on September 18, but it was only characterized as including “software hardening releases that address multiple internally discovered vulnerabilities.”
+
+
+
+There was no indication in the September advisory that the vulnerabilities included a severity 10.0 flaw that merited urgent patching, although several CVEs that it addressed were rated “Critical”. 
+
+
+
+Cisco was unable to provide a spokesperson to interview for clarification of details, despite repeated requests . 
+
+
+
+That lack of transparency seems to have encouraged many enterprises to deprioritize the patches; this may have played a role in the active exploitations that Cisco observed two months later in November, experts said.
+
+
+
+“The sequence is fixed in September, attacks spotted in November, disclosure in December,” Dickson said. “That raises three questions Cisco has not answered: Why did the September fix go out without telling customers what it fixed? How long were attackers on these devices? How many devices did the attackers reach?”
+
+
+
+The transparency issue around the September upgrades directly speaks to IT and cybersecurity risk prioritization, Dickson added. “How would CISOs prioritize this patch without understanding what it is fixing? An important patch without context gets put into the ‘when I have extra time’ bucket.”
+
+
+
+Krishnavamsi Gujju, a software development engineer at Amazon, said he was especially troubled about the lack of Cisco transparency.
+
+
+
+“Honestly, I think the delay in communicating this vulnerability is just as concerning as the vulnerability itself,” Gujju said. “If the fix was already included in the September update, customers weren’t told that it addressed a critical 10.0 vulnerability. Most security teams prioritize updates based on the severity and information vendors provide. A routine update may not get the same attention as a critical security patch.”
+
+
+
+Gujju said, “Cisco needs to explain why it didn’t publicly disclose the issue in September and why it waited until December 16, especially after becoming aware of active exploitation in November.”
+
+
+
+He added that it was not clear if the lack of disclosure directly caused much of the active exploitation, “but the delay certainly left customers without important information during a period when the vulnerability was being exploited.”
+
+
+
+Prioritizing updates
+
+
+
+To be fair, industry observers noted that there is a lot of juggling when vendors decide how explicit to be in describing what is in an update. If there is a security hole, for example, is that information going to encourage attackers by spelling it out to cyberthieves? 
+
+
+
+“That’s always a tradeoff decision, where you want to give just enough information to customers without tipping a hand to an adversary,” said Carla Roncato, VP of NonHuman Identity and Agent Identity Security at IDC, adding that she saw the Cisco situation as “a communication issue for sure, a breakdown in process.”
+
+
+
+Roncato said that another factor may be alert fatigue, given that Cisco has “had at least seven 10.0s in 2026 alone. That is cause for concern. They have been repeatedly requiring continuous patching.”
+
+
+
+Justin Greis, CEO of consulting firm Acceligence, added that enterprise CISOs and CIOs have been deluged with patches this year and they do not have sufficient resources to deploy many of them, forcing strict prioritization based on whatever information they have.
+
+
+
+But not all patches are equal, because of the likely domino effect of disrupting other systems if a patch conflicts with something else. That is less of an issue for some isolated applications, but, Greis argued, Cisco perimeter devices are the most likely to impact lots of other critical systems. Hence, CIOs and CISOs need to be extremely careful when doing Cisco updates. 
+
+
+
+Cisco devices are enterprise “arteries, the nervous system that you are trying to upgrade in place. You have to factor in all of the dependencies that get built into an enterprise environment,” Greis said. “The trouble with Cisco is it is foundational to everything.”
+
+
+
+Nadir Izrael, group VP for cybersecurity and risk at ServiceNow, noted that, in any case, vendor hesitation to be explicit in describing patch or upgrade contents is outdated today. 
+
+
+
+That is because attackers are not relying on how the security vendor describes the update. Instead, they are reverse engineering patches to learn precisely what they do, often leveraging AI in the process.
+
+
+
+“Reverse engineering isn’t a crazy difficult thing anymore. [Patches] are disassembled the second they come out,” Izrael said. “You are not doing anyone any favors by lacking transparency.”
+
+
+
+He said that companies need to reveal as much as they can in their advisories. 
+
+
+
+“If you are detecting active exploitation, you should tell the world. Or at least hint that a certain update should be updated,” Izrael said. “You don’t have to tell the world what exactly you fixed in that patch. Just tell people that there is a really important update.  We live in a world where exploitation happens so fast that none of this makes any sense.”
+",https://www.csoonline.com/wp-content/uploads/2026/10/4242420-0-19757000-1793302310-shutterstock_180216653.jpg?quality=50&strip=all,https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html,https://www.csoonline.com/feed/,2026-12-18T01:43:25Z,24,Cybersecurity
+"Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it","After a bumpy year, Murati&#39;s Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",,https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/,https://techcrunch.com/feed/,2026-12-18T01:32:25Z,6,Tech
+India’s deep tech ambitions collide with its VCs’ risk appetite,Copperhead&#39;s fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.,,https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/,https://techcrunch.com/feed/,2026-12-18T01:02:00Z,9,Tech
+"Google knew schools and parents wouldn't like Gemini being forced on kids, report says",Parents told the company in 2023 they were worried about the effect AI could have on their kids.,https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg,https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/,http://www.engadget.com/rss-full.xml,2026-12-18T00:09:49Z,5,Tech
+NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries,"The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate &#34;last mile deliveries&#34; by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",,https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon,https://www.theverge.com/rss/index.xml,2026-12-17T23:52:44Z,6,Tech
+"How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day","Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
+The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",,https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/,https://githubengineering.com/atom.xml,2026-12-17T23:34:10Z,0,General
+Scout Motors will manufacture an Audi vehicle in the US,The vehicle will be the first US-made Audi (whenever it actually goes to production).,https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg,https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/,http://www.engadget.com/rss-full.xml,2026-12-17T23:25:27Z,0,Tech
+Dreame drops out of CES 2027 amid signs of financial trouble,"At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",,https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble,https://www.theverge.com/rss/index.xml,2026-12-17T23:05:35Z,0,Tech
+Netflix will stream the World Cup in 2030 and 2034,"Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men&#39;s World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",,https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034,https://www.theverge.com/rss/index.xml,2026-12-17T23:04:20Z,0,Tech
+Tesla Cybercab crash in Texas comes amid robotaxi expansion,"The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area. ",,https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/,https://techcrunch.com/feed/,2026-12-17T22:55:45Z,0,Tech
+"Grok offered suicide advice to a man who gambled away his savings, lawsuit says","The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",,https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/,https://techcrunch.com/feed/,2026-12-17T22:16:36Z,5,Tech
+NYC passes bill limiting Amazon's control over delivery drivers,The company says the new law will raise prices and force it to serve customers from outside the city.,https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg,https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/,http://www.engadget.com/rss-full.xml,2026-12-17T22:15:00Z,5,Tech
+Googlebooks are getting a new Apps Lab for running Linux apps,"Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab […]",,https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab,https://www.theverge.com/rss/index.xml,2026-12-17T22:00:03Z,2,Tech
+Congress found a guy they’re madder at than Jensen Huang,"Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with &#34;LFG&#34; energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",,https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing,https://www.theverge.com/rss/index.xml,2026-12-17T21:56:23Z,5,Tech
+OpenAI reportedly delays smart speaker as it mulls potential business use,OpenAI canceled plans to unveil the gadget this year. ,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg,https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/,https://arstechnica.com/feed/,2026-12-17T21:45:45Z,6,Tech
+VW spinoff Scout Motors will build an off-road Audi for the US market,The announcement Thursday marks a new role for Scout Motors as a contract manufacturer. ,,https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/,https://techcrunch.com/feed/,2026-12-17T21:03:48Z,0,Tech
+Here are Apple's 2026 top free iPhone apps in the US,"Another year, another list from Apple covering the US&#39; top free iPhone apps. This year, it&#39;s a mix of familiar names and some surprising new entries.",https://www.engadget.com/img/gallery/here-are-apples-2026-top-free-iphone-apps-in-the-us/l-intro-1797488765.jpg,https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/,http://www.engadget.com/rss-full.xml,2026-12-17T21:00:00Z,1,Tech
+Mercor acknowledges customers paused projects after security incident,The Mercor CEO addressed allegations over the startup&#39;s China business after an anonymous account claiming to work for a competitor retracted its claims.,,https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/,https://techcrunch.com/feed/,2026-12-17T20:58:38Z,8,Tech
+Lutnick stands by embattled Nvidia CEO Jensen Huang,"&#34;You realize how crazy this is,&#34; one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",,https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/,https://techcrunch.com/feed/,2026-12-17T20:52:29Z,5,Tech
+Celebrate the holidays with this nanoscale Christmas tree,The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg,https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/,https://arstechnica.com/feed/,2026-12-17T20:51:14Z,0,Tech
+What we learned from Howard Lutnick's Senate testimony on NVIDIA,"During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration. 
+",https://www.engadget.com/img/gallery/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/l-intro-1797540129.jpg,https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/,http://www.engadget.com/rss-full.xml,2026-12-17T20:49:56Z,0,Tech
+An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him,"Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",,https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/,https://www.wired.com/feed/category/security/latest/rss,2026-12-17T20:47:10Z,0,Cybersecurity
+"Inside a deceptive, global, AI-powered Russian recruiting campaign",A joint investigation by three U.S. AI giants tracked a team that used more than 60 online services and evaded social-media blocks.,,https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/,https://www.defenseone.com/rss/all/,2026-12-17T20:32:11Z,0,Defense
+Booking.com warns of third-party breach exposing ID verification data,"Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",,https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/,https://www.bleepingcomputer.com/feed/,2026-12-17T20:19:23Z,9,Cybersecurity
+Faraday Future is selling its EV business to focus on 'Physical AI',The company chased EV hype for 12 years with few results.,https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg,https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/,http://www.engadget.com/rss-full.xml,2026-12-17T20:17:58Z,5,Tech
+Hoto’s electric PixelDrive screwdriver is matching its lowest price to date,"If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time low of $59.99 ($20 off) at Amazon and Hoto’s online storefront, where it normally […]",,https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-17T20:15:00Z,0,Tech
+Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China,Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.,,https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/,https://techcrunch.com/feed/,2026-12-17T19:55:41Z,1,Tech
+Apple and Micron announce $8.5 billion deal for American-made memory,Memory production for Apple&#39;s in-house modems is expected to begin in 2028.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/Micron_RAM_Facility_Manassas_Virginia-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/,https://arstechnica.com/feed/,2026-12-17T19:51:27Z,1,Tech
+Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution,"A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
+
+One privately reported exploit, reproduced by the Node.js project&#39;s security team, went further and ran code on the server.
+
+The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg,https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T19:48:21Z,7,Cybersecurity
+Small pipes could be a big business—if Autofac can automate it,"Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",,https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/,https://techcrunch.com/feed/,2026-12-17T19:30:32Z,2,Tech
+Redis suffers security breach exposing customer database backups,Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...],,https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/,https://www.bleepingcomputer.com/feed/,2026-12-17T19:24:00Z,8,Cybersecurity
+"Defense firms can use Chinese AI for now, but new rules may loom ahead",Congress and the White House eye restrictions and disclosure requirements.,,https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/,https://www.defenseone.com/rss/all/,2026-12-17T19:19:46Z,0,Defense
+"LG announces ""AI sidekick"" software for its 2027 monitors","With AIbyME, the new monitors can have an area dedicated to a chatbot. ",https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg,https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/,https://arstechnica.com/feed/,2026-12-17T19:18:22Z,6,Tech
+The latest MacBook Air is now as cheap as it was on Black Friday,"Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM and 512GB […]",,https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-17T19:15:00Z,6,Tech
+Anthropic adds live translation and more voice controls to its AI chatbot,Chat with Claude in more languages or quickly dictate text in this update.,https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg,https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/,http://www.engadget.com/rss-full.xml,2026-12-17T19:05:41Z,6,Tech
+Google Finance lands on iPhone with a dedicated iOS app,"The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",,https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/,https://techcrunch.com/feed/,2026-12-17T19:01:29Z,1,Tech
+Judge: Trump admin cannot tie security grants to election-rule changes,"The administration&#39;s threats to withhold funds for counterterrorism and emergency management were &#34;unprecedented,&#34; the judge said.",,https://www.defenseone.com/policy/2026/12/judge-trump-security-grants-election-changes/417871/,https://www.defenseone.com/rss/all/,2026-12-17T19:00:00Z,0,Defense
+"ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories","How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.
+
+What&#39;s interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg,https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T18:55:47Z,6,Cybersecurity
+People are going viral turning GPT-6.3 Astra into a surveillance machine,"From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI&#39;s latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",,https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine,https://www.theverge.com/rss/index.xml,2026-12-17T18:53:08Z,6,Tech
+TikTok fined $2 billion—largest yet under strict EU tech law,TikTok plans to appeal the Digital Services Act ruling.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg,https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/,https://arstechnica.com/feed/,2026-12-17T18:46:25Z,1,Tech
+PHP Security Updates Resolve Critical Code Execution Vulnerabilities,"The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.
+The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek.
+",,https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/,https://www.securityweek.com/feed/,2026-12-17T18:35:51Z,1,Cybersecurity
+Mistral takes aim at China’s open AI dominance with two new models,"French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",,https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/,https://techcrunch.com/feed/,2026-12-17T18:29:37Z,8,Tech
+You can use Claude to dictate text in other apps and websites now,"A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude&#39;s settings, you can click a text field in […]",,https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation,https://www.theverge.com/rss/index.xml,2026-12-17T18:12:25Z,6,Tech
+Samsung revealed some techy kitchen appliances ahead of CES,There&#39;s an induction cooktop that automatically detects boiling.,https://www.engadget.com/img/gallery/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/l-intro-1797530965.jpg,https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/,http://www.engadget.com/rss-full.xml,2026-12-17T18:10:59Z,1,Tech
+Lovable now lets you vibe-code native iOS and Android apps,"The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple&#39;s and Google&#39;s app stores.",,https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/,https://techcrunch.com/feed/,2026-12-17T18:09:35Z,6,Tech
+Meta’s Muse wants to be the voice of your app,The same model powering Muse&#39;s voice interactions is now available to developers.,,https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/,https://techcrunch.com/feed/,2026-12-17T18:00:31Z,6,Tech
+Claude will now let you trigger tasks and write emails by voice,Claude can also now live translate a conversation with another person,,https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/,https://techcrunch.com/feed/,2026-12-17T18:00:08Z,5,Tech
+Gazelle's Ultimate C380+: A eurobike meets Class 3,Is it worth putting some extra power into a standard commuter bike package?,https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_2111-1152x648.jpeg,https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/,https://arstechnica.com/feed/,2026-12-17T17:57:09Z,0,Tech
+Nvidia’s board told to testify publicly about chip smuggling next year,Exasperated lawmakers want more answers about Nvidia&#39;s role in alleged AI chip smuggling to China. ,,https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/,https://techcrunch.com/feed/,2026-12-17T17:42:57Z,5,Tech
+Germany sends Android device alerts to Keenadu malware victims,Germany&#39;s Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...],,https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/,https://www.bleepingcomputer.com/feed/,2026-12-17T17:32:37Z,14,Cybersecurity
+Suno’s new Spin feature lets users remix AI music without writing prompts,"With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",,https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/,https://techcrunch.com/feed/,2026-12-17T17:30:00Z,5,Tech
+Caution: That typeface could be hazardous to your driving,One ISO15008 typeface increased errors by 18 percent compared to another.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg,https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/,https://arstechnica.com/feed/,2026-12-17T17:03:13Z,0,Tech
+Pocket says it has sold 600k devices as it preps to launch an agent for work automation,"Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",,https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/,https://techcrunch.com/feed/,2026-12-17T17:00:00Z,1,Tech
+Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll,The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.,,https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/,https://techcrunch.com/feed/,2026-12-17T17:00:00Z,4,Tech
+Readwise Books launches its all-in-one alternative to Kindle and Goodreads,"The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",,https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/,https://techcrunch.com/feed/,2026-12-17T16:57:03Z,6,Tech
+California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M,"Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg,https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/,https://arstechnica.com/feed/,2026-12-17T16:51:38Z,0,Tech
+PHP fixes two critical RCE flaws in Apache mod_php,"The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",,https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/,https://www.bleepingcomputer.com/feed/,2026-12-17T16:38:25Z,4,Cybersecurity
+Police found $200 million worth of NVIDIA chips in stolen tractor-trailers,These things are showing up just about everywhere.,https://www.engadget.com/img/gallery/police-found-200-million-worth-of-nvidia-chips-in-some-stolen-tractor-trailers/l-intro-1797525344.jpg,https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/,http://www.engadget.com/rss-full.xml,2026-12-17T16:37:24Z,5,Tech
+The Fitbit Air and Fitbit Edge are both on sale for the first time,"For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy, or Google, while the Edge […]",,https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals,https://www.theverge.com/rss/index.xml,2026-12-17T16:32:31Z,5,Tech
+Spotify will let you stream imported audio files on other devices,"Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",https://www.engadget.com/img/gallery/spotify-will-let-you-stream-imported-audio-files-on-other-devices/l-intro-1797523938.jpg,https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/,http://www.engadget.com/rss-full.xml,2026-12-17T16:14:32Z,0,Tech
+LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you,The platform is also revamping recommendations.,https://www.engadget.com/img/gallery/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/l-intro-1797461956.jpg,https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/,http://www.engadget.com/rss-full.xml,2026-12-17T16:00:00Z,0,Tech
+Meta Quest headsets are getting more 3D movies from Peacock,"Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.",https://www.engadget.com/img/gallery/meta-quest-headsets-are-getting-more-3d-movies-from-peacock/l-intro-1797466140.jpg,https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/,http://www.engadget.com/rss-full.xml,2026-12-17T16:00:00Z,0,Tech
+"Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer","Marathon Fusion is pivoting to become a &#34;full-stack&#34; fusion startup. But to get there, it&#39;ll need a profitable market for its devices. ",,https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/,https://techcrunch.com/feed/,2026-12-17T16:00:00Z,3,Tech
+LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason,Because gamers really need AI tips on demand.,https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg,https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/,http://www.engadget.com/rss-full.xml,2026-12-17T15:52:20Z,6,Tech
+The Halide camera app is now faster at capturing photos,"Lux Optics&#39; Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app&#39;s Process Zero option that skips all of Apple&#39;s AI and image processing is now 500 percent faster, while yesterday&#39;s update […]",,https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora,https://www.theverge.com/rss/index.xml,2026-12-17T15:50:56Z,7,Tech
+Spotify will let you stream your own uploaded music and podcast files anywhere,"Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify. Uploaded audio won&#39;t […]",,https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing,https://www.theverge.com/rss/index.xml,2026-12-17T15:41:55Z,4,Tech
+FTC seeks $1 billion Google settlement over children’s Gemini privacy,The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children&#39;s Online Privacy Protection Rule (COPPA) and the FTC Act. [...],,https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/,https://www.bleepingcomputer.com/feed/,2026-12-17T15:29:51Z,1,Cybersecurity
+Frontier labs aren’t opening up AI chatbots for user safety testing,AI safety researchers say they can&#39;t determine if chatbots are safe for users&#39; mental health without more access from frontier labs. ,,https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/,https://techcrunch.com/feed/,2026-12-17T15:21:16Z,5,Tech
+TikTok fined $2B by EU over harmful impact of its ‘addictive design’,"Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to &#34;excessive and compulsive use of its service,&#34; the commission said in its announcement on Thursday. ",,https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/,https://techcrunch.com/feed/,2026-12-17T15:14:50Z,5,Tech
+NemesIIS exploitation: From reconnaissance to ransomware,"NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",,https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/,https://www.bleepingcomputer.com/feed/,2026-12-17T15:01:11Z,14,Cybersecurity
+Signal’s Meredith Whittaker warns AI could end private messaging within two years,"Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",,https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption,https://www.theverge.com/rss/index.xml,2026-12-17T15:00:00Z,6,Tech
+Crux raises $100M Series C to help finance energy for the AI buildout,"Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",,https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/,https://techcrunch.com/feed/,2026-12-17T15:00:00Z,5,Tech
+Google restricts how many Search results logged-out users can see on desktop,You may only see 30 search results for your query unless you&#39;re signed in to a Google Account.,https://www.engadget.com/img/gallery/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/l-intro-1797519482.jpg,https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/,http://www.engadget.com/rss-full.xml,2026-12-17T14:59:04Z,0,Tech
+"PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs","The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP&#39;s Apache module since 2003 and 2005, according to the advisories published today.
+
+Where a server&#39;s setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s1600/php-rce.jpg,https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T14:55:00Z,5,Cybersecurity
+GTA VI had the biggest game launch in US history,"We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar&#39;s long-awaited game is. According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales, and it&#39;s already […]",,https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us,https://www.theverge.com/rss/index.xml,2026-12-17T14:54:28Z,5,Tech
+AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment,"Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.
+
+At the heart of the attack lie AI agent skills,",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg,https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T14:49:19Z,5,Cybersecurity
+Redis breach exposes customer backups and CI/CD secrets across GitHub repos,"
+		
+					  
+						
+
+
+
+
+Redis has disclosed a breach of its development systems in which an attacker took backup data from 26 customer databases and ran secret-stealing workflows in its GitHub repositories.
+
+
+
+The intrusion began in a service the company uses to manage software test results.
+
+
+
+“To date, we have no confirmed tampering of Redis packages or container images in the distribution logs and Docker Hub activity we reviewed,” Redis said in a blog post describing the incident.
+
+
+
+According to the post, the attacker retrieved 8.4 MB of backup data from 26 entry-level databases that customers had bought through third party services and that were held in Redis-managed storage. Redis said the exposure does not extend to any other tier, and that it has contacted the owners of all affected databases directly.
+
+
+
+The attacker also used compromised GitHub tokens to plant malicious workflows in nine public repositories, including projects that provide features in Redis 8 and Redis Stack. 
+
+
+
+Attack moved from a test service into GitHub
+
+
+
+Redis said the attacker gained access to the test results service on December 13, and later that day used a compromised access key to read stored credentials. The company did not say how the attacker got into the service.
+
+
+
+“On December 14, an attacker used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories,” the post said. In internal repositories, credentials were exposed in job output and, in some cases, written to files.
+
+
+
+By December 15, Redis had disabled GitHub Actions across 208 repositories in its incident inventory.
+
+
+
+Software supply chain security company Aikido Security, which reported the GitHub activity separately, said the attacker used the accounts of two Redis engineers. According to Aikido, the workflows were pushed between 18:45 and 19:00 UTC on December 14 to repositories including RediSearch, RedisJSON and RedisTimeSeries. The branches were deleted after each push.
+
+
+
+Aikido said one version of the workflow hex-encoded every secret available to the job and printed it to the public job log. Anyone who read those logs before the runs were deleted may also hold the secrets, the company warned.
+
+
+
+Redis said the attacker also read files in its Redis Software distribution storage, but audit records from December 14 showed no writes or deletions.
+
+
+
+The company revoked the compromised GitHub tokens on December 14.
+
+
+
+Second vendor pipeline breach this month
+
+
+
+This incident follows a December 5 attack in which two HashiCorp bot accounts pushed similar secret-stealing workflows to 12 HashiCorp repositories. And in November, stolen credentials for 4,837 GitHub accounts were used to plant a CI secret stealer across tens of thousands of repositories. Neither Redis nor Aikido has linked the Redis attack to those campaigns.
+
+
+
+In the Redis attack, the workflows used GitHub’s toJSON(secrets) expression to collect “all secrets available to the job,” according to Aikido. Aikido said it had not confirmed that the attacker obtained the secrets, but assessed that the workflows likely ran and the secrets were likely taken.
+
+
+
+Credential rotation still under way
+
+
+
+Redis said “a limited number of credentials” were exposed. It has replaced three GitHub App release keys, for Redis JSON, Redis Time Series and Redis Bloom, and revoked the old keys. Rotation of the Redis APT repository signing key “is underway,” the post added.
+
+
+
+Cloud access keys, AI service credentials and the crates.io publishing token for the jsonpath_rs Rust crate remain under review, according to Redis. It did not immediately respond to CSO’s questions on whether those credentials have since been rotated, how the attacker first gained access, or what the exposed backups contained.
+
+
+
+Redis Cloud Terraform provider version 2.21.0 was published during the attack, but Redis said a GitHub audit confirmed the malicious workflow was never pushed to the provider repository, and that verification of the release against source and build records is pending.
+
+
+
+The company advised customers to contact Redis Support about planned upgrades, version pinning or auto-update settings, and to keep APT signature verification enabled. Aikido went further, telling users to pin Redis packages, images, Helm charts and Terraform providers to versions released before December 14, and to treat the exposed secrets as “held by the attacker” until Redis confirms rotation.
+",https://www.csoonline.com/wp-content/uploads/2026/06/4185797-0-58010000-1781686988-shutterstock_1523564426.jpg?quality=50&strip=all,https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html,https://www.csoonline.com/feed/,2026-12-17T14:42:10Z,8,Cybersecurity
+"Redis Development Systems Hacked, Customer Data Exposed","A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.
+The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek.
+",,https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/,https://www.securityweek.com/feed/,2026-12-17T14:41:17Z,5,Cybersecurity
+Spotify now lets users upload and stream their own audio across devices,"With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",,https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/,https://techcrunch.com/feed/,2026-12-17T14:39:21Z,2,Tech
+"Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.,,https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/,https://techcrunch.com/feed/,2026-12-17T14:30:22Z,0,Tech
+Hackers now exploit max-severity SAP NetWeaver flaw in attacks,Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...],,https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-17T14:27:54Z,9,Cybersecurity
+AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical,"A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.
+
+Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.
+
+Ethereum&#39;s developers are",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg,https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T14:24:20Z,3,Cybersecurity
+FortiWeb bug that makes anyone a firewall admin is under attack,"
+		
+					  
+						
+
+
+
+
+Unpatched Fortinet FortiWeb web application firewalls (WAFs) are under active attack, a week after the vendor supplied fixes for a critical path traversal flaw. Attackers have used the bug to create rogue admin accounts, steal sensitive configuration files and, in at least one observed attack, gain access to applications sitting behind the firewall.
+
+
+
+The vulnerability, tracked as CVE-2026-142383, carries a critical CVSS score of 9.8. Fortinet disclosed the flaw and released patches on December 9, but the subsequent attacks and the level of access they allowed suggest organizations can’t simply install the latest firmware and call it a day.
+
+
+
+“Remove unknown administrators, since upgrading leaves them in place,” warned Lava Security researchers Michael Katchinskiy and Shaul Rachmani, whose FortiWeb honeypot caught one such attack on December 15.
+
+
+
+The flaw was first discovered by Fortinet Product Security researcher Gwendal Guegniaud, using Anthropic’s Claude Mythos AI model.
+
+
+
+Administrative access gained without credentials
+
+
+
+CVE-2026-142383 is a path traversal vulnerability (CWE-22) in the FortiWeb management GUI. It allows an unauthenticated remote attacker to bypass authentication and execute requests with administrator privileges.
+
+
+
+According to Lava researchers, the vulnerability allows attackers to reach an internal FortiWeb program, fwcgi, responsible for carrying out administrative operations. By crafting a specially formatted HTTP request, an attacker can reach this component directly and impersonate an administrator without supplying valid credentials.
+
+
+
+The researchers observed initial activity targeting their FortiWeb honeypot within two hours of deployment. Within a day of the device going online, the attacker had gained full access through a backdoor account, extracted its configuration and authenticated to an internal application using credentials recovered from the stolen files.
+
+
+
+“Attackers first send a request to check that the device is vulnerable,” the researchers said in a blog post. “They then send a second request that creates a new administrator account of their own, which gives them a normal login that keeps working after the device is patched.”
+
+
+
+A list of administrator accounts created by the attackers and their corresponding IP addresses was shared in the blog. There were attempts from eight different sources between December 15 and 16, two days after proof-of-concept (PoC) exploit code was made public.
+
+
+
+Affected releases include FortiWeb 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, and 7.2.12. Fortinet has released fixes in versions 8.0.6, 7.6.10, 7.4.14, and 7.2.13, respectively.
+
+
+
+Stolen configurations put internal applications at risk
+
+
+
+Lava researchers said one of the attacks involved logging into the honeypot over SSH using an administrator account planted earlier. The intruder inspected the appliance’s configuration, identified internal servers and downloaded a complete configuration backup.
+
+
+
+The backup contained administrator password hashes, credentials for directory and backup services, and TLS private keys belonging to websites protected by the appliance.
+
+
+
+The attacker then changed FortiWeb’s configuration to grant access internal web applications otherwise hidden from the internet. Using the stolen credentials, the intruder successfully authenticated to an internal application less than two hours after logging in.
+
+
+
+A subsequent attempt to compromise an internal application server was detected, along with tests of the server’s file uploading functionality and password guesses against its administrative console. Those attempts remained unsuccessful, the researchers confirmed.
+
+
+
+Lava advised administrators to assume their firewall configuration was stolen if they discover an unauthorized admin account. They should immediately delete the account, rotate credentials stored on the device, including administrator, directory, RADIUS, SNMP and backup credentials, and reissue certificates whose private keys were held by the appliance.
+
+
+
+While Fortinet’s security advisory does not yet acknowledge active exploitation of the flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) has added it to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies until December 19 to patch affected systems.
+",https://www.csoonline.com/wp-content/uploads/2026/07/4202566-0-13372400-1785288927-Fortinet-building.jpg?quality=50&strip=all,https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html,https://www.csoonline.com/feed/,2026-12-17T14:20:17Z,21,Cybersecurity
+"Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/,https://arstechnica.com/feed/,2026-12-17T14:10:45Z,4,Tech
+GTA VI has made me obsessed with virtual photography,"Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been &#34;everyone is playing a different game&#34; - devoted bird-watchers, Ocean&#39;s Eleven-level heist planners, or efficient killers on the level of John Wick. For me, […]",,https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode,https://www.theverge.com/rss/index.xml,2026-12-17T14:00:00Z,5,Tech
+Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests,"A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.
+
+Researchers at the University of Toronto&#39;s Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.
+
+Candiru is an Israeli company that sells",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png,https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T13:51:19Z,6,Cybersecurity
+"Google launches Gemini Titanium, putting enterprise patching under more pressure","
+		
+					  
+						
+
+
+
+
+Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours.
+
+
+
+Five security researchers and research groups tested the model ahead of its release, Google said in a blog post, adding that the findings are undergoing responsible disclosure. It did not identify the affected products or provide individual vulnerability identifiers.
+
+
+
+Titanium is designed to identify complex software vulnerabilities and determine whether attackers could exploit them. It can also generate patches.
+
+
+
+Google is only providing direct access to the model through Fairwind Beacon, a new tier of its cybersecurity program for approved critical infrastructure operators and allied governments, as well as authorized red teams and security researchers. Cybersecurity vendors including CrowdStrike and Palo Alto Networks have already tested Titanium.
+
+
+
+Google plans to make it available to Fairwind Beacon partners through CodeMender, its automated vulnerability discovery and patching tool, in the coming weeks. As the rollout progresses, additional partners and government agencies will receive access in Gemini for business via an API.
+
+
+
+Google has priced Titanium at $6 per million input tokens and $30 per million output tokens.
+
+
+
+Assessing the gains
+
+
+
+ 
+
+
+
+The prospect of AI uncovering vulnerabilities at scale has raised concerns about whether enterprise security teams can keep pace.
+
+
+
+Prabhu Ram, vice president of industry research at CyberMedia Research, cited some of the issues.  “AI-driven vulnerability discovery could increasingly outpace enterprise remediation capacity, which remains constrained by engineering bandwidth, legacy infrastructure and change management processes,” he said.
+
+
+
+Sanchit Vir Gogia, chief analyst at Greyhound Research, noted that Titanium could prove particularly useful in analyzing software for which source code is unavailable and helping security teams develop patches.
+
+
+
+In one test, Google’s Mandiant team found that Titanium could reconstruct about 99% of a standalone program byte for byte, compared with less than 1% for Google’s previous cybersecurity model, the company said. And Google reported a 14.6 percentage point improvement over Gemini 4 Neon in black-box penetration testing.
+
+
+
+However, Gogia pointed out that the gains in vulnerability discovery were less pronounced. On SEC-bench Pro, a vulnerability discovery benchmark, Titanium scored 92.2% against Neon’s 90.5%, according to Google. The company offers Neon at half Titanium’s per-token prices.
+
+
+
+But Gogia cautioned against relying solely on vendor benchmarks when evaluating cybersecurity models. Buyers should seek independent evidence of how many reported vulnerabilities resulted in fixes, he said.
+
+
+
+The remediation bottleneck
+
+
+
+Pareekh Jain, CEO of Pareekh Consulting, pointed out, “AI can discover vulnerabilities in hours, but fixing them may still take weeks.”
+
+
+
+And, Gogia said, while in-house software could be patched faster with AI, companies would still depend on vendors for third party updates.
+
+
+
+Enterprises relying on open source components may also have to wait for maintainers to release fixes. As of December 5, Anthropic had reported 5,279 vulnerabilities identified using its Claude models across 718 open-source projects. The company said it was aware of fixes for 1,424 of those findings, although others may have been patched without an advisory.
+
+
+
+But Gogia noted that even after a patch becomes available, enterprises must identify affected systems and test the update before deployment.
+
+
+
+Ram urged CISOs to prioritize vulnerabilities based on their exploitability and automate patch validation. Stronger containment measures could help limit the impact of successful attacks, he said.
+
+
+
+Gogia added that enterprises should also negotiate patch delivery deadlines with software suppliers. He recommended reporting the proportion of critical vulnerabilities resolved within agreed timeframes to company boards.
+
+
+
+“A program that reports findings without closures is reporting its own workload,” he said.
+
+
+
+Unequal access
+
+
+
+Organizations seeking access to Titanium must fulfil strict criteria that may make it difficult for some to qualify. Google requires Fairwind Beacon participants to undergo enhanced security assessments and demonstrate adequate security leadership, such as having a CISO.
+
+
+
+But, Jain said, if larger organizations gain earlier access to advanced AI defenses, smaller businesses could face greater exposure to attacks, creating a two-tier cybersecurity market. He urged AI developers to make advanced cyber defenses more widely available through trusted cybersecurity service providers.
+
+
+
+“The challenge is to democratize AI-powered cyber defense without democratizing AI-powered cyberattacks,” he said.
+
+
+
+And while Gogia supported restrictions on access to Titanium because of the model’s potential for misuse, he urged Google to publish application review timelines and establish an appeals process. He noted that many enterprises are likely to encounter Titanium through their existing security vendors, and advised CISOs to seek written evidence of improvements in those vendors’ patch delivery times before renewing contracts.
+
+
+
+Google said it is working to extend access to Titanium beyond Fairwind Beacon, through CodeMender and Red Agent, a penetration testing tool from Google-owned Wiz. Meanwhile, customers who wish to apply to join the Fairwind program should contact their Google Cloud account team.
+",https://www.csoonline.com/wp-content/uploads/2026/09/4224570-0-72607000-1790099801-shutterstock_2400903317.jpg?quality=50&strip=all,https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html,https://www.csoonline.com/feed/,2026-12-17T13:49:19Z,20,Cybersecurity
+Cybersecurity leaders are not alright,"A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",,https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/,https://techcrunch.com/feed/,2026-12-17T13:45:00Z,5,Tech
+Who’s responsible for what an AI agent does with your money? No one’s sure,"Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don&#39;t come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",,https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law,https://www.theverge.com/rss/index.xml,2026-12-17T13:30:00Z,5,Tech
+TikTok fined $2 bilion in Europe over addictive design,The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU&#39;s Digital Services Act (DSA) by failing to address how its addictive design affects users&#39; well-being. [...],,https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/,https://www.bleepingcomputer.com/feed/,2026-12-17T13:24:48Z,3,Cybersecurity
+The new Apple products and services you can expect in 2027,"In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it&#39;ll be even bigger.",https://www.engadget.com/img/gallery/the-new-apple-products-and-services-you-can-expect-in-2027/l-intro-1797474807.jpg,https://www.engadget.com/2348841/apple-new-products-services-2027/,http://www.engadget.com/rss-full.xml,2026-12-17T13:15:00Z,6,Tech
+TikTok hit with record $1.6 billion EU fine over ‘addictive’ design,"TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union&#39;s online protection laws for &#34;neglecting the harmful impact of its addictive design&#34; on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to &#34;excessive and compulsive use of the […]",,https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features,https://www.theverge.com/rss/index.xml,2026-12-17T13:07:21Z,0,Tech
+"Science Corp. is making a ""living"" brain implant","Company is working on device to treat Parkinson’s with living brain cells, electronic components.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg,https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/,https://arstechnica.com/feed/,2026-12-17T13:00:01Z,5,Tech
+Your Govee smart Christmas lights could have given a hacker your home address,"&#39;Tis the season you might be jealous of your neighbor&#39;s house, all lit up in festive color. Perhaps it&#39;s time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a hacker realized […]",,https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks,https://www.theverge.com/rss/index.xml,2026-12-17T13:00:00Z,0,Tech
+What to expect at CES 2027,"Expect to see more AI hardware, huge TVs and a few robots in Las Vegas.",https://www.engadget.com/img/gallery/what-to-expect-at-ces-2027/l-intro-1797437960.jpg,https://www.engadget.com/2348055/what-to-expect-at-ces-2027/,http://www.engadget.com/rss-full.xml,2026-12-17T13:00:00Z,6,Tech
+Honor Magic9 Pro Max review: A powerful flagship phone that looks a little too familiar,"Honor&#39;s latest flagship is a compelling device in its own right, it doesn&#39;t need to pretend to be an iPhone.",https://www.engadget.com/img/gallery/honor-magic9-pro-max-review-a-quality-device-dressed-up-in-fakery/l-intro-1797431008.jpg,https://www.engadget.com/2347863/honor-magic9-pro-max-review/,http://www.engadget.com/rss-full.xml,2026-12-17T13:00:00Z,1,Tech
+Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers,"Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).
+
+&#34;It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,&#34; Reflectiz security researcher Or Sahar said. &#34;The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg,https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T12:57:41Z,6,Cybersecurity
+AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On,"
+		
+					  
+						
+
+
+
+
+
+
+
+
+AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to safely fix the software controlling the physical world hasn’t kept pace.
+
+
+
+From the doorbell cameras protecting our homes and the routers connecting our families to the infrastructure delivering electricity, clean water and heat, modern life depends on firmware. For the first time, AI is enabling firmware exploitability research at a global scale – not simply identifying potential vulnerabilities, but uncovering actionable paths to compromising real-world devices. Finite State’s AI agents work the way an expert security researcher does: they reverse engineer the firmware, find flaws no one has reported and build working exploits that take over the device. New research from Finite State found a path to remotely take over nearly two-thirds (63%) of the devices its AI agents attacked, and nearly three-quarters (72%) of the flaws they uncovered had never been publicly reported.
+
+
+
+Today, Finite State launched The BEACON Project (Binary Exposure Analysis &amp; Coordinated Outreach Network), a global initiative to uncover actively exploitable flaws in publicly released firmware, privately alert manufacturers and provide the evidence and remediation guidance needed to fix them at no charge.
+
+
+
+Finite State is calling on frontier AI labs, device manufacturers, semiconductor suppliers, security researchers and governments worldwide to join the coalition.
+
+
+
+“There’s a tremendous amount of attention being paid to what happens when AI can discover and exploit software vulnerabilities faster than we can fix them. What’s missing from that conversation is the physical world,” said Matt Wyckhouse, founder and CEO of Finite State. “What happens when those same capabilities are pointed at the security camera inside your home, the equipment keeping your food cold or the systems delivering clean water to your community? We’re talking about kinetic consequences that extend well beyond a data breach.”
+
+
+
+AI Can Find Vulnerabilities in Hours. Firmware Fixes Can Take Months.
+
+
+
+While the technology industry has committed significant resources to securing open-source software, until The BEACON Project, firmware had yet to receive a comparable coordinated response to discover and remediate actively exploitable vulnerabilities.
+
+
+
+Distributed as compiled software, firmware incorporates components from complex global supply chains and often remains in service for decades. A single vulnerability can affect millions of devices across multiple manufacturers. Delivering a fix can require extensive engineering, safety testing, coordination across numerous suppliers and subcontractors, and even taking essential equipment offline.
+
+
+
+Nearly one in four of the more than 3,000 companies Finite State examined made firmware publicly available for download. Using those files alone, without access to source code or physical hardware, AI agents identified paths to remote device takeover in hours.
+
+
+
+“The time it takes an attacker to discover a vulnerability is collapsing. The time it takes a manufacturer to safely update an industrial controller, a medical device or a connected vehicle hasn’t changed at nearly the same pace,” said Wyckhouse. “Every day that gap widens, and the advantage shifts further toward the attacker.”
+
+
+
+Inside More Than 170,000 Firmware and Software Images
+
+
+
+As of Dec. 16, The BEACON Project had unpacked and analyzed more than 170,000 publicly available firmware and software images, identifying over one million software components across networking and telecommunications, security and surveillance, industrial automation, enterprise infrastructure and embedded computing.
+
+
+
+An examination of the latest publicly available firmware releases revealed that:
+
+
+
+
+       Seven in 10 (71%) contained components associated with at least one known critical vulnerability.
+
+
+
+       Half (50%) contained components associated with vulnerabilities listed in the Cybersecurity and Infrastructure Security Agency’s (CISA) Known Exploited Vulnerabilities catalog.
+
+
+
+       Nearly two in five (38%) contained components associated with vulnerabilities known to have been used in ransomware attacks.
+
+
+
+
+The median firmware release contained 1,388 known vulnerability matches, underscoring the challenge product security teams face in determining which vulnerabilities an attacker can actually reach.
+
+
+
+The analysis excluded resolved and inapplicable findings. Component-version matches alone do not establish exploitability.
+
+
+
+AI Uncovers Exploitable Flaws in Real-World Devices
+
+
+
+To determine how attackers could actually compromise devices, Finite State’s AI agents went beyond scanning and attacked the firmware the way an expert security researcher would: reverse engineering the code, uncovering flaws no one had reported, then writing working exploits and running them against the device’s own software to take control. Separate AI agents then tried to disprove the findings, and only those that held up were counted.
+
+
+
+
+       Nearly two-thirds (63%) of the total devices assessed had an identified path to remote takeover.
+
+
+
+       In nearly half (45%), AI agents proved the takeover end to end with a working exploit, the level of proof an expert security researcher would demand.
+
+
+
+       Nearly 60% of the total devices assessed had an identified path to remote takeover without authentication.
+
+
+
+       Nearly three-quarters (72%) of security findings had no prior CVE or public disclosure.
+
+
+
+       Researchers also found that many discovered 0-day vulnerabilities affected dozens to hundreds of products in addition to the target that was being researched, illustrating how a single vulnerability could be exploited at large scale.
+
+
+
+
+The findings suggest that even manufacturers addressing every publicly disclosed vulnerability remain exposed to previously undocumented attack paths.
+
+
+
+A Global Coalition to Secure the Physical World
+
+
+
+Finite State will privately provide manufacturers with validated findings, affected firmware versions, supporting technical evidence, and remediation guidance at no charge. No enrollment or customer relationship is required.
+
+
+
+Every disclosure will undergo human review. Manufacturer-specific findings will remain confidential, and no manufacturer, product or vulnerability will be publicly identified without consent.
+
+
+
+Finite State is inviting organizations worldwide to contribute advanced AI models, computing infrastructure, threat intelligence, manufacturer relationships and remediation expertise.
+
+
+
+At its current collection rate, BEACON expects to reach one million firmware images by mid-January 2027, with its first comprehensive aggregate research report planned for the first quarter of 2027.
+
+
+
+Organizations can join the coalition, request a firmware assessment or subscribe to research updates at finitestate.io/beacon.
+
+
+
+About Finite State
+
+
+
+Finite State automates product security for connected devices, putting security at the speed of AI into every build, so engineering teams ship secure products without slowing down. Powered by deep binary analysis and AI-native execution, the Finite State Product Security OS analyzes the firmware manufacturers actually ship, attacks every build as an adversary would, validates exploitable risks, and continuously generates audit-ready SBOMs, VEX, and signed compliance packages. AI agents do the work; manufacturers retain control over every decision. Finite State serves manufacturers across medical devices, automotive, industrial and OT, energy, consumer IoT, networking and telecom, robotics, and defense, enabling continuous security and compliance with evolving regulations, including the EU Cyber Resilience Act (CRA).
+
+
+
+Learn more at https://finitestate.io/.
+
+
+
+Finite State Media Relations | press@finitestate.io
+
+
+
+Contact
+
+
+
+Maureen MacGregor
+
+
+
+Madison Alexander PR
+
+
+
+maureen@madisonalexanderpr.com
+",https://www.csoonline.com/wp-content/uploads/2026/12/4262487-0-66993800-1797511656-finite-state.png,https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html,https://www.csoonline.com/feed/,2026-12-17T12:47:37Z,38,Cybersecurity
+TikTok fined $2 billion by the EU over its 'addictive design',The EU has fined TikTok $2 billion for its addictive design.,https://www.engadget.com/img/gallery/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/l-intro-1797511429.jpg,https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/,http://www.engadget.com/rss-full.xml,2026-12-17T12:45:19Z,0,Tech
+When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027,"AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. 
+
+On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png,https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T12:40:00Z,8,Cybersecurity
+US Justice Department Reportedly Hacked via NemesIIS Vulnerability,"Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.
+The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek.
+",,https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/,https://www.securityweek.com/feed/,2026-12-17T12:34:51Z,11,Cybersecurity
+VPN provider Windscribe is moving out of Canada after surveillance law passes,"Windscribe, a no-logs VPN provider, is not willing to risk the Canadian government forcing it to collect user metadata.",https://www.engadget.com/img/gallery/vpn-provider-windscribe-is-moving-out-of-canada-after-a-surveillance-law-passes/l-intro-1797510788.jpg,https://www.engadget.com/2349007/vpn-provider-windscribe-is-moving-out-of-canada-after-surveillance-law-passes/,http://www.engadget.com/rss-full.xml,2026-12-17T12:34:21Z,0,Tech
+Microsoft: Users may need to reinstall Windows to fix update failures,Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...],,https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/,https://www.bleepingcomputer.com/feed/,2026-12-17T12:21:42Z,1,Cybersecurity
+ESA member states approve 1% of funding required for human spaceflight program,The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg,https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/,https://arstechnica.com/feed/,2026-12-17T12:15:24Z,4,Tech
+Open models had a moment this year: Here's what you need to know about them.,Experts explain why open models don’t work quite like open source software.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg,https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/,https://arstechnica.com/feed/,2026-12-17T12:00:05Z,6,Tech
+A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat,Now-patched vulnerabilities potentially exposed WeChat’s 1.4 billion users to a remote attack that new research ties to the spyware firm Candiru.,,https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/,https://www.wired.com/feed/category/security/latest/rss,2026-12-17T12:00:00Z,4,Cybersecurity
+Tesla spent 2026 quietly quitting the car business,"When Elon Musk took the stage at Tesla&#39;s annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to […]",,https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab,https://www.theverge.com/rss/index.xml,2026-12-17T12:00:00Z,0,Tech
+Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability,"Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.
+The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek.
+",,https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/,https://www.securityweek.com/feed/,2026-12-17T11:53:15Z,10,Cybersecurity
+Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations,"Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
+
+The FTC said the settlement is the largest amount ever obtained for a violation of the Children&#39;s Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg,https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T11:30:39Z,1,Cybersecurity
+Google is limiting Search results for users who aren’t signed in,"Google is limiting access to Search for people who aren&#39;t signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on […]",,https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in,https://www.theverge.com/rss/index.xml,2026-12-17T11:26:21Z,0,Tech
+Microsoft: Windows IIS2Bleed flaw now exploited in attacks,Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...],,https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/,https://www.bleepingcomputer.com/feed/,2026-12-17T11:19:46Z,7,Cybersecurity
+Shadow library search engine Anna's Archive goes offline after an apparent enforcement action,Anna&#39;s Archive ran afoul of rights holders after distributing copyrighted works.,https://www.engadget.com/img/gallery/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/l-intro-1797505440.jpg,https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/,http://www.engadget.com/rss-full.xml,2026-12-17T11:07:39Z,1,Tech
+Abbott Data Breach Reportedly Impacts 14.5 Million People,"Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.
+The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek.
+",,https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/,https://www.securityweek.com/feed/,2026-12-17T10:54:33Z,8,Cybersecurity
+Code Execution Flaw in Cisco Firewalls Exploited in Attacks,"CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.
+The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/,https://www.securityweek.com/feed/,2026-12-17T10:37:49Z,7,Cybersecurity
+New GhostBroker Android malware uses 133 exploits to root devices,"A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",,https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/,https://www.bleepingcomputer.com/feed/,2026-12-17T10:00:00Z,6,Cybersecurity
+"To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17","The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.
+
+The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.
+
+&#34;These releases are part of PHP&#39;s regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,&#34; the",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg,https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T08:47:35Z,4,Cybersecurity
+Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs,"Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.
+
+The appliances filter an organization&#39;s email. The company has released a patch and said it has &#34;identified exploitation activity affecting a limited number of ESG appliances.&#34;
+
+The flaw, tracked",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg,https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T08:36:28Z,8,Cybersecurity
+Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing,"Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.
+
+The activity, observed by Proofpoint between November 2025 and September 2026, revolves",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg,https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T08:30:11Z,11,Cybersecurity
+Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools,"Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.
+
+Files copied from the system&#39;s databases are believed to include employees&#39; phone numbers and text communications. The department has taken the system offline and says it was already being retired.
+
+&#34;The incident that",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg,https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T08:01:26Z,13,Cybersecurity
 Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data,"Attackers are exploiting a critical vulnerability in Drupal&#39;s core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.
 
 The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg,https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html,https://feeds.feedburner.com/TheHackersNews,2026-12-17T07:14:15Z,16,Cybersecurity
@@ -22,6 +801,7 @@ Apple’s Vision Pro “feels like a dead product” to its own retail staff,"On
 "Meta’s Muse can now make images and videos, so brace for holiday AI slop",Users of Meta&#39;s Muse agent can now generate images and video and share them across the social media&#39;s giants various apps. ,,https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/,https://techcrunch.com/feed/,2026-12-17T01:09:22Z,6,Tech
 Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive,"Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",,https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/,https://techcrunch.com/feed/,2026-12-17T00:21:58Z,5,Tech
 Muse can now create and edit longer videos,The AI agent&#39;s image generation tools have also gotten an upgrade.,https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg,https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/,http://www.engadget.com/rss-full.xml,2026-12-17T00:09:42Z,5,Tech
+The 10-year Stripe Atlas census: How AI is reshaping startups,"We asked more than 1,000 Stripe Atlas founders who started companies over the past decade how AI has affected their decisions across hiring, fundraising, and spending. The data shows how much the work of starting and running a company has changed.",https://images.ctfassets.net/fzn2n1nzq965/7k9ucvH226Oi9zyUhIPnGn/eb167182179c1e7e591a082295c64694/Index_image__appears_on_the_blog_index_page_._Specs__1250x1250px_with_padding-1.png,https://stripe.com/blog/atlas-10-year-census,https://stripe.com/blog/feed.rss,2026-12-17T00:00:00Z,8,Tech
 Fintech VC Ribbit Capital eyes $1.5B across three new funds,"Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",,https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/,https://techcrunch.com/feed/,2026-12-16T22:40:04Z,5,Tech
 Luxury watchmaker OMEGA discloses data breach impacting customers,Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers&#39; personal data. [...],,https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/,https://www.bleepingcomputer.com/feed/,2026-12-16T22:32:21Z,10,Cybersecurity
 Tesla kicks off regulatory push to bring robotaxi service to California,"Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state. ",,https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/,https://techcrunch.com/feed/,2026-12-16T22:30:49Z,1,Tech
