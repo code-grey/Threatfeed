@@ -1,4 +1,519 @@
 Title,Description,ImageURL,URL,SourceURL,PublishedAt,Rank,Category
+Cybersecurity leaders are not alright,"A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",,https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/,https://techcrunch.com/feed/,2026-12-19T02:45:00Z,5,Tech
+Meta can use your Muse conversations to personalize ads on Facebook and Instagram,"Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg,https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/,http://www.engadget.com/rss-full.xml,2026-12-19T02:24:49Z,1,Tech
+"Lawmakers’ inaction, Pentagon’s promises have arms makers in limbo","Defense firms are breaking ground, ramping up to fulfill orders whose funding is uncertain.",,https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/,https://www.defenseone.com/rss/all/,2026-12-19T01:48:54Z,0,Defense
+What Colossal didn’t say about its dire wolves,The dire wolf story is coming apart.,,https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/,https://techcrunch.com/feed/,2026-12-19T01:10:18Z,0,Tech
+"Barracuda email gateways are under attack again; this time, attackers can erase the logs","
+		
+					  
+						
+
+
+
+
+The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right.
+
+
+
+Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance.
+
+
+
+If exploited, it could allow a remote, unauthenticated attacker to execute commands on the appliance and gain root access, install persistent malicious files, and delete log entries. Barracuda says the vulnerability has been actively exploited in command injection attacks on a “limited number” of ESG appliances.
+
+
+
+Barracuda has released security patches, and advises customers to confirm that their appliances are running the latest firmware version, and that the patch has been applied.
+
+
+
+ESG customers should apply patch, upgrade old firmware
+
+
+
+Barracuda ESG filters inbound and outbound email to protect against spam, viruses, worms, phishing, denial-of-service attacks, and other threats. In the case of this vulnerability, tracked as CVE-2026-151754, and rated 9.2 in severity, a component of the ESG web interface does not enforce authentication, and does not apply proper safeguards when handling data from the appliance’s own log files.
+
+
+
+“An attacker could place content into those logs and execute arbitrary commands,” Barracuda explained.
+
+
+
+The company said it immediately initiated a comprehensive remediation process and released security patch BNSF-40690. ESG versions 9.4.x, 9.3.x, and 9.2.x are impacted and require a patch.
+
+
+
+ESG versions 9.1.x and earlier are also impacted, but no patch will be released; customers should upgrade to firmware version 9.4.0.033. The company noted that, if firmware on an appliance is multiple versions out of date, customers may need to perform more than one update to get to a fixed version.
+
+
+
+Barracuda’s patch has been automatically deployed to appliances that have automatic patching enabled. Customers not using automatic patching should manually apply the fix as soon as possible, and Barracuda also advised enabling the function so they can receive future fixes in a timely fashion.
+
+
+
+The company noted that exploitation requires network access to the ESG web interface, so enterprises whose interfaces are not internet-accessible are less exposed. It recommended restricting interface access to trusted networks and using “appropriate network access controls” to limit exposure.
+
+
+
+Barracuda emphasized that this flaw is separate from CVE-2026-116606 and CVE-2026-111560, which were addressed in a November 2 advisory. CVE-2026-116606 is a pre-authentication authorization bypass flaw in the Barracuda ESG, while CVE-2026-111560 is an OS command injection flaw affecting six Barracuda Networks products. The patches for those vulnerabilities do not remediate this issue, Barracuda said.
+
+
+
+Gateways are exposed by design
+
+
+
+Frank Dickson, chief analyst at Dickson Research, pointed out that Barracuda’s email gateway has now patched flaws that lead to root exploit twice in about six weeks. “That is not a coincidence,” he said. “Attackers have picked their target.”
+
+
+
+Email gateways are juicy targets because every message a company receives passes through them first, Dickson noted. “The gateway opens, reads, and sorts all of it. Whoever owns the gateway reads along.”
+
+
+
+They are also exposed by design, as their job is to accept mail from anyone on the internet, so they cannot hide behind the firewall. Cisco’s anti-spam flaw, disclosed December 9, illustrates the risk: A crafted email header was enough to start a chain that ends in root.
+
+
+
+But Barracuda’s flaw is different, and that difference is relevant, Dickson noted. The attacker needs to reach the appliance’s web management interface to take advantage of it, and while the mail port has to face the internet, the management console does not.
+
+
+
+“Barracuda’s flaw is pretty nasty as it allows the attacker to take full control of the gateway and then erase the evidence,” he observed. A component of the web interface that never requires a login reads the appliance’s own log files and acts on what it finds; during an attack, the threat actor plants commands in those logs, and the gateway executes them.
+
+
+
+“Essentially, the gateway takes orders from its own diary,” Dickson said.
+
+
+
+Patching email gateways isn’t enough
+
+
+
+“It’s clearly a feeding frenzy now on e-mail security gateway vendors,” noted David Shipley, CEO of Beauceron Security. “And we’ve seen this before: Once attackers realized firewalls were fertile ground to attack, they dug in. With AI, the speed and viciousness of these hacks will be worse than a group of half-starved sharks.”
+
+
+
+Organizations need to “watch the watchers,” he advised. Email gateways, firewalls, and similar tools need monitoring, and “as much isolation as practical,” and enterprises must be able to rapidly respond when anything seems off.
+
+
+
+Dickson also emphasized that patched does not mean clean. If enterprises skip the patch, attackers own the device that reads all their mail; patch late, and they may still have an unwanted guest. Barracuda clearly says that the patch does not remove an existing compromise.
+
+
+
+Simply put, enterprises should assume the security appliance itself can be the breach. “An email gateway is a black box,” Dickson noted, and security teams generally cannot run their own endpoint detection on it. “Its own logs are the main witness, and this attacker deletes them.”
+
+
+
+He advised sending the gateway’s logs to a security information and event management (SIEM) or log server off the box as they are written, because an attacker with root can edit the local copy, but not the exported copy.
+
+
+
+Beyond Barracuda’s patching advice, enterprises should hunt for unexpected files or scheduled tasks, as well as gaps in logs, he said. Compare off-box logs with local ones, and recognize that “a gap is a finding.” Rotate any credentials the gateway holds. 
+
+
+
+If compromise is suspected, Barracuda tells customers to contact support immediately.
+
+
+
+Importantly, Dickson emphasized, “do not let one box be the only filter. A second layer of protection at the mailbox catches what a compromised gateway waves through.”
+
+
+
+Rival products are also under attack
+
+
+
+Dickson pointed out that this is an uncomfortable pattern for Barracuda; most alarmingly, in 2023, the company told customers to replace impacted ESG appliances outright.
+
+
+
+Still, switching vendors is not the answer, as other security platform providers are also regularly under attack; take Cisco’s anti-spam flaw this month, for example, and Fortinet’s continued firewall and gateway woes.
+
+
+
+“Swapping one vendor for another swaps one Achilles’ heel for another,” Dickson said. “The remedy is shrinking what faces the internet and keeping a close eye on the box that does.”
+",https://www.csoonline.com/wp-content/uploads/2026/11/4247162-0-30791500-1794372920-shutterstock_530331409.jpg?quality=50&strip=all,https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html,https://www.csoonline.com/feed/,2026-12-18T23:49:24Z,26,Cybersecurity
+Linux app support fixes one of the Googlebooks’ biggest problems,"Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",,https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab,https://www.theverge.com/rss/index.xml,2026-12-18T23:47:42Z,1,Tech
+a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse,"Andreessen Horowitz&#39;s star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn&#39;t scare him.",,https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/,https://techcrunch.com/feed/,2026-12-18T23:43:27Z,5,Tech
+6 tech gifts for the dad who has everything,"If you can&#39;t get Dad something new, at least give him an upgrade.",https://www.engadget.com/img/gallery/6-tech-gifts-for-the-dad-who-has-everything/l-intro-1797449293.jpg,https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/,http://www.engadget.com/rss-full.xml,2026-12-18T23:36:58Z,0,Tech
+Chemists turn carbon dioxide from the air into recyclable plastic,"During recycling, the carbon dioxide gets captured into a mineral.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/Guanidine-3D-balls-1100x648.jpg,https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/,https://arstechnica.com/feed/,2026-12-18T23:23:02Z,5,Tech
+Army’s divers are putting underwater robots to work,Didn’t know the service had divers? They help its hundreds of ocean-going ships.,,https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/,https://www.defenseone.com/rss/all/,2026-12-18T23:22:24Z,0,Defense
+ChatGPT’s Skydive voice control is now on Windows,"OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&#39;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",,https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control,https://www.theverge.com/rss/index.xml,2026-12-18T23:04:08Z,6,Tech
+PBS station learned “important lessons” after losing access to 50TB of data,Nine PBS couldn&#39;t access the data after its cloud service provider ghosted it. ,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg,https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/,https://arstechnica.com/feed/,2026-12-18T22:55:08Z,3,Tech
+Fender changes its online store's instructions for AI agents after accusations of prompt injection,"There&#39;s no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",https://www.engadget.com/img/gallery/fender-changes-its-online-stores-instructions-for-ai-agents-after-accusations-of-prompt-injection/l-intro-1797633667.jpg,https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/,http://www.engadget.com/rss-full.xml,2026-12-18T22:49:55Z,5,Tech
+Quest Diagnostics breach exposes health data of 2.45 million patients,Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...],,https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/,https://www.bleepingcomputer.com/feed/,2026-12-18T22:41:27Z,4,Cybersecurity
+FTC and DOJ say that reverse acquihires need to go through antitrust review,"Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these &#34;reverse acquihires&#34; saying that the deals still need to be reported […]",,https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust,https://www.theverge.com/rss/index.xml,2026-12-18T22:37:33Z,9,Tech
+"Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates","In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",,https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/,https://techcrunch.com/feed/,2026-12-18T22:30:13Z,0,Tech
+"EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.,,https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/,https://techcrunch.com/feed/,2026-12-18T22:19:44Z,5,Tech
+"Mom sues Google, says Gemini urged teen daughter to run away","Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg,https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/,https://arstechnica.com/feed/,2026-12-18T21:59:31Z,0,Tech
+FreshBooks takes accounting platform offline after security threat,"Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",,https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/,https://www.bleepingcomputer.com/feed/,2026-12-18T21:11:31Z,4,Cybersecurity
+Here's the roadmap for Starship's first flight from Florida's Space Coast,"Fueling tests, engine integration, static fires, and another transoceanic shipment await.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg,https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/,https://arstechnica.com/feed/,2026-12-18T21:06:44Z,5,Tech
+Why you shouldn't trust every CAPTCHA you see,It can be easy to fall into some CAPTCHA scams. Here&#39;s how to spot them.,https://www.engadget.com/img/gallery/why-you-shouldnt-trust-every-captcha-you-see/l-intro-1797248994.jpg,https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/,http://www.engadget.com/rss-full.xml,2026-12-18T21:00:00Z,0,Tech
+State Department takes systems offline amid cybersecurity investigation,The shutdown comes amid active exploitation of a critical Windows flaw. ,https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/,https://arstechnica.com/feed/,2026-12-18T20:48:59Z,0,Tech
+Anthropic wants to pace AI development. Wall Street is betting on acceleration.,"Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",,https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/,https://techcrunch.com/feed/,2026-12-18T20:48:26Z,5,Tech
+7 tech gifts for mom that are anything but boring,She really doesn&#39;t need another candle.,https://www.engadget.com/img/gallery/6-tech-gifts-for-mom-that-are-anything-but-boring/l-intro-1797279024.jpg,https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/,http://www.engadget.com/rss-full.xml,2026-12-18T20:45:02Z,0,Tech
+Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking,The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.,https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg,https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/,http://www.engadget.com/rss-full.xml,2026-12-18T20:30:00Z,6,Tech
+SpaceX will attempt a Starship double catch again this weekend,The company is hoping to finally snag Starship and its Super Heavy booster in one go.,https://www.engadget.com/img/gallery/spacex-will-attempt-a-starship-double-catch-again-this-weekend/l-intro-1797624849.jpg,https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/,http://www.engadget.com/rss-full.xml,2026-12-18T20:16:46Z,5,Tech
+Polish energy giants hit by cyberattacks disrupting gas station sales,"Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",,https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/,https://www.bleepingcomputer.com/feed/,2026-12-18T20:12:09Z,4,Cybersecurity
+Critical VMware vulnerabilities allow code execution on the host,"
+		
+					  
+						
+
+
+
+
+Broadcom on Thursday published advisories about four critical vulnerabilities in VMware, but the good news is that there are no reports, yet, of active exploitation, and Broadcom has issued patches for three of the four. 
+
+
+
+The first advisory featured 13 fixes, including those for three critical issues:
+
+
+
+
+CVE-2026-149556, severity 9.3: VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with local administrative privileges on a virtual machine with 3D graphics acceleration enabled may exploit this issue to execute code on the host.
+
+
+
+CVE-2026-149557, severity 9.3: VMware Workstation and Fusion contain a heap-overflow vulnerability in the shared folders feature supporting 9PFS.“A malicious actor with local administrative privileges on a virtual machine that has shared folders enabled may exploit this issue to execute code on the host. The 9PFS feature is disabled by default.”
+
+
+
+CVE-2026-149558, severity 9.3: Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter that could allow a malicious actor with administrative privileges to execute code on the host.
+
+
+
+
+Of the remaining flaws, eight were rated Important in severity, and the remainder were considered Moderate.
+
+
+
+There are no workarounds for any of the issues; patching must be performed.
+
+
+
+The second advisory issued Thursday focused on CVE-2026-126533, with a CVSS score of 9.9. It describes a server side request forgery (SSRF) vulnerability in Kubernetes’s kube-controller-manager and k8s.io/client-go. Broadcom said it has workarounds for the bug, but no patch yet.
+
+
+
+In the advisory, Broadcom said, “Kubernetes’ kube-controller-manager and k8s.io/client-go expose the garbage collector’s privileged service account, granting cluster-wide access across every namespace of the affected cluster and of any Kubernetes clusters it manages. A malicious actor with the ability to create/modify objects on an affected Kubernetes cluster in the impacted Broadcom products may exploit this issue to gain cluster-wide access.”
+
+
+
+These advisories follow two sets of critical fixes in November, each of which featured an authentication bypass in vCenter. One arrived just before US Thanksgiving. 
+
+
+
+Concerns differ
+
+
+
+Krishnavamsi Gujju, a software development engineer at Amazon, said he was not especially concerned about the first three bugs (CVE-2026-149556, CVE-2026-149557 and CVE-2026-149558) because “an attacker would need administrative access inside a virtual machine to exploit them. Only one affects ESX, and it requires 3D acceleration to be enabled. The other two affect VMware Workstation and Fusion.”
+
+
+
+But the fourth vulnerability involving Kubernetes is more problematic, he said. 
+
+
+
+That one “is particularly concerning, because someone with permission to create or modify objects in an affected cluster could potentially gain access across the cluster through a privileged service account,” he noted. “The bigger takeaway is that virtualization infrastructure needs the same level of security attention as the applications running on it. A vulnerability at the hypervisor or cluster level can potentially put multiple workloads at risk.”
+
+
+
+Frank Dickson, principal analyst at Dickson Research, on the other hand, pointed out that the escape flaws are very problematic because an attacker who controls one virtual machine can break out and run code on the host that runs all the others.
+
+
+
+“The three escape bugs sit in the virtual hardware VMware hands each machine: the 3D graphics device, the shared-folder feature, and the network adapter,” he said. “An administrator inside a guest feeds that virtual device bad data and ends up running code on the host underneath.”
+
+
+
+He noted, “the exposure is sharpest where outsiders already have administrator rights inside a virtual machine: hosting providers, virtual desktop farms, and training labs. For them, the attacker does not need to break in first. The customer already holds the access the attack requires.”
+",https://www.csoonline.com/wp-content/uploads/2026/02/4136954-0-05301200-1771981479-VMware-sign.jpg?quality=50&strip=all,https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html,https://www.csoonline.com/feed/,2026-12-18T19:55:35Z,16,Cybersecurity
+Side-channel attack could leak 1Password vault data to any site,"A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users&#39; names, and credit card data to any website users visit with their password vault is unlocked. [...]",,https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/,https://www.bleepingcomputer.com/feed/,2026-12-18T19:54:51Z,7,Cybersecurity
+This green-glowing necklace is made from bioluminescent wood,Fungi feed on decaying wood and generate chemical reactions that emit a green glow.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/bioluminwood-1152x648.jpg,https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/,https://arstechnica.com/feed/,2026-12-18T19:40:03Z,0,Tech
+"TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt"," In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.  ",,https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/,https://techcrunch.com/feed/,2026-12-18T19:29:10Z,0,Tech
+Last-minute tech gifts that will still arrive in time for Christmas,"Forgot a present or two? Getting nervous? Christmas Eve approaching? Thankfully, digital gift cards can be sent really fast.",https://www.engadget.com/img/gallery/last-minute-tech-gifts-that-will-still-arrive-in-time-for-christmas/l-intro-1797413088.jpg,https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/,http://www.engadget.com/rss-full.xml,2026-12-18T19:09:19Z,1,Tech
+Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday,"Vampire Survivors developer Poncle&#39;s next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It&#39;s out now on Steam, and you can get it for free until December 18th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo […]",,https://www.theverge.com/games/1059335/vampire-survivors-party-poncle,https://www.theverge.com/rss/index.xml,2026-12-18T19:01:12Z,0,Tech
+Dozens of ICE critics may be unmasked as judge declines to block data demands,DHS will get names of anonymous ICE critics but can’t look until a judge okays it.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298642711-1024x648.jpg,https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/,https://arstechnica.com/feed/,2026-12-18T18:41:54Z,0,Tech
+Missile Defense Lessons From the Iran War for the Pacific Theater,The early warning and missile defense networks of the U.S. and its allies are vulnerable to concerted mass missile attack in the Pacific.,https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-19-035545.jpg,https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/,https://thediplomat.com/category/asia-defense/feed/,2026-12-18T18:19:00Z,0,Defense
+There's a Nintendo Direct about the Zelda movie scheduled for December 22 ,Are we finally getting a trailer?,https://www.engadget.com/img/gallery/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/l-intro-1797617579.jpg,https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/,http://www.engadget.com/rss-full.xml,2026-12-18T18:14:42Z,5,Tech
+5 cool 3D-printed gift ideas for DIYers,Your 3D printer opens up a whole world of possibilities for unique and custom holiday gifts for friends and loved ones. Here are some ideas.,https://www.engadget.com/img/gallery/5-cool-3d-printed-gift-ideas-for-diyers/l-intro-1797616503.jpg,https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/,http://www.engadget.com/rss-full.xml,2026-12-18T18:06:40Z,0,Tech
+Drone swarm talks like dolphins to hide military comms while hunting subs,"Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg,https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/,https://arstechnica.com/feed/,2026-12-18T17:59:32Z,0,Tech
+Reminder: Donate to win swag in our annual Charity Drive sweepstakes,"Help raise a charity haul that&#39;s already near $9,000 in just a few days.",https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg,https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/,https://arstechnica.com/feed/,2026-12-18T17:45:32Z,5,Tech
+New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks,"ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
+
+&#34;SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,&#34; Elastic Security Labs researchers Daniel Stepanic and Jia",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg,https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T17:45:31Z,4,Cybersecurity
+How hot is too hot for a graphics card?,"GPUs are built to resist hot temperatures, but there&#39;s still a point where that heat can throttle your card&#39;s performance and reduce its lifespan.",https://www.engadget.com/img/gallery/how-hot-is-too-hot-for-a-graphics-card/l-intro-1796837191.jpg,https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/,http://www.engadget.com/rss-full.xml,2026-12-18T17:45:00Z,0,Tech
+"Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs","Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
+
+The list of exploited vulnerabilities is below -
+
+
+  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg,https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T17:44:35Z,9,Cybersecurity
+Credit card skimmer attacks on e-commerce sites are back in a big way,A raft of reports document that more than 100 sites have been infected in recent weeks.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg,https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/,https://arstechnica.com/feed/,2026-12-18T17:23:52Z,0,Tech
+"AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’","The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",,https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/,https://techcrunch.com/feed/,2026-12-18T17:04:15Z,1,Tech
+Anthropic wants to solve biology. It needs scientists’ help.,A new program offers up to $100 million to pursue biology conjectures generated by Claude.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg,https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/,https://arstechnica.com/feed/,2026-12-18T17:00:22Z,0,Tech
+"Edible ""battery noodles"" used to power implants",A biodegradable battery noodle can link up with devices in the digestive tract.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2237484756-1152x648.jpg,https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/,https://arstechnica.com/feed/,2026-12-18T17:00:17Z,0,Tech
+"Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",Gemini Helium outclasses Hydrogen while using fewer tokens. ,https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg,https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/,https://arstechnica.com/feed/,2026-12-18T16:33:45Z,5,Tech
+ChatGPT's voice mode can see now too,The feature won&#39;t automatically turn on your camera.,https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/l-intro-1797609704.jpg,https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/,http://www.engadget.com/rss-full.xml,2026-12-18T16:03:45Z,0,Tech
+Do Your Agents’ MCP Servers Pass the New CIS Benchmark? Test Them With Our Open-Source Prober,Cisco open sources new tool to test MCP servers for alignment with CIS MCP Server Benchmark. This post details the tool and how to use it.,,https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/,https://blogs.cisco.com/security/feed,2026-12-18T16:00:36Z,0,Cybersecurity
+Adding custom CodeQL queries to Code Scanning,"Learn how to configure options in the advanced setup and add custom CodeQL queries.
+The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",,https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/,https://githubengineering.com/atom.xml,2026-12-18T16:00:00Z,0,General
+OpenAI adds live video chat to ChatGPT,The feature is powered by a new model called GPT-Live-1.2,,https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/,https://techcrunch.com/feed/,2026-12-18T16:00:00Z,5,Tech
+Smartphones have been two-handed devices for years—wide foldables make it official,Is one-handed use obsolete? ,https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/,https://arstechnica.com/feed/,2026-12-18T15:47:52Z,0,Tech
+When is having two built-in drives better than one for your PC?,"You don&#39;t always need multiple drives in a PC, but there are situations where having more drives is more beneficial than a single large hard drive.",https://www.engadget.com/img/gallery/when-is-having-two-built-in-drives-better-than-one-for-your-pc/l-intro-1797234903.jpg,https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/,http://www.engadget.com/rss-full.xml,2026-12-18T15:45:00Z,0,Tech
+Amazon’s latest streaming sticks are over 50 percent off right now,"If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",,https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-18T15:21:38Z,0,Tech
+007 First Light is getting a sequel,"Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren&#39;t many details available yet, but the studio says it&#39;s making a follow-up to 007 First Light, and that development is currently underway. While we don&#39;t know anything about the story or […]",,https://www.theverge.com/entertainment/1059072/007-first-light-sequel,https://www.theverge.com/rss/index.xml,2026-12-18T15:18:04Z,5,Tech
+"PHP patches 15 more flaws, but not every server is in the line of fire","
+		
+					  
+						
+
+
+
+
+The PHP development team has released security updates fixing 15 vulnerabilities across all supported versions of the popular scripting language, including five critical flaws that could expose web servers to remote code execution, command injection and SQL injection attacks.
+
+
+
+The fixes arrive just two months after PHP disclosed two critical remote code execution vulnerabilities (PHP2Shell) that were later exploited in the wild, followed by another round of critical security fixes in November.
+
+
+
+However, PHP is making an important distinction this time. The project said ahead of the December 17 releases that the five critical issues require either non-default configurations or uncommon setups. In other words, the vulnerabilities do not automatically put every server running an affected PHP version in the same risk category.
+
+
+
+That clarification may come as some relief to security teams that have spent much of the last few weeks responding to successive PHP security announcements.
+
+
+
+“Many security teams are likely feeling uneasy in the wake of another PHP security announcement, and we get it,” said Jake Knott, head of Threat Intelligence at watchTowr. He added that PHP’s clarification about the exploitation prerequisites suggests that the fallout is unlikely to be as explosive as the previous round of vulnerabilities.
+
+
+
+Knott still expects attackers to move quickly to diff the patches and test their exploitability, potentially accompanied by unvalidated proof-of-concept exploits generating unnecessary alarm.  “Resist the temptation to panic,” he advised, while recommending that organizations patch affected systems, starting with those exposed to the internet.
+
+
+
+The critical bugs could allow code execution
+
+
+
+The critically rated bugs affect PHP’s Apache module, shell-escaping functionality, MySQL native driver and OPcache JIT compiler. Two of the five affect PHP installations running as an Apache module commonly known as mod_php.
+
+
+
+Tracked as CVE-2026-151113, the first Apache module issue is a use-after-free vulnerability that occurs when Apache internally redirects a request while another PHP request is still active. An attacker can trigger the issue through a malformed multipart request and a PHP-backed error page, potentially causing worker crashes, memory corruption and arbitrary code execution.
+
+
+
+The second, CVE-2026-150630, involves memory corruption when a PHP script included through the virtual() function or server-side includes (SSI) is aborted. PHP can continue executing the parent script with an invalid execution state, potentially allowing an attacker to disclose process memory or execute arbitrary code.
+
+
+
+Both vulnerabilities carry a CVSS score of 9.2, with PHP tracing the underlying code to 2005 and 2003, respectively. PHP-FPM and PHP-CGI do not use the affected Apache module functionality.
+
+
+
+Another critical vulnerability, CVE-2026-128988, affects PHP’s shell-escaping functionality. The bug allows attackers to bypass character escaping, potentially executing arbitrary commands through functions such as escapeshellcmd() or the fifth argument of mail().
+
+
+
+CVE-2026-151070 affects the MySQL native driver (mysqlnd), where an escaping bypass can introduce SQL injection vulnerabilities when database connections use the gb18030 character set. An attacker could manipulate SQL statements to read or modify database contents.
+
+
+
+The OPcache JIT compiler flaw, tracked as CVE-2026-150691, involves stale memory pointers left behind when a process is terminated during compilation. Other PHP processes sharing the OPcache instance can subsequently use those pointers, resulting in memory corruption and remote code execution.
+
+
+
+PHP also fixes FPM, SOAP, session and other security issues
+
+
+
+The remaining 10 vulnerabilities cover several other PHP components, including PHP-FPM, SOAP, sessions, MySQL and the language’s core engine.
+
+
+
+Among the issues is a high-severity vulnerability (CVE-2024-8928) involving temporary files left behind after aborted requests, potentially allowing attackers to exhaust disk space or available inodes through repeated requests.
+
+
+
+The updates also address a denial-of-service issue (CVE-2026-150185) involving stale multibyte conversion state in thread-safe PHP build, an information disclosure flaw (CVE-2026-150728) in session file handling, and vulnerabilities (CVE-2026-151055 and CVE-2026-151056) that could crash PHP workers when processing certain SOAP WSDL schemas.
+
+
+
+The PHP team released PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 to address the vulnerabilities. Organizations running older releases should check whether their Linux distribution or long-term support provider has backported the fixes.
+",https://www.csoonline.com/wp-content/uploads/2026/12/4263185-0-74850000-1797607068-shutterstock_2403416063_fcd3b1.jpg?quality=50&strip=all,https://www.csoonline.com/article/4263185/php-patches-15-more-flaws-but-not-every-server-is-in-the-line-of-fire.html,https://www.csoonline.com/feed/,2026-12-18T15:17:50Z,21,Cybersecurity
+Chatbots Are Your Frontline and Your Biggest Risk,"AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",,https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/,https://www.bleepingcomputer.com/feed/,2026-12-18T15:00:10Z,2,Cybersecurity
+The Snap Specs are a disaster,"In all my time using Snap&#39;s new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap&#39;s name for apps - for playing darts. […]",,https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses,https://www.theverge.com/rss/index.xml,2026-12-18T14:39:32Z,1,Tech
+North Korea’s Looming Undersea Threat,North Korea will soon finish its first nuclear-armed SSBN. ,https://images.thediplomat.com/v1/td-list-l-2/2026/03/thediplomat_2026-03-10-050320.jpg,https://thediplomat.com/2026/12/north-koreas-looming-undersea-threat/,https://thediplomat.com/category/asia-defense/feed/,2026-12-18T14:37:00Z,0,Defense
+"In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft","Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &amp; Noble cybersecurity incident, critical VMware Kubernetes flaw.
+The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek.
+",,https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/,https://www.securityweek.com/feed/,2026-12-18T14:36:17Z,5,Cybersecurity
+Fake Job Interview Led to 1Password Data Breach,"A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.
+The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek.
+",,https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/,https://www.securityweek.com/feed/,2026-12-18T14:31:09Z,8,Cybersecurity
+The first live-action Zelda movie footage is coming next week,"Nintendo has one big reveal in store for 2026. This morning the company announced that it&#39;s holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream &#34;will feature footage from the film, giving a first look at the […]",,https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date,https://www.theverge.com/rss/index.xml,2026-12-18T14:21:39Z,0,Tech
+Leaked specs reveal a better processor and battery life for the Google Pixel 11a,"An Australian electronics retailer appears to have leaked details about Google&#39;s next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",,https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak,https://www.theverge.com/rss/index.xml,2026-12-18T14:18:28Z,6,Tech
+Silksong’s first expansion feels like a grand pirate adventure,"Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",,https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review,https://www.theverge.com/rss/index.xml,2026-12-18T14:00:00Z,0,Tech
+"Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence","They didn&#39;t see everything, your honor.",https://www.engadget.com/img/gallery/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/l-intro-1797600750.jpg,https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/,http://www.engadget.com/rss-full.xml,2026-12-18T13:33:53Z,5,Tech
+How to adjust the onscreen keyboard on your iPad,"The iPad&#39;s on-screen keyboard should work fine out of the box for most users, but Apple offers a few ways to tweak it to suit different users&#39; needs.",https://www.engadget.com/img/gallery/how-to-adjust-the-onscreen-keyboard-on-your-ipad/l-intro-1797219399.jpg,https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/,http://www.engadget.com/rss-full.xml,2026-12-18T13:15:00Z,1,Tech
+Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’,"Anthropic says its Claude AI agents have generated &#34;tens of thousands&#34; of potential discoveries in biology. Now, the company needs human scientists to help test Claude&#39;s &#34;conjectures&#34; out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",,https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses,https://www.theverge.com/rss/index.xml,2026-12-18T13:00:03Z,5,Tech
+Foldable phones finally went mainstream in 2026,"2026 has been a banner year for big, book-style foldable phones. ",https://www.engadget.com/img/gallery/foldable-phones-finally-went-mainstream-in-2026/l-intro-1797279809.jpg,https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/,http://www.engadget.com/rss-full.xml,2026-12-18T13:00:00Z,5,Tech
+Microsoft Security Scan Triggered Major Azure Outage,"An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.
+The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.
+",,https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/,https://www.securityweek.com/feed/,2026-12-18T12:53:57Z,1,Cybersecurity
+Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks,"Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.
+The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek.
+",,https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/,https://www.securityweek.com/feed/,2026-12-18T12:20:42Z,1,Cybersecurity
+Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft,"Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project&#39;s maintainers disclosed today in five security advisories.
+
+LiteLLM is an open-source AI gateway that sits between a company&#39;s applications and its AI model providers, holding the keys for those",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg,https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T12:02:23Z,1,Cybersecurity
+"Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",&#34;Could there be a spot that could do that without putting the population at risk?&#34;,https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg,https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/,https://arstechnica.com/feed/,2026-12-18T12:00:01Z,5,Tech
+Rivian thinks it can shrink Tesla’s self-driving lead — here’s how,"Can Rivian catch up to Tesla? It&#39;s a question I pondered during Rivian&#39;s AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn&#39;t the only one wondering. Rivian is a relative novice in the space while […]",,https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day,https://www.theverge.com/rss/index.xml,2026-12-18T12:00:00Z,5,Tech
+"In 2026, we asked what TVs were really doing with our data","The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems […]",,https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying,https://www.theverge.com/rss/index.xml,2026-12-18T12:00:00Z,6,Tech
+TP-Link changed its name to Arqorem in the US,"TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its &#34;long-term commitment to the United States,&#34; alongside reaffirming existing commitments to invest $1 billion into US research and development and establish […]",,https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban,https://www.theverge.com/rss/index.xml,2026-12-18T11:55:56Z,0,Tech
+Critical Ping Identity Vulnerability Exploited in Attacks,"An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.
+The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/,https://www.securityweek.com/feed/,2026-12-18T11:41:57Z,10,Cybersecurity
+Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors,"A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.
+
+It&#39;s assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.
+
+&#34;The July and December infrastructure point to the",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg,https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T11:37:38Z,0,Cybersecurity
+How to Prove Your AI Guardrails Stop Real Attacks,"Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.
+
+The controls around AI applications haven&#39;t progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg,https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T11:25:19Z,4,Cybersecurity
+New Barracuda ESG vulnerability exploited in zero-day attacks,Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...],,https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-18T11:24:48Z,16,Cybersecurity
+Anthropic puts up $100 million for scientists to test possible AI biology discoveries,"Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",https://www.engadget.com/img/gallery/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/l-intro-1797592699.jpg,https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/,http://www.engadget.com/rss-full.xml,2026-12-18T11:19:43Z,5,Tech
+"Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0","The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.
+
+Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.
+
+The fixes are in versions 9.2.17 and 10.2.2, released on",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg,https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T11:13:35Z,5,Cybersecurity
+Second Anthropic-Found Drupal Flaw Comes Under Attack,"CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.
+The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek.
+",,https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/,https://www.securityweek.com/feed/,2026-12-18T11:04:15Z,8,Cybersecurity
+"Deloitte data breach exposed info of nearly 390,000 employees","Deloitte, one of the world&#39;s largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",,https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/,https://www.bleepingcomputer.com/feed/,2026-12-18T10:20:40Z,7,Cybersecurity
+Where to stream every first-round game of the 2026 College Football Playoff,You can stream all the games for the first round of College Football Playoff. Here&#39;s how.,https://www.engadget.com/img/gallery/where-to-stream-every-first-round-game-of-the-2026-college-football-playoff/l-intro-1797585957.jpg,https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/,http://www.engadget.com/rss-full.xml,2026-12-18T10:00:00Z,0,Tech
+SonicWall warns of critical SMA1000 flaw targeted in attacks,SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...],,https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-18T09:16:32Z,7,Cybersecurity
+Barracuda Warns of Third Exploited ESG Vulnerability Since November,"Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.
+The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek.
+",,https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/,https://www.securityweek.com/feed/,2026-12-18T09:12:30Z,10,Cybersecurity
+SonicWall Fixes SMA 1000 Flaw After Suspected Attacks,"An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.
+The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/,https://www.securityweek.com/feed/,2026-12-18T09:06:31Z,4,Cybersecurity
+ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents,"OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist. ",https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/l-intro-1797584365.jpg,https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/,http://www.engadget.com/rss-full.xml,2026-12-18T09:02:13Z,6,Tech
+Attackers will know more about your software’s flaws than you do in 2027,"
+		
+					  
+						
+
+
+
+
+AI has made it cheap and easy to find the flaws buried in an organization’s software. And after twenty years of layering code changes, open-source dependencies and new tools on top, many businesses understand very little about where these flaws actually lie. In 2027, that blind spot will become attackers’ biggest advantage.
+
+
+
+Neglected open-source projects and apps built outside security’s view will become common access points to sensitive systems and data. Patches will be reverse-engineered into exploitable weaknesses faster than they can be implemented. Against that backdrop, a major AI-driven breach will push governments to create regulations that vary from country to country. The organizations best placed to withstand those pressures in 2027 will be those that know exactly what they run and can secure it at the speed attackers move.
+
+
+
+Here are my predictions for the year ahead:
+
+
+
+In 2027, publishing a fix will be the fastest way to start an attack
+
+
+
+By the end of 2027, exploiting a vulnerability within hours of its fix going public, and sometimes before, will be the new normal. Most organizations will find out about a flaw at the same moment as the people trying to use it against them.
+
+
+
+AI has turned every patch into a blueprint. Attackers can reverse-engineer a fix the moment it goes live, while the same tools unearth flaws in decades-old code that was only ever safe because humans were slow to spot its weaknesses. October’s PHP2Shell flaws offered a glimpse of what’s coming. Exploits appeared within hours of the patch, and governments took websites offline as a precaution. By the end of 2027, that disruption will look tame.
+
+
+
+The hours before a patch goes public will therefore become the most critical point in a vulnerability’s lifecycle. Disclosure embargoes give a trusted circle of organizations early access to fixes, so choosing providers inside that circle will become a security decision in its own right. Those that break an embargo will lose the market’s trust – and soon after, their customers.
+
+
+
+Everyone else will need to get ahead of attackers on their own. Next year, many security teams will stop waiting for vendors to flag problems and start attacking their own infrastructure with the same AI tools that threat actors use. If they don’t find the weaknesses first, someone else will.
+
+
+
+2027 will kill off the open-source projects nobody maintains
+
+
+
+By the end of 2027, open source will have gone through a purification fire, and the projects nobody maintains will not survive it.
+
+
+
+Supply chain attacks will become the bad guys’ most reliable route into an enterprise. Organizations can lock down their own perimeter, but almost everything they build and buy runs on open source. That means that attackers need only compromise one widely used package to open a route into every company that relies on it. Many of those open-source packages come from npm, the main registry for JavaScript code, which developers at almost every company pull from automatically. That makes it an obvious target. In fact, in August, a single campaign against npm compromised more than 400 packages that are collectively downloaded around 500 million times a week.
+
+
+
+It’s easy to see why these projects make such tempting targets. Many of the most widely used packages are run by one or two unpaid volunteers, with no company, security team or funding behind them. In 2027, organizations will need to scrutinize every dependency, asking who maintains it, how quickly flaws get fixed and what happens if that support disappears. Well-maintained projects will be hit early and often, fix their flaws and come out stronger. Neglected ones will be ripped out altogether.
+
+
+
+The next major breach will come from an app the security team didn’t know existed
+
+
+
+By the end of 2027, a major breach will be traced back to an app nobody in security knew about. An employee will have vibe-coded it, connected it to company systems and unknowingly left it exposed.
+
+
+
+This year, enterprises raced to build AI into their products and workflows, while vibe coding let employees across every function build their own tools without telling anyone. The result is shadow IT at a scale security teams have never faced. A team could scan and patch every app vulnerability on its radar and still miss the dashboard a sales rep vibe-coded and left public facing. And because apps like these are never logged anywhere, no one knows how many more are out there.
+
+
+
+Blocking citizen developers won’t solve the problem, because AI tools are so readily available that employees will simply build around the restrictions. Instead, organizations will need to make building securely the easiest option, with approved platforms that have security scanning and policy-as-code guardrails built in. Security teams will also need to hunt down the apps that have already slipped through the net. Otherwise, the first sign of a forgotten app will be the breach it causes.
+
+
+
+AI regulation will arrive in 2027 as one big contradiction
+
+
+
+By the end of 2027, governments around the world will be racing to regulate AI, spurred on by one or two breaches too damaging to ignore. However, when the rules arrive, they will be fragmented, inconsistent and in places contradictory.
+
+
+
+Public pressure is already building. As the 2028 US election approaches, AI regulation will become a campaign issue. Meanwhile, the EU will move first, with rules that may feel heavy-handed, but will mark the first serious attempt to rein AI in.
+
+
+
+Once a major breach hits, other governments will scramble to follow, each with different priorities and definitions of risk. The largest technology companies will have the resources to navigate the patchwork. Most organizations will not, and only those that can show exactly what AI they run, where it touches data and who is accountable for it will be ready for whatever rules land first. Those that don’t will be left scrambling to comply with regulation they never saw coming.
+
+
+
+Overdue, but not too late
+
+
+
+2027 will be a painful year for security teams, but much of that difficulty is long overdue. The weaknesses AI is exposing have been building for decades, and the speed of attacks will finally force organizations to deal with them.
+
+
+
+Those that act soonest will come out of next year with infrastructure they can actually defend. That means testing their own systems with the same AI tools attackers use, scrutinizing every open-source dependency and giving employees safe ways to build while hunting down the vibe-coded apps that are already out there. Everyone else will be stuck learning about the flaws in their software from the people attacking it.
+",https://www.csoonline.com/wp-content/uploads/2025/05/3475832-0-77492800-1746599124-worried-concerned-programmer-developer-coder.jpg?quality=50&strip=all,https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html,https://www.csoonline.com/feed/,2026-12-18T09:01:58Z,19,Cybersecurity
+"CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal","The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+
+The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg,https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html,https://feeds.feedburner.com/TheHackersNews,2026-12-18T08:56:08Z,16,Cybersecurity
+1password links November security breach to fake job interview,1Password says that attackers who stole customer data in a November breach first infected a 1Password developer&#39;s personal computer with malware in a fake job interview. [...],,https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/,https://www.bleepingcomputer.com/feed/,2026-12-18T08:13:51Z,11,Cybersecurity
 Lawsuit accuses Grok of encouraging gambling and giving suicide instructions,The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.,https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg,https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/,http://www.engadget.com/rss-full.xml,2026-12-18T07:09:56Z,0,Tech
 Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money',The Justice Department has charged Block for allowing bad actors to use Cash App for suspicious or criminal transactions worth billions of dollars.,https://www.engadget.com/img/gallery/block-is-fined-nearly-1-billion-for-allowing-cash-app-to-become-a-fast-lane-for-dirty-money/l-intro-1797573968.jpg,https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/,http://www.engadget.com/rss-full.xml,2026-12-18T06:11:10Z,1,Tech
 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft,"An attacker used a stolen developer token to push unreviewed code to one of 1Password&#39;s production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
@@ -155,6 +670,7 @@ He said that companies need to reveal as much as they can in their advisories. 
 "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it","After a bumpy year, Murati&#39;s Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",,https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/,https://techcrunch.com/feed/,2026-12-18T01:32:25Z,6,Tech
 India’s deep tech ambitions collide with its VCs’ risk appetite,Copperhead&#39;s fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.,,https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/,https://techcrunch.com/feed/,2026-12-18T01:02:00Z,9,Tech
 "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",Parents told the company in 2023 they were worried about the effect AI could have on their kids.,https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg,https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/,http://www.engadget.com/rss-full.xml,2026-12-18T00:09:49Z,5,Tech
+Store and protect payment credentials with Stripe Vault,"Stripe has run a vault for over a decade, helping you reduce the PCI burden by keeping sensitive card credentials in Stripe. Today, we’re introducing Stripe Vault for every transaction, human or agentic, whether you process on Stripe or elsewhere.",https://images.ctfassets.net/fzn2n1nzq965/3kkPsPjoi6oR3daNSHSIoA/f065f378e4ae9f25478076e38295201e/index-vault-blog-flow-v2--1250x1250.png,https://stripe.com/blog/introducing-stripe-vault,https://stripe.com/blog/feed.rss,2026-12-18T00:00:00Z,0,Tech
 NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries,"The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate &#34;last mile deliveries&#34; by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",,https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon,https://www.theverge.com/rss/index.xml,2026-12-17T23:52:44Z,6,Tech
 "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day","Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.
 The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",,https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/,https://githubengineering.com/atom.xml,2026-12-17T23:34:10Z,0,General
