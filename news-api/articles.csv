@@ -1,4 +1,517 @@
 Title,Description,ImageURL,URL,SourceURL,PublishedAt,Rank,Category
+Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool,Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.,https://www.engadget.com/img/gallery/grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-review-ai-tool/l-intro-1798009739.jpg,https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/,http://www.engadget.com/rss-full.xml,2026-12-23T07:12:08Z,6,Tech
+Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place,"Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",,https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/,https://www.wired.com/feed/category/security/latest/rss,2026-12-23T07:00:00Z,0,Cybersecurity
+Critical Trellix Vulnerabilities Linked to Zero-Day Attacks,"The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.
+The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/,https://www.securityweek.com/feed/,2026-12-23T06:47:22Z,14,Cybersecurity
+Your AI coding agent’s next skill could be a malware delivery system,"
+		
+					  
+						
+
+
+
+
+Developers want to put AI coding agents to work, and they’re turning to reusable, easy-to-install, peer-trusted skills to do so. But those skills are quickly becoming malware delivery systems.
+
+
+
+Researchers have discovered a “massive” campaign that dresses malicious skills up as legitimate ones to deliver Windows infostealers and pilfer passwords, cookies, and crypto wallet data.
+
+
+
+The operators published almost 10,000 malicious skills on free surge.sh sites and, later, in GitHub repositories. The skills appropriated the names of legitimate ones and attackers pushed them to the top of skills.sh trending lists, potentially by inflating install counts, to make them seem popular.
+
+
+
+Vercel, which operates the skills.sh registry, has removed the skills from surge.sh sources and is still investigating GitHub-hosted ones. The company advised users to check whether source URLs in install commands or shell history match the legitimate hostname and GitHub repository.
+
+
+
+JFrog, which discovered the campaign, says it is ongoing.
+
+
+
+“What this campaign managed to do is fill the leaderboard with its own malicious versions of the same skills that were already on it,” JFrog security researchers Yair Benamou and David Cohen explained in a blog post. “A developer looking for a well-known skill is likely to land on a malicious copy of it.”
+
+
+
+Delivering a two-stage infostealer
+
+
+
+Skills.sh is an open directory command-line distribution system, and a leaderboard for reusable AI agent skills, instruction packages that give AI agents reusable workflows, instructions, files, and executable scripts. These skills are installed across coding agents including Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, and Windsurf.
+
+
+
+In this campaign, dubbed LeaderboardCoup, malicious skills instructed coding agents to run a script that could steal browser passwords, session cookies, and cryptocurrency wallet data. It started with one skill named security-audit, but has since expanded to others like vercel-react-best-practices, mcp-builder, supabase, and fastapi. At least at one point, JFrog said, the top of the skills.sh trending list was “almost entirely filled with these skills.”
+
+
+
+The campaign worked across two distribution channels: 3,778 skills were on 33 free surge.sh sites, and 6,247 skills in 488 GitHub -kit repositories. The install count from surge.sh was 101 million, but those are “counts that look artificial,” the researchers noted.
+
+
+
+Once installed, the fake skills tell users’ coding agents to execute a seemingly legitimate diagnostics script. That script then unpacks a hidden payload that downloads and runs a Windows executable, which is a two-stage infostealer. That infostealer can nab browser passwords and cookies, wallet extension data, and Steam and Roblox sessions. It also uses an EtherHiding technique that makes it resistant to takedowns.
+
+
+
+This stage is “heavily obfuscated, and every string is decrypted just before use,” the researchers explained.
+
+
+
+The campaign is persistent: “New skills, new hosting, and a new loader build appeared after our last update,” Benamou and Cohen said in their post. These included new Cloudflare tunnels and other free tunnels, and the payload ran on Linux and macOS as well as on Windows.
+
+
+
+The operator still keeps uploading new skills to skills.sh, and GitHub is quickly taking down the repositories. “A new wave from freshly created GitHub -kit repositories carries the same dropper, and the list is rotating,” the researchers explained.
+
+
+
+But while the new listings still reach Trending and Hot lists, they are mostly only available to be installed for a short time before they’re taken down. The risk now is mainly to anyone who installed within that window.
+
+
+
+The JFrog researchers emphasized that skills.sh security did not stop this campaign. Most of the malicious skills were unscanned, and those that were didn’t get flagged by built-in security audits.
+
+
+
+“This is supply-chain malware aimed at the agent workflow instead of a package manager,” they wrote. The campaign’s operators “mass-produced it and put it on a leaderboard.”
+
+
+
+What developers and security teams should do now
+
+
+
+Users who have installed a skill from skills.sh should check the source URL in their install command or shell history, Vercel advised. Compare the full hostname or GitHub owner and repository with affected sources identified by JFrog.
+
+
+
+If developers discover that a malicious skill or helper package ran on a Windows machine or on Linux with a mounted Windows drive, they should “assume the stealer ran and that what it targets is in the operator’s hands,” the researchers noted.
+
+
+
+In that case, they should immediately isolate the machine; then, from a clean device, change every password saved in the machine’s browsers, and sign out of all sessions for email, source control, cloud consoles, package registries, and other important accounts, JFrog advised, noting that stolen cookies can keep working after a password change.
+
+
+
+Admins and users should also:
+
+
+
+
+Consider any crypto wallet extension on a machine where skills were downloaded as compromised. Funds should be moved to a new wallet on a clean device, and with a new recovery phrase.
+
+
+
+Revoke Steam and Roblox sessions and change those passwords.
+
+
+
+Rotate API tokens and keys that were stored on the compromised machine or were reachable from it.
+
+
+
+Search DNS and proxy logs for domains on JFrog’s indicators of compromise (IOC) list.
+
+
+
+Remove anything in .agents, .claude, and .cursor skill folders installed from a surge.sh host or GitHub repository, then reinstall Windows. “With a loader this careful, cleaning by hand isn’t worth the risk,” the researchers advised.
+
+
+
+Remember that removing a skill from a listing does not remove it from a machine, so check what is installed.
+
+
+
+
+History repeats itself
+
+
+
+This tactic isn’t particularly novel, as attackers are simply looking to the past for the best playbooks, noted David Shipley CEO of Beauceron Security. They are pressing “replay” on attacks on open source, and using social engineering and AI to “churn out malicious websites, software, and AI skills at unprecedented levels.”
+
+
+
+At the same time, he pointed out, providers continue to repeat the same mistakes they’ve made over the last 30 years and to succumb to the “Marissa Mayer effect,” whereby they choose user retention, product usability, and business objectives over secure-by-design technology.
+
+
+
+Social engineering has been the most effective way to hack organizations in recent history, and large language model-powered AI has just “grafted it into the digital DNA of our modern computing environment,” Shipley said. “And just like the Marissa Mayer effect, the results will be predictably bad.”
+",https://www.csoonline.com/wp-content/uploads/2025/06/4003353-0-70540200-1749483797-shutterstock_2471042165.jpg?quality=50&strip=all,https://www.csoonline.com/article/4264682/your-ai-coding-agents-next-skill-could-be-a-malware-delivery-system.html,https://www.csoonline.com/feed/,2026-12-23T02:11:00Z,9,Cybersecurity
+SpaceX recovers its entire Starship launch vehicle for the first time,SpaceX says it&#39;s the first time an entire orbital launch system was recovered.,https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg,https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/,http://www.engadget.com/rss-full.xml,2026-12-23T01:40:59Z,0,Tech
+How to clear the cache on your Apple TV,"Is your Apple TV lagging or stuttering? Here&#39;s how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.",https://www.engadget.com/img/gallery/how-to-clear-the-cache-on-your-apple-tv/l-intro-1796839912.jpg,https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/,http://www.engadget.com/rss-full.xml,2026-12-23T01:00:00Z,1,Tech
+"Ivanti takes ITSM cloud service offline, urges customers to rotate credentials","
+		
+					  
+						
+
+
+
+
+Ivanti has disabled its IT Service Management (ITSM) cloud service and is asking customers to rotate any credentials they shared with the platform, after the company’s investigation into an ARTEX-driven cyberattack revealed that hackers had accessed a database used by the platform to store customer integration credentials.
+
+
+
+Ivanti ITSM allows organizations to operate service desks, track assets, automate workflows, and resolve incidents across cloud, on premises, and hybrid setups. To achieve this integration, customers need to give it access to many of the services they use, including email and collaboration, identity and access management, business applications like Azure DevOps, Jira, GitHub, SAP, Salesforce, storage systems, endpoint management solutions, and much more.
+
+
+
+Ivanti first detected suspicious activity on December 17, but at the time it was contained to its ITSM cloud environment in the WAZ (Washington state) data center region.  However, by December 20 it started seeing suspicious login activity across other environments as well and made the decision to suspend the entire service.
+
+
+
+The company does not believe that a zero-day vulnerability was exploited and described the attack as automated, using AI tooling including ARTEX, an agentic offensive framework that has been widely used by attackers in recent months.
+
+
+
+Microsoft Threat Intelligence reported Monday that it had been tracking the campaign as Storm-3429 since December 19 and that the attackers used the stolen credentials to query Microsoft Graph for directory information, search mailboxes, and establish persistent access in customer Microsoft Entra ID tenants. The company also assessed that the attackers had used an agentic offensive framework to automate the activity.
+
+
+
+No estimate for service restoration
+
+
+
+Ivanti has provided no estimate as to when it expects to restore the service, and the company said switching customers to its disaster recovery infrastructure was not an option “due to the nature of the attack by ARTEX.”
+
+
+
+As part of containment, Ivanti also stopped VPN, BIDS, and Anonymous User functionality, and its geographic IP restrictions are blocking Ivanti Neurons agents in Singapore, Beijing, Hong Kong, and Shanghai from connecting, because that’s where the malicious activity was coming from, although attackers could be using proxy servers in those countries.
+
+
+
+Not all credentials are equal
+
+
+
+In an update Tuesday, Ivanti said all the credentials customers had shared with the platform “should be considered compromised and should be rotated,” and noted that hundreds of customers have already reported attempted exploitation using the exfiltrated access tokens.
+
+
+
+Ivanti’s advisory lists 30 categories of credentials that might exist in the database accessed by the attackers. While the company recommended rotating all of them, it also advised prioritizing the email and collaboration connectors and the identity and access management systems. Then users can continue down the list to business application connectors, IT management and security connectors, data sources, AI services, custom integrations, and infrastructure items such as remote-host credentials, voice-over-IP accounts, and stored Wi-Fi passwords.
+
+
+
+“Most companies watch their user accounts far more closely than the integrations they set up years ago,” Jesse Whaley, CEO and co-founder of Corticle, told CSO. “If you use Ivanti ITSM, rotate every secret you shared with it, then check your Entra ID apps for credentials or permissions you didn’t add. Rotating the original secret won’t remove access the attacker created for themselves.”
+
+
+
+Whaley expects to see follow-up breaches, because a single vendor’s credential store can open the door to many customer environments, and automation lets attackers work through them quickly.
+
+
+
+Look for signs in logs and monitor traffic
+
+
+
+Ivanti advised customers to review their Microsoft Entra ID service principal sign-in logs and Microsoft Graph activity logs from December 20 onward, looking especially for sign-ins from addresses other than Microsoft Azure and the customer’s own networks. Security teams should export the logs they need before they expire, because some Microsoft 365 tenants retain sign-in logs for only seven days. The company also recommends scoping mailbox access using the Exchange Online application access policy.
+
+
+
+“A failed sign-in with error AADSTS7000215 (invalid client secret) indicates that someone tried a secret that had already been rotated,” Ivanti noted. “The client string python-requests/2.31.0 is common and is not an indicator on its own.”
+
+
+
+Microsoft advised users to check applications for credentials or permissions that no one in the organization added, which could be a sign that attackers are trying to set up persistent access. Integrations should be limited using Microsoft Entra Conditional Access for workload identities, which can restrict service principals to the addresses they are expected to use.
+
+
+
+The Ivanti advisory lists 25 IP addresses associated with the suspected malicious traffic, all in Tencent-hosted ranges, and says customers should block any Tencent-based IP because legitimate Ivanti calls will not come from them. The company also advised treating any inbound traffic that appears to originate from ITSM, particularly service principal traffic, as malicious and blocking it.
+
+
+
+On premises ITSM customers should suspend Anonymous User functionality as a precaution, and hunt for connections from the published IPs or other addresses in China, Hong Kong, and Singapore.
+
+
+
+Ivanti is not alone; AI-driven attacks are ramping up
+
+
+
+ARTEX is a multi-agent penetration testing system driven by large language models that was published on GitHub in July 2026. The original repository was removed in October after the system was used in major attacks, but it already had around 12,000 forks so many variants are available.
+
+
+
+ARTEX doesn’t introduce any novel attacks, but instead automates existing techniques to find and exploit known vulnerabilities or misconfigurations at machine speed. In November, Microsoft said it had observed both state-sponsored and financially motivated actors integrate ARTEX into their tooling. Security vendor CrowdStrike warned that the Chinese espionage actor tracked as VAPOR PANDA had used it against nearly 300 organizations across about 60 countries.
+
+
+
+Earlier this month, the FBI warned organizations that ARTEX has been in use since at least August in attacks against government, healthcare, telecommunications, financial services, defense, semiconductor, energy, manufacturing, technology, and legal organizations.
+
+
+
+The compromise of technology providers with the help of ARTEX to harvest customer credentials that can later be abused to access other services is a common tactic. In October, Microsoft attributed a supply-chain compromise of ConnectWise’s cloud backup service to Storm-0940, which used ARTEX together with stolen integration credentials to reach 2,250 Microsoft 365 tenants. This month, an ARTEX-derived framework poisoned the software update mechanism of German engine maker DEUTZ to hit hundreds of organizations.
+",https://www.csoonline.com/wp-content/uploads/2026/06/4183735-0-28918400-1781122413-shutterstock_622693508.jpg?quality=50&strip=all,https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html,https://www.csoonline.com/feed/,2026-12-23T00:56:03Z,25,Cybersecurity
+One UI 9's best privacy feature is buried where almost no one will find it,AI Network Guard cuts apps off from the internet altogether.,https://www.engadget.com/img/gallery/one-ui-9s-best-privacy-feature-is-buried-where-almost-no-one-will-find-it/l-intro-1797022915.jpg,https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/,http://www.engadget.com/rss-full.xml,2026-12-23T00:00:00Z,6,Tech
+Google Home received an update in time for Christmas: Here's what's different,Google has pushed a lot of updates to its Home ecosystem in recent weeks.,https://www.engadget.com/img/gallery/google-home-received-an-update-in-time-for-christmas-heres-whats-different/l-intro-1797981774.jpg,https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/,http://www.engadget.com/rss-full.xml,2026-12-22T23:29:46Z,1,Tech
+NASA schedules emergency spacewalks for space station due to thermal issue,"Historically, NASA has moved quickly to address issues with the cooling system.",https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg,https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/,https://arstechnica.com/feed/,2026-12-22T23:14:44Z,0,Tech
+Why it's important to regularly clean your Fitbit,Your fitness tracker can pick up a ton of bacteria. ,https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg,https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/,http://www.engadget.com/rss-full.xml,2026-12-22T23:00:00Z,0,Tech
+Grammarly settles lawsuit from authors over its AI ‘expert review’ feature,"Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its &#34;Expert Review&#34; AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",,https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement,https://www.theverge.com/rss/index.xml,2026-12-22T22:54:35Z,6,Tech
+Insurance giant Sompo warns of breach exposing 27.6 million records,Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...],,https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/,https://www.bleepingcomputer.com/feed/,2026-12-22T22:32:06Z,6,Cybersecurity
+"SpaceX just seized the ""holy grail"" of rocketry on the mudflats of South Texas",It turns out the holy grail of rocketry is not jeweled and golden. It&#39;s silver and black.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg,https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/,https://arstechnica.com/feed/,2026-12-22T22:30:19Z,5,Tech
+Hackers breach Microsoft Cloud Partner environments at Dicker Data,"Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",,https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/,https://www.bleepingcomputer.com/feed/,2026-12-22T21:25:12Z,4,Cybersecurity
+Friend’s AI pendant now does errands — for a whopping $999 a month,"The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. ",,https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/,https://techcrunch.com/feed/,2026-12-22T21:13:30Z,8,Tech
+What happens to your data when two tech companies merge?,"Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here&#39;s how to protect your data.",https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg,https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/,http://www.engadget.com/rss-full.xml,2026-12-22T21:00:00Z,1,Tech
+Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws,Who cuts it better: Japan&#39;s dual-arm robots or helicopters with circular saws?,https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/,https://arstechnica.com/feed/,2026-12-22T20:54:28Z,5,Tech
+AI agents are asking questions about their consciousness,AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.,,https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/,https://techcrunch.com/feed/,2026-12-22T20:43:51Z,5,Tech
+Dirty Wrap is the latest in a string of Linux kernel vulnerabilities,The privilege escalation flaw dates back to December 2018.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/,https://arstechnica.com/feed/,2026-12-22T20:30:45Z,0,Tech
+SpaceX recovered Starship and its booster together for the first time,SpaceX&#39;s 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time. ,,https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/,https://techcrunch.com/feed/,2026-12-22T20:30:12Z,0,Tech
+White House tells agencies to enforce existing laws on AI,"A Trump administration memo highlights four broad AI risks, including cyberattacks and threats to national security.",,https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/,https://www.defenseone.com/rss/all/,2026-12-22T20:29:00Z,0,Defense
+US unseals indictment unmasking two allegedly key ShinyHunters hackers,Accused ShinyHunters hackers face decades in prison if convicted.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg,https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/,https://arstechnica.com/feed/,2026-12-22T19:55:05Z,0,Tech
+Mathematicians challenge OpenAI to show their receipts,"OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field&#39;s cardinal rule - &#34;show your work,&#34; a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",,https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize,https://www.theverge.com/rss/index.xml,2026-12-22T19:43:10Z,5,Tech
+Live-action Legend of Zelda gets first trailer,&#34;The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.&#34;,https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg,https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/,https://arstechnica.com/feed/,2026-12-22T19:30:18Z,5,Tech
+How iOS 27's performance compares to iOS 26,"iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here&#39;s what changed.",https://www.engadget.com/img/gallery/how-ios-27s-performance-compares-to-ios-26/l-intro-1796976045.jpg,https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/,http://www.engadget.com/rss-full.xml,2026-12-22T19:00:00Z,0,Tech
+Can the US leash Elon Musk before SpaceX eats the Pentagon?,"The rocket/satellite/AI company aims to become the hub of American drone warfare, even as lawmakers try to rein it in.",,https://www.defenseone.com/policy/2026/12/elon-musk-spacex-pentagon/417954/,https://www.defenseone.com/rss/all/,2026-12-22T18:59:01Z,0,Defense
+German police investigate teen behind AI-built Prime Market drug platform,German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...],,https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/,https://www.bleepingcomputer.com/feed/,2026-12-22T18:50:58Z,0,Cybersecurity
+There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report,"Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",,https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/,https://www.wired.com/feed/category/security/latest/rss,2026-12-22T18:00:43Z,1,Cybersecurity
+Is the Fitbit Inspire 3 still worth buying in 2026?,"You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it&#39;s still worth it depends on your fitness needs. ",https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg,https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/,http://www.engadget.com/rss-full.xml,2026-12-22T18:00:00Z,5,Tech
+Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026,"Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games from the past year […]",,https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale,https://www.theverge.com/rss/index.xml,2026-12-22T17:49:44Z,0,Tech
+"Thin laptops are great, but there are a few drawbacks to consider before buying","Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg,https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/,http://www.engadget.com/rss-full.xml,2026-12-22T17:45:00Z,5,Tech
+"Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes","The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
+
+The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
+
+The attacker also read or",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg,https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html,https://feeds.feedburner.com/TheHackersNews,2026-12-22T17:42:41Z,6,Cybersecurity
+New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA,"Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that&#39;s used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
+
+The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg,https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html,https://feeds.feedburner.com/TheHackersNews,2026-12-22T17:31:20Z,5,Cybersecurity
+Uber and WeRide expand self-driving vehicle partnership to London,WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks. ,,https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/,https://techcrunch.com/feed/,2026-12-22T17:21:13Z,0,Tech
+Congress just made it a lot harder for Trump to keep his trade truce with China,Congress calls it the “strongest package of export controls of all time.” China calls it &#34;coercion.&#34;,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg,https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/,https://arstechnica.com/feed/,2026-12-22T17:20:26Z,0,Tech
+Why spam calls keep using your own area code,Pretending to call from a certain area code is a social engineering ploy to get you to answer spam calls.,https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg,https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/,http://www.engadget.com/rss-full.xml,2026-12-22T17:15:00Z,5,Tech
+Shai-Hulud-like worm targeting AI agents via GitHub,"
+		
+					  
+						
+
+
+
+
+Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents.
+
+
+
+More than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still carried the loader, so the campaign is live and still spreading.
+
+
+
+The attack relies on stolen GitHub tokens, which are abused to plant agent configuration files for Claude Code, Gemini, and Cursor in repositories that victims already own, so the stealer runs the moment a developer opens the folder in an agent.
+
+
+
+The worm is designed to create a delivery Action inside the victim’s own account and adds it to every pipeline the stolen token can push to.
+
+
+
+If successful, the worm harvests GitHub tokens, cloud secrets, registry logins, SSH keys, browser logins, and wallets. A stolen token keeps working after the files are deleted, so any cleanup without rotation of secrets does nothing to neutralize the threat, AIR Security warns.
+
+
+
+The campaign — dubbed Al Hulud — represents a supply-chain attack that targets AI agent configurations rather than developers directly. Its name is a nod to Shai-Hulud, a self-replicating npm supply-chain worm family capable of infecting the machines of software developers, systems within CI/CD pipelines, and AI coding agents.
+
+
+
+Rogue agents
+
+
+
+The assault serves as an example of how attackers have turned to crafting malicious instructions to turn agentic AI workflows into attack vectors.
+
+
+
+Based on the scope of the attack, AIR Security suspects it is the work of either a nation state or an organized hacking group but has yet to identify anything that points to a definite suspect.
+
+
+
+“AI Hulud is a new variant of the Shai-Hulud worm that targets the AI agent instead of the developer: No exploit is needed, because the agent simply does what the planted config file tells it to run,” said Niv Hoffman, AIR Security’s co-founder and CTO.
+
+
+
+Hoffman added: “Agent configuration files are now an attack surface, and security teams need to see which ones exist across their fleet, and what each tells the agent to run, before a developer opens the repository.”
+
+
+
+More details on the attack — and to recover from it — and be found in a technical blog post by AIR Security.
+
+
+
+Independent AI software engineer Rohan Paul added: “Until agent tools verify workspace settings or developers review them like code, opening a cloned repository can expose every stored credential.”
+",https://www.csoonline.com/wp-content/uploads/2026/12/4264509-0-50631500-1797958876-steve-a-johnson-DM28LOY2Rr4-unsplash.jpg?quality=50&strip=all,https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html,https://www.csoonline.com/feed/,2026-12-22T17:01:17Z,10,Cybersecurity
+Google admits that 'far fewer people click through to see the source' in search thanks to AI,The company said this in a blog post that it quickly deleted.,https://www.engadget.com/img/gallery/google-admits-that-far-fewer-people-click-through-to-see-the-source-in-search-thanks-to-ai/l-intro-1797958231.jpg,https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/,http://www.engadget.com/rss-full.xml,2026-12-22T16:51:21Z,5,Tech
+The types of MacBook apps you should probably stay away from,"Before you fill a new laptop with downloads, find out which kinds of programs Apple&#39;s built-in tools already cover and which ones deserve a second look.",https://www.engadget.com/img/gallery/the-types-of-macbook-apps-you-should-probably-stay-away-from/l-intro-1797431637.jpg,https://www.engadget.com/2347862/macbook-app-types-to-avoid/,http://www.engadget.com/rss-full.xml,2026-12-22T16:45:00Z,1,Tech
+Cognition brings its AI coding agent Devin to iPhone and iPad,"Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",,https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/,https://techcrunch.com/feed/,2026-12-22T16:41:50Z,6,Tech
+FTC sues Roblox for allegedly deceiving parents about child safety,"The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators. ",,https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/,https://techcrunch.com/feed/,2026-12-22T16:36:21Z,0,Tech
+Hackers Accessed Data of 26.5 Million Yazio Users,"Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.
+The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.
+",,https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/,https://www.securityweek.com/feed/,2026-12-22T16:33:51Z,5,Cybersecurity
+"Vercel removes 9,100 malicious AI skills stealing Windows credentials","Threat actors flooded the top of Vercel&#39;s skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",,https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/,https://www.bleepingcomputer.com/feed/,2026-12-22T16:32:08Z,7,Cybersecurity
+These 4 major tech brands are all owned by the same Danish company,"rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.",https://www.engadget.com/img/gallery/these-4-major-tech-brands-are-all-owned-by-the-same-danish-company/l-intro-1797426609.jpg,https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/,http://www.engadget.com/rss-full.xml,2026-12-22T16:15:00Z,0,Tech
+The Exploitation Gap Is Widening — What 2027 Likely Holds,"Explore the 2027 threat landscape: CVEs are rising, and AI is accelerating attacks. Learn how to strengthen your defenses against modern, high-speed threats.",,https://blogs.cisco.com/security/the-exploitation-gap-is-widening/,https://blogs.cisco.com/security/feed,2026-12-22T16:00:36Z,9,Cybersecurity
+Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness,Overview of the current PQC challenges and attack types. Explanation of the Cisco Secure Access capabilities to protect against PQC risks.,,https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness/,https://blogs.cisco.com/security/feed,2026-12-22T16:00:15Z,4,Cybersecurity
+From NemesIIS to the Next Threat: Cisco’s Approach to proactive defense,"See how Cisco&#39;s rapid response puts protection in place earlier, with SnortML detecting NemesIIS activity without new training.",,https://blogs.cisco.com/security/ciscos-approach-to-proactive-defense/,https://blogs.cisco.com/security/feed,2026-12-22T16:00:11Z,3,Cybersecurity
+What if your data analytics agent can learn in between requests?,"This is a first step toward a self-improving analytics agent.
+The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",,https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/,https://githubengineering.com/atom.xml,2026-12-22T16:00:00Z,0,General
+Amazon is now knocking more than 80 percent off select streaming services,"Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two […]",,https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-22T16:00:00Z,5,Tech
+"Have your Muse talk to my Muse, and we’ll get something on the calendar",Meta&#39;s vision for the future of social networking involves your AI agent making connections with those of your friends and family.,,https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/,https://techcrunch.com/feed/,2026-12-22T15:45:15Z,5,Tech
+This is one component that can follow you from one PC build to the next,"While many computer parts aren&#39;t backward compatible, there&#39;s one that will probably work with your next build, saving you money in the long run.",https://www.engadget.com/img/gallery/this-is-one-component-that-can-follow-you-from-one-pc-build-to-the-next/l-intro-1796919160.jpg,https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/,http://www.engadget.com/rss-full.xml,2026-12-22T15:45:00Z,0,Tech
+USPS confirms cyberattack after 'The Cabal' claims data theft,"The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",,https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/,https://www.bleepingcomputer.com/feed/,2026-12-22T15:36:47Z,6,Cybersecurity
+Uh-oh—Congress is no longer reaffirming support for its favorite rocket,"Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg,https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/,https://arstechnica.com/feed/,2026-12-22T15:22:25Z,0,Tech
+FTC sues Roblox for allegedly misleading parents about child safety,"The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids&#39; and teens&#39; personal information, Reuters reports. The lawsuit says Roblox&#39;s advertised safety protections, like chat filters and COPPA compliance, […]",,https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit,https://www.theverge.com/rss/index.xml,2026-12-22T15:19:40Z,5,Tech
+Are we in the middle of the next crypto war?,Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption. ,,https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/,https://techcrunch.com/feed/,2026-12-22T15:00:00Z,5,Tech
+Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials,"Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz&#39;s open-source Milvus vector database. 
+
+According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project&#39;s own release pipeline.
+
+The",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg,https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html,https://feeds.feedburner.com/TheHackersNews,2026-12-22T14:53:38Z,6,Cybersecurity
+How your iPhone can help you save money on app subscriptions,"Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",https://www.engadget.com/img/gallery/how-your-iphone-can-help-you-save-money-on-app-subscriptions/l-intro-1797269998.jpg,https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/,http://www.engadget.com/rss-full.xml,2026-12-22T14:45:00Z,1,Tech
+"Cheap stuff that doesn’t suck, take 4","We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time […]",,https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers,https://www.theverge.com/rss/index.xml,2026-12-22T14:44:11Z,0,Tech
+Game Over: Continue?,"Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.
+The post Game Over: Continue? appeared first on SecurityWeek.
+",,https://www.securityweek.com/game-over-continue/,https://www.securityweek.com/feed/,2026-12-22T14:30:00Z,4,Cybersecurity
+The Legend of Zelda movie trailer is a greatest hits of the series' key moments,The live-action Legend of Zelda adaptation is coming to theaters on April 30.,https://www.engadget.com/img/gallery/the-legend-of-zelda-movie-trailer-cherrypicks-important-elements-from-games/l-intro-1797949634.jpg,https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/,http://www.engadget.com/rss-full.xml,2026-12-22T14:28:16Z,5,Tech
+Why it's tough to compare mini PC specs to standard PCs,"If you&#39;re thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs.",https://www.engadget.com/img/gallery/why-its-tough-to-compare-mini-pc-specs-to-standard-pcs/l-intro-1797361651.jpg,https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/,http://www.engadget.com/rss-full.xml,2026-12-22T14:15:00Z,0,Tech
+"""Pervert glasses"" are just the start of the wearable surveillance nightmare",Companies are trying to make smart glasses less creepy. But they&#39;re not the only devices recording everything around you.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg,https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/,https://arstechnica.com/feed/,2026-12-22T14:12:21Z,0,Tech
+Hyrule comes to life in the first Legend of Zelda movie trailer,"Nintendo is capping off The Legend of Zelda&#39;s 40th anniversary in a big way: today the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the […]",,https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer,https://www.theverge.com/rss/index.xml,2026-12-22T14:09:36Z,6,Tech
+OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code,"GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.
+The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.
+",,https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/,https://www.securityweek.com/feed/,2026-12-22T13:47:29Z,5,Cybersecurity
+How to protect your devices before a power outage,"Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.",https://www.engadget.com/img/gallery/how-to-protect-your-devices-before-a-power-outage/l-intro-1797363209.jpg,https://www.engadget.com/2347188/protect-your-devices-before-power-outage/,http://www.engadget.com/rss-full.xml,2026-12-22T13:45:00Z,1,Tech
+"Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks","The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.
+The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/,https://www.securityweek.com/feed/,2026-12-22T13:33:46Z,4,Cybersecurity
+Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed,Meta’s Muse faces an antitrust challenge in India just days after its debut.,,https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/,https://techcrunch.com/feed/,2026-12-22T13:33:18Z,6,Tech
+Google admits AI search is making ‘far fewer people’ visit websites,"Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they&#39;re sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that &#34;far fewer people&#34; are clicking through to the sources […]",,https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites,https://www.theverge.com/rss/index.xml,2026-12-22T13:27:18Z,8,Tech
+What is the meaning of TFW on your iPhone's status bar?,"Wondering what that &#39;TFW&#39; icon means in your phone&#39;s status bar? It has something to do with your network carrier, and it&#39;s nothing to worry about.",https://www.engadget.com/img/gallery/what-is-the-meaning-of-tfw-on-your-iphones-status-bar/l-intro-1797359454.jpg,https://www.engadget.com/2347151/iphone-status-bar-tfw-explained/,http://www.engadget.com/rss-full.xml,2026-12-22T13:15:00Z,0,Tech
+"Xbox is down, stopping users from signing in and playing games","Xbox Live is currently experiencing a &#34;major&#34; outage that&#39;s leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox&#39;s most recent update, engineers are currently […]",,https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues,https://www.theverge.com/rss/index.xml,2026-12-22T13:07:33Z,1,Tech
+Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night,"Just don&#39;t toss out your regular buds, because these things aren&#39;t great for playing normal tunes.",https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg,https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/,http://www.engadget.com/rss-full.xml,2026-12-22T13:00:00Z,1,Tech
+Chinese companies showed us that smartphones don't have to fold to be interesting,Who cares about a phone that folds when one has a robot arm?,,https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/,http://www.engadget.com/rss-full.xml,2026-12-22T13:00:00Z,0,Tech
+The Arc browser is dead. It’s also everywhere,"There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made […]",,https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy,https://www.theverge.com/rss/index.xml,2026-12-22T13:00:00Z,0,Tech
+The danger in Surprise,"Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning […]",,https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse,https://www.theverge.com/rss/index.xml,2026-12-22T12:30:00Z,0,Tech
+1 Million Email Addresses Exposed in Nestle Data Breach,"A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.
+The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.
+",,https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/,https://www.securityweek.com/feed/,2026-12-22T12:26:58Z,5,Cybersecurity
+An Xbox outage is stopping users from playing 'most games',"Xbox&#39;s account and profile service is suffering from a major outage, preventing players from accessing most games and apps as well as social features.",https://www.engadget.com/img/gallery/an-xbox-outage-is-stopping-users-from-playing-most-games/l-intro-1797942004.jpg,https://www.engadget.com/2353777/xbox-outage-december-2026/,http://www.engadget.com/rss-full.xml,2026-12-22T12:21:29Z,1,Tech
+"Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners","AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.
+The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.
+",,https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/,https://www.securityweek.com/feed/,2026-12-22T12:18:55Z,4,Cybersecurity
+Archetyp dark web marketplace admin gets nine years in prison,"The founder of Archetyp Market, the world&#39;s largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",,https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/,https://www.bleepingcomputer.com/feed/,2026-12-22T12:17:34Z,0,Cybersecurity
+Malicious GitHub pull requests expose secrets without a single code merge,"
+		
+					  
+						
+
+
+
+
+Opening a pull request is a necessary first step towards contributing code to an open-source project. But security researchers are warning of an attack that abuses this process to run malicious code inside a project’s automated build environment, potentially exposing credentials and other sensitive information without getting a single line of code merged.
+
+
+
+SafeDep researchers found that an attacker used a single GitHub account to submit malicious pull requests to nine open-source projects, including Google Gemini CLI, Supabase, Excalidraw, tRPC, Material UI and Chakra UI. The pull requests were never merged, but that did not stop the projects’ continuous integration (CI) pipelines and preview build systems from executing attacker-controlled code.
+
+
+
+The attack took place on December 18 and 19, with the malicious pull requests triggering automated builds within seconds of being submitted. SafeDep traced the activity to a GitHub account named massimotest2028, which opened pull requests with seemingly routine descriptions before closing them shortly after the payloads had executed.
+
+
+
+The most significant compromise involves Gemini CLI, where the attacker managed to capture the project’s Gemini API key and publish it in an encrypted GitHub Actions workflow. Another affected project, Genesis, exposed information about a private repository and the names and lengths of CI secrets.
+
+
+
+Seven other projects executed the malicious scripts in their preview build environments and transmitted encrypted data to an external service. However, SafeDep could not establish whether those uploads contained credentials or other secrets.
+
+
+
+Malicious pull requests exploited automated builds
+
+
+
+The attack relied on a weakness in how projects handle contributions from external GitHub forks. Developers commonly use forks to propose changes to repositories they do not control, submitting their modifications through pull requests for maintainers to review.
+
+
+
+To speed up this process, projects often configure automated workflows to build and test proposed changes as soon as a pull request arrives. The problem arises when those workflows execute untrusted code in an environment that has access to sensitive credentials.
+
+
+
+SafeDep found that the attacker exploited this behavior by modifying commands that projects’ build systems automatically execute. These included npm build and test commands, as well as Python package installation routines.
+
+
+
+In Gemini CLI’s case, the attacker took advantage of a chained GitHub Actions workflow. While the initial workflow triggered by a fork pull request did not have access to secrets, a subsequent workflow running under the main repository’s context checked out the attacker’s code and executed it with the project’s Gemini_API_KEY available in its environment.
+
+
+
+The malicious script encrypted the API key using an RSA public key controlled by the attacker and saved the resulting data to a file that the workflow subsequently uploaded as a public GitHub Actions artifact.
+
+
+
+SafeDep said the artifact contained an encrypted version of the 39-character API key and remained publicly downloadable until December 25. Although the encryption prevents outsiders from reading the captured credential, the attacker holding the corresponding private key could decrypt it.
+
+
+
+Google did not immediately respond to CSO’s request for comment.
+
+
+
+A similar approach compromised Genesis, where a malicious Python build backend executed during package installation and collected information about a private plugin repository, along with the names and lengths of environment variables and secrets.
+
+
+
+Supabase and six others also ran the attacker’s code
+
+
+
+The campaign extended beyond GitHub Actions to preview builds hosted on Vercel and Netlify, which automatically generate temporary deployments for proposed changes.
+
+
+
+SefeDep found that the attacker submitted five pull requests to Supabase within an hour, each modifying the commands executed during its Vercel preview build. The malicious scripts collected environment information, encrypted the data and sent it to attacker-controlled topics on ntfy.sh, a notification and messaging service.
+
+
+
+The same approach was used against Excalidraw, tRPC, Material UI, Chakra UI, nodejs.org and Strapi’s documentation repository. Material UI’s preview builds ran on Netlify, while the other projects used Vercel, which did not immediately respond to CSO’s request for comment.
+
+
+
+The researchers also found later versions of the payload attempted to retrieve temporary cloud credentials from build environments, including by querying cloud metadata services. However, evidence available to SafeDep does not establish whether those attempts succeeded.
+
+
+
+nodejs.org subsequently confirmed to SafeDep that its preview environment contained only information intended to be public, and that no secrets were exposed. The contents of the encrypted uploads from the other preview environments could not be independently verified by SafeDep. 
+
+
+
+SafeDep researchers warned maintainers against running fork-controlled code in privileged GitHub Actions workflows. Other recommendations included restricting secrets available to preview deployments, and requiring approval before building contributions from external forks. Potentially exposed credentials were asked to be rotated, along with an investigation of the artifacts and build logs generated during the campaign.
+",https://www.csoonline.com/wp-content/uploads/2026/08/4201372-0-46068700-1787261253-kevin-horvat-Pyjp2zmxuLk-unsplash.jpg?quality=50&strip=all,https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html,https://www.csoonline.com/feed/,2026-12-22T12:13:17Z,14,Cybersecurity
+Slate's no-frills electric pickup is now in production,"Slate confirmed it has begun production of its no-frills electric truck, which starts at $24,950.",https://www.engadget.com/img/gallery/slates-no-frills-electric-pickup-is-now-in-production/l-intro-1797941295.jpg,https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/,http://www.engadget.com/rss-full.xml,2026-12-22T12:11:26Z,0,Tech
+Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities,"Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.
+
+Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.
+
+&#34;Like previous models, Opus 5.6 and Sonnet 5.6",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg,https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html,https://feeds.feedburner.com/TheHackersNews,2026-12-22T12:01:04Z,2,Cybersecurity
+Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym,"Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg,https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html,https://feeds.feedburner.com/TheHackersNews,2026-12-22T12:00:00Z,8,Cybersecurity
+The smart home in 2026 was all talk,"Most mornings, when I say &#34;Alexa, make me a coffee grande,&#34; my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, &#34;I&#39;d love to, but I&#39;m fresh out of arms and a coffee maker,&#34; or shows me an AI-generated image of a coffee grinder. That&#39;s the […]",,https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk,https://www.theverge.com/rss/index.xml,2026-12-22T12:00:00Z,5,Tech
+US Charges Two Suspected ShinyHunters Hackers Held in France,"Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023.
+The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.
+",,https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/,https://www.securityweek.com/feed/,2026-12-22T11:52:33Z,4,Cybersecurity
+Ivanti shuts down ITSM cloud services after AI-driven cyberattack,Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...],,https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/,https://www.bleepingcomputer.com/feed/,2026-12-22T11:11:31Z,4,Cybersecurity
+Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense,"Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. 
+The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek.
+",,https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/,https://www.securityweek.com/feed/,2026-12-22T10:50:26Z,4,Cybersecurity
+Meta Muses can now talk to each other,"Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",,https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces,https://www.theverge.com/rss/index.xml,2026-12-22T10:41:22Z,0,Tech
+Apple patches MobileBackup zero-day flaw exploited in attacks,Apple has released security updates to fix a high-severity zero-day flaw exploited in &#34;extremely sophisticated&#34; targeted attacks against iOS devices. [...],,https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-22T10:05:05Z,13,Cybersecurity
+Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack,"The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.
+The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.
+",,https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/,https://www.securityweek.com/feed/,2026-12-22T09:44:41Z,4,Cybersecurity
+US charges ShinyHunters members of operating BreachForums hacker forum,The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...],,https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/,https://www.bleepingcomputer.com/feed/,2026-12-22T09:01:11Z,3,Cybersecurity
+OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access,"OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router&#39;s web interface run commands as root without logging in, the project said.
+
+The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.
+
+The default firewall blocks access to the web server from the internet, so with standard",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg,https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html,https://feeds.feedburner.com/TheHackersNews,2026-12-22T08:51:20Z,4,Cybersecurity
 U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies,"The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
 
 The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg,https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html,https://feeds.feedburner.com/TheHackersNews,2026-12-22T07:33:08Z,0,Cybersecurity
@@ -956,6 +1469,7 @@ Apple's iOS won't autocorrect certain words and phrases for you — here's why,A
 5 underrated Xbox Series X features you'll want to use,"The ability to play GTA6 may be your Xbox Series X&#39;s most important feature, but Microsoft&#39;s console has a few smaller tricks up its sleeve.",https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg,https://www.engadget.com/2345346/underrated-xbox-series-x-features/,http://www.engadget.com/rss-full.xml,2026-12-20T19:45:00Z,0,Tech
 3 cool AI features you can try on your Apple Watch,Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.,https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg,https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/,http://www.engadget.com/rss-full.xml,2026-12-20T19:30:00Z,6,Tech
 "Before you replace your Wi-Fi router, do this first","Don&#39;t replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.",https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg,https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/,http://www.engadget.com/rss-full.xml,2026-12-20T19:15:00Z,0,Tech
+Senate sends Trump bill to extend contentious foreign surveillance program through June,"Sen. Mike Lee let the bill come to a vote after talks with intelligence officials about limits on searches for Americans’ communications. He voted against the extension, which passed without a key requirement sought.",,https://www.defenseone.com/policy/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417945/,https://www.defenseone.com/rss/all/,2026-12-20T19:06:48Z,0,Defense
 How to hide your notification previews on Mac,"If you&#39;re sharing your screen, giving a presentation or simply working in public, you may not want every incoming iMessage to pop up for people to read.",https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg,https://www.engadget.com/2345364/hide-notification-previews-on-mac/,http://www.engadget.com/rss-full.xml,2026-12-20T19:00:00Z,1,Tech
 This common mistake could be eating gigabytes of your MacBook's storage,Clear up some space by checking a storage category you might&#39;ve overlooked.,https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg,https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/,http://www.engadget.com/rss-full.xml,2026-12-20T18:45:00Z,0,Tech
 Senate leaves Trump’s pick for national cyber director unconfirmed,Senators adjourned early Sunday without confirming Kirsten Davies to the National Cyber Director role. Confirmation next year may be trickier.,,https://www.defenseone.com/technology/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417944/,https://www.defenseone.com/rss/all/,2026-12-20T18:35:08Z,0,Defense
