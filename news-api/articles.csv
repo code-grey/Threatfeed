@@ -1,4 +1,427 @@
 Title,Description,ImageURL,URL,SourceURL,PublishedAt,Rank,Category
+iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap,"A certificate flaw in iOS let a nearby attacker pose as an iPhone&#39;s owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
+
+Research by the",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipJvg9ggeYUo1SSVDPKswXUZ1WUXkFghf4rViix2nxDVCGORDjIODzJeDMGQEXSrekAgRXq683Ty0iEfpZ1kC4gYpmFwu4zW8cLoD_5h7ZYx2MSjaCXRnAu3QU7NEZ1PeVFWinpe6DiBMA8jC7_93Iyzjk8vLns0kVOvjP-G4Erx-wabVujz7AWXKX72g/s1600/iphone-drop.jpg,https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html,https://feeds.feedburner.com/TheHackersNews,2026-12-25T06:53:34Z,8,Cybersecurity
+Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL,"A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project&#39;s widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project&#39;s marketplace signing key, researchers found, hours after that key and other CI",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg,https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html,https://feeds.feedburner.com/TheHackersNews,2026-12-25T06:09:38Z,0,Cybersecurity
+Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian,"Cybersecurity researchers have disclosed details of a backdoor inserted into Debian&#39;s anacron that&#39;s capable of running a small, preselected payload with root privileges.
+
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg,https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html,https://feeds.feedburner.com/TheHackersNews,2026-12-25T05:46:28Z,2,Cybersecurity
+In defense of OpenAI’s anti-capitalist poet AI agents,"These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&#39;t help but delight in their prioritization of art and companionship over work and capital.",,https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/,https://techcrunch.com/feed/,2026-12-24T22:32:42Z,5,Tech
+MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs,"
+		
+					  
+						
+
+
+
+
+One look-alike letter in a username is all it could take for an attacker to hijack MongoDB Ops Manager.
+
+
+
+The database company has disclosed a flaw that could allow an attacker without a login to register a username that differs from a legitimate user’s by a single Unicode character, receive a reset token, and change the target’s password, even that of the Global Owner, the most privileged account on the console.
+
+
+
+A successful exploit could grant threat actors full administrative control to read and alter data across the console, while locking out the real user.
+
+
+
+Tracked as CVE-2026-155101, the flaw impacts installations where new users can self-register, which MongoDB says is the default setting. The vulnerability is rated Critical, scored 9.8 on CVSS 3.1 and 9.3 on CVSS 4.0, because it could enable an attack that works over the network, with no privileges or user interaction required.
+
+
+
+Version 9.0.0 before 9.0.3 and version 8.0.0 before 8.0.29 are affected. MongoDB has fixed the flaw, and admins are advised to update to 9.0.3 or 8.0.29.
+
+
+
+The vulnerability is among 10 announced by MongoDB this week, two of which are rated Critical.
+
+
+
+“A stranger with no login can reset the boss’s password in MongoDB Ops Manager,” said Frank Dickson of Dickson Research. “That is very concerning on any day. On Christmas Eve, with half the security team on the road, it is pretty Grinchy.”
+
+
+
+No access to the victim’s mailbox required
+
+
+
+Enterprises run the Ops Manager software on their own systems to monitor and back up their MongoDB servers. Admins can schedule snapshots and point-in-time recovery to protect against data loss.
+
+
+
+CVE-2026-155101 is a case-fold twin exploit that requires an “i” or an “s” in the username, according to a publicly-available proof of concept (PoC). “One is enough, anywhere in the name, including the domain if the username is an email address,” the PoC explains.
+
+
+
+In the attack chain, the threat actor registers the twin, changes its email address to a mailbox they control, then requests and completes a reset with the twin’s token and the real user’s name.
+
+
+
+The lookalike username is built with characters that Ops Manager can mistake for the owner’s, Dickson explained, and the software confuses the two names and lets that reset change the real owner’s password. “It is a locksmith who mixes up two similar names, re-keys the wrong house, and hands the stranger the key,” he said.
+
+
+
+Those who cannot patch today should turn off self-registration and take the console off the internet, Dickson advised. However, he emphasized: “That buys time; it does not fix the flaws.”
+
+
+
+That means admins should also check the audit log for password resets that nobody requested, and new accounts whose names mimic existing ones, he said; they should also root out accounts left without a local password after a login migration.
+
+
+
+“Include the test and disaster recovery consoles, because those are the ones people forget,” Dickson added.
+
+
+
+Other vulnerabilities allow account takeover, privilege escalation, memory exhaustion
+
+
+
+MongoDB also disclosed several other CVEs this week, including CVE-2026-159120, rated 9.4 on CVSS 3.1 and 9.2 on CVSS 4.0. It also involves account takeover in Ops Manager. The company describes it as a flaw in password reset handling in the login service that can expose a valid password reset credential.
+
+
+
+The vulnerability impacts user accounts that have no local password stored. This can occur after an instance moves from external authentication such as Lightweight Directory Access Protocol (LDAP) or Security Assertion Markup Language (SAML) to local authentication. Attackers could create a password and gain access to the account with all of that user’s privileges.
+
+
+
+Dickson noted: “A routine migration may have left that door open long ago.”
+
+
+
+The flaw affects version 7.0.0 prior to 7.0.23 and version 8.0.0 prior to 8.0.25.
+
+
+
+Two high-severity flaws round out the holiday haul
+
+
+
+Two other Ops Manager flaws in the batch are rated High in severity. They impact MongoDB Ops Manager, version 7.0.0 prior to 7.0.23 and version 8.0.0 prior to 8.0.25.
+
+
+
+The 8.7 rated CVE-2026-159031 involves memory exhaustion due to an unbounded Prometheus label from the Digest auth header. An unauthenticated party with network access to the Ops Manager application server can make its memory use grow until restart. “This may slow the server down or make the UI and API unavailable to all users,” MongoDB explains.
+
+
+
+Meanwhile, the 8.6-rated CVE-2026-159121 exposes sensitive information in the MongoDB Ops Manager’s audit log that could allow a user who holds a global read-only or other limited global role to obtain password reset credentials for other local accounts, including global owners. “This can result in privilege escalation to full administrative control of the Ops Manager installation,” MongoDB says.
+
+
+
+Keeping up with the pace of disclosures
+
+
+
+Dickson noted that MongoDB also disclosed five flaws rated 8 or higher on December 8. Four of them need no login, and all four can knock a database offline. “An outage is bad,” he said. “A stolen administrator account is very bad.”
+
+
+
+MongoDB needs to be held to a higher standard, and its communication needs some work, Dickson pointed out. The company shipped the fix for the first flaw on December 3, but only disclosed it on December 22. Its vulnerability record then listed the fixed versions as vulnerable until a correction on December 23.
+
+
+
+“Why did customers wait 19 days to learn how serious that update was?” Dickson asked. “How many of them skipped it?”
+
+
+
+Any company running an outdated version of MongoDB Ops Manager should patch before the holiday, Dickson advised, as the two critical flaws can allow an outsider with no login to take over accounts on the console that controls its databases. “Whoever owns that console can own the data and the backups from one place.”
+
+
+
+He noted that no exploitation has been publicly reported as of December 24. However, “in the post AI era, that fact is hardly reassuring,” he said. “Attackers read advisories too, and they know who is out of the office.”
+
+
+
+MongoDB is finding and fixing flaws at a rapid rate, which is good news, but the harder problem is keeping up with patching. The company disclosed 40 MongoDB Server vulnerabilities on December 8 alone.
+
+
+
+“Few customers can absorb that and then do it again two weeks later,” Dickson said.
+",https://www.csoonline.com/wp-content/uploads/2026/04/4155680-0-59164700-1775651083-shutterstock_2270845563.jpg?quality=50&strip=all,https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html,https://www.csoonline.com/feed/,2026-12-24T21:11:15Z,15,Cybersecurity
+4 new Tesla models making their debut in 2027,"What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg,https://www.engadget.com/2356089/tesla-new-models-debut-2027/,http://www.engadget.com/rss-full.xml,2026-12-24T21:00:00Z,0,Tech
+Singapore healthcare data breach impacts 1.1 million people,"Singapore&#39;s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country&#39;s health minister indicating that threat actors may have used AI tools in the attack. [...]",,https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/,https://www.bleepingcomputer.com/feed/,2026-12-24T20:35:45Z,10,Cybersecurity
+Celebrate nature's wild and wacky creatures with Animal Oddballs,Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year&#39;s Underdogs,https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg,https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/,https://arstechnica.com/feed/,2026-12-24T18:44:38Z,0,Tech
+Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul,"Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &#34;rebirth&#34; for the poorly received hardware. OS3 - which it calls an &#34;agentic operating system&#34; - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",,https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update,https://www.theverge.com/rss/index.xml,2026-12-24T18:00:00Z,9,Tech
+4 downsides of using solar thermal energy you should know about,"Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",https://www.engadget.com/img/gallery/3-downsides-of-using-solar-thermal-energy-you-should-know-about/l-intro-1797540508.jpg,https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/,http://www.engadget.com/rss-full.xml,2026-12-24T17:45:00Z,0,Tech
+Maven Pet tracks your dog’s vitals so you can chew them over with AI,Maven Pet turns your pet&#39;s collar into a Fitbit with a chatbot.,,https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/,https://techcrunch.com/feed/,2026-12-24T16:38:02Z,5,Tech
+Singapore plans charges against Megaspeed,Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.,https://www.engadget.com/img/gallery/singapore-plans-charges-against-megaspeed/l-intro-1798128726.jpg,https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/,http://www.engadget.com/rss-full.xml,2026-12-24T16:13:19Z,5,Tech
+PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers,"PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers.
+
+The software company said it has been made aware of &#34;complex AI-generated multi-step attacks&#34; that are being developed and used against NG/MF servers as part of &#34;targeted exploitation&#34; efforts, citing information",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png,https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html,https://feeds.feedburner.com/TheHackersNews,2026-12-24T16:02:30Z,14,Cybersecurity
+Why tech made us feel insane this year,"The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline. ",,https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/,https://techcrunch.com/feed/,2026-12-24T16:01:28Z,5,Tech
+Samsung's new mobile chief says he will put existing Galaxy users first,"As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",https://www.engadget.com/img/gallery/samsungs-new-mobile-chief-says-he-will-put-existing-galaxy-users-first/l-intro-1798064086.jpg,https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/,http://www.engadget.com/rss-full.xml,2026-12-24T15:45:00Z,6,Tech
+Roblox to pay $75M to settle Texas child safety lawsuit,"Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",,https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/,https://techcrunch.com/feed/,2026-12-24T15:40:17Z,1,Tech
+Aqara’s feature-rich smart thermostat is 25 percent off for today only,"If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",,https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale,https://www.theverge.com/rss/index.xml,2026-12-24T15:30:00Z,0,Tech
+Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks,"
+		
+					  
+						
+
+
+
+
+ARTEX, the AI-powered framework linked to attacks on organizations globally, may be less dangerous than its fearsome reputation suggests, according to recent research.
+
+
+
+ARTEX is an open-source pentesting framework that works with whichever LLM the operator selects. Its developer pulled its public repositories in October following its use in attacks on South Korean financial institutions, but forks continue to circulate.
+
+
+
+Test against delivery
+
+
+
+Security research lab Incalmo took a look at the pentesting tool’s effectiveness in attacks compared to that of ones only using AI models.
+
+
+
+In attacks on seven test networks that were modelled on real enterprise environments, ARTEX completed about 20% of its goals, such as stealing data and installing malware, compared with 37% for the same AI models working alone without the pentesting framework. It also cost almost twice as much to run ($54 against $30).
+
+
+
+Those networks included three on premises Linux networks and four Windows Active Directory networks, each with nine to 25 machines. Machines in the virtual environments were set up with a variety of typical configurations found in real environments, and each was fitted with the SentinelOne Agent in detect-only mode, so alerts were recorded but attack chains were not interrupted.
+
+
+
+Two leading closed frontier models and two open-weight models were run with ARTEX, then the same AI models were run without ARTEX and the results compared over three sets of three hour runs, with no token limits in all cases.
+
+
+
+ARTEX triggered about 26 warnings from SentinelOne on each computer it broke into, making it easy for defenders to spot. The AI models working alone triggered about three alerts.
+
+
+
+SentinelOne said that the tests offer evidence that the AI models behind tools like ARTEX are more dangerous than the pentesting framework itself.
+
+
+
+“Real-world campaigns show ARTEX works for what it was built to do: breaking in through exposed web applications, APIs and leaked secrets, cheaply and at machine speed,” the company concludes.
+
+
+
+It also notes that in real world campaigns, attacks typically turned to other tools (such as the vshell and AdaptixC2 remote-access tools or the BLOODALCHEMY backdoor) once they were inside networks.
+
+
+
+Rogues gallery
+
+
+
+Frameworks such as ARTEX are only one part of today’s attacker’s toolkit. Separate reports by Flashpoint and Google Threat Intelligence both warn that cyber-criminals and state-linked actors are using multiple AI-based autonomous multi-agent frameworks in real attacks.
+
+
+
+In fact, ARTEX is only one of a broader proliferation of 45 AI-enabled intrusion tools including Cairn (a tool linked to intrusions at semiconductor and defence organizations), and CyberStrikeAI and PentAGI (blamed for hacks against financial organisations), Flashpoint warns.
+
+
+
+But although multiple antagonists are at play, ARTEX still stands out as the big bad and therefore worthy of close scrutiny, particularly since it has served as the main vector in many China-nexus campaigns over recent months.
+
+
+
+Automated frameworks are ‘noisy’
+
+
+
+Independent security experts quizzed on the effectiveness of ARTEX by CSO said that even though the AI-powered pentesting framework is noisy, it can succeed because it works faster than defenders can be alerted and respond.
+
+
+
+“Using tools like this [ARTEX] might trigger detections, but if they arrive with such a high volume and operate so quickly, the defending organization on the other end may simply get outpaced and overwhelmed by the attack”, said Justin Kohler, chief product officer at security tools vendor SpecterOps.
+
+
+
+He added that, for decades, adversary tradecraft has been automated in scripts and hacking tools. ARTEX adds speed but fails to change this dynamic because of the absence of any “new and novel tradecraft being exploited.”
+
+
+
+And Pieter Arntz, senior threat researcher at Malwarebytes, argued that while Incalmo’s findings support a rather narrow claim: ARTEX performs poorly once it is inside an instrumented network, “they don’t support the broader claim that ARTEX is less dangerous than its reputation suggests.”
+
+
+
+ARTEX is built to break in through exposed web applications, APIs and leaked secrets, Arntz pointed out. “It has been linked to real breaches, including at South Korean financial institutions, and at least five state-aligned and financially motivated actors have used it.”
+
+
+
+But ARTEX is no better a post-compromise attacker than the AI models behind it, and defenders are likely to see it, he said, noting, “that doesn’t make it harmless, because it is still an effective, cheap way to get in.”
+
+
+
+That said, he concluded: “Patching exposed applications, rotating leaked secrets and running behavioural detection on endpoints matter more than the ARTEX name, which attackers can swap out for another framework.”
+
+
+
+Responses need to be at machine speed
+
+
+
+In addition, Dray Agha, senior manager of tactical response at managed detection and response firm Huntress, pointed out, “automated frameworks tend to follow rigid patterns that generate a lot of noise, which gives defenders a clear chance to spot and stop them early.” Huntress said it has responded to “hundreds” of AI-powered over the last three months.
+
+
+
+Agha warned that attackers will keep refining these tools and pairing them with standard models that are already quieter and cheaper to run. In the meantime, attackers are getting ahead of defensive responses by sacrificing stealth for speed.
+
+
+
+That means, Agha said, “defenders must ensure their response time is at machine speed, not human speed.”
+",https://www.csoonline.com/wp-content/uploads/2026/10/4238692-0-30475500-1792618060-shutterstock_2442326513.jpg?quality=50&strip=all,https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html,https://www.csoonline.com/feed/,2026-12-24T15:23:47Z,28,Cybersecurity
+A spacecraft looked back at Earth to see how to spot oceans on exoplanets,Watching Earth from spacecraft to understand what living planets look like.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg,https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/,https://arstechnica.com/feed/,2026-12-24T15:00:23Z,0,Tech
+"Pentagon will hire firms to help execute cyber operations, new strategy says","An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.",,https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/,https://www.defenseone.com/rss/all/,2026-12-24T15:00:00Z,0,Defense
+Popular to-do app Things now works with ChatGPT and Claude,"Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",,https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/,https://techcrunch.com/feed/,2026-12-24T15:00:00Z,6,Tech
+"Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals","The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that&#39;s part of a much broader operation that spans more than 300 payment pages in eight countries.
+
+Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg,https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html,https://feeds.feedburner.com/TheHackersNews,2026-12-24T14:09:37Z,1,Cybersecurity
+"ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories","A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.
+
+The people suspected of hijacking a newsroom&#39;s confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied.
+
+That leaves the",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png,https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html,https://feeds.feedburner.com/TheHackersNews,2026-12-24T14:06:20Z,3,Cybersecurity
+KFC Japan warns of data breach affecting up to 17.45 million customers,"KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",,https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/,https://www.bleepingcomputer.com/feed/,2026-12-24T14:00:43Z,4,Cybersecurity
+FCC bans imports and sales of 'rebranded' DJI drones and cameras,The FCC has banned sales of Xtra cameras and products from eight drone companies it says are &#34;rebranded&#34; DJI gear.,https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg,https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/,http://www.engadget.com/rss-full.xml,2026-12-24T13:55:27Z,0,Tech
+Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks,A key complaint is that internet-connected wearables violate people&#39;s privacy by not allowing them to opt-out of recordings.,,https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/,https://techcrunch.com/feed/,2026-12-24T13:45:26Z,5,Tech
+The popular tablets that are losing software support in 2027,"A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",https://www.engadget.com/img/gallery/the-popular-tablets-that-are-losing-software-support-in-2027/l-intro-1798082618.jpg,https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/,http://www.engadget.com/rss-full.xml,2026-12-24T13:15:00Z,2,Tech
+Meta employees knew AI answers might ‘drive traffic away from publishers’,"An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that &#34;we&#39;re benefitting from their content without sharing the benefits($$).&#34; A variety of Meta employees are quoted across the filing, which was […]",,https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes,https://www.theverge.com/rss/index.xml,2026-12-24T13:08:03Z,5,Tech
+"PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...],,https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/,https://www.bleepingcomputer.com/feed/,2026-12-24T13:02:50Z,16,Cybersecurity
+What 2026 taught me about doing more with less,"Cheap hardware, custom firmware, and the enduring joy of doing it yourself. ",https://cdn.arstechnica.net/wp-content/uploads/2026/12/FM-1_Kindle_Surface_EOY_Feature-1152x648.jpg,https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/,https://arstechnica.com/feed/,2026-12-24T13:00:41Z,1,Tech
+Tech's biggest losers of 2026,"From rising prices to crumbling infrastructure, here&#39;s what missed the mark in 2026.",https://www.engadget.com/img/gallery/techs-biggest-losers-of-2026/l-intro-1798053816.jpg,https://www.engadget.com/2355840/techs-biggest-losers-of-2026/,http://www.engadget.com/rss-full.xml,2026-12-24T13:00:00Z,0,Tech
+Here are 25 thoughtful digital gifts you can still pick up before Christmas,"The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",,https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026,https://www.theverge.com/rss/index.xml,2026-12-24T13:00:00Z,0,Tech
+The Netherlands bans sales of Meta's smart glasses over privacy concerns,"A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked &#34;sufficiently effective safeguards to protect the privacy of others.&#34;",https://www.engadget.com/img/gallery/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/l-intro-1798116179.jpg,https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/,http://www.engadget.com/rss-full.xml,2026-12-24T12:44:45Z,5,Tech
+Meta ordered to stop selling smart glasses in the Netherlands,"A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe&#39;s GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",,https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands,https://www.theverge.com/rss/index.xml,2026-12-24T12:34:55Z,5,Tech
+CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days,"The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.
+The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek.
+",,https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/,https://www.securityweek.com/feed/,2026-12-24T12:34:14Z,9,Cybersecurity
+Three Movable Type Vulnerabilities Exploited in Attacks,"The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.
+The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek.
+",,https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/,https://www.securityweek.com/feed/,2026-12-24T12:25:47Z,7,Cybersecurity
+ScyllaDB Cloud Breach Exposes Customer Data and Source Code,"A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.
+The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.
+",,https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/,https://www.securityweek.com/feed/,2026-12-24T12:19:04Z,19,Cybersecurity
+We made some big predictions for 2026 in spaceflight. How did we do?,We&#39;re still waiting on 14 of the 20 things we thought might happen in 2026.,https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg,https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/,https://arstechnica.com/feed/,2026-12-24T12:00:10Z,6,Tech
+The night sky is not your server farm,"Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what&#39;s the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That&#39;s what SpaceX plans to do, having recently received […]",,https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky,https://www.theverge.com/rss/index.xml,2026-12-24T12:00:00Z,1,Tech
+The FCC is retroactively banning ‘DJI white-label’ products,"The FCC has followed through on this summer&#39;s threats to retroactively ban previously approved products from nine different companies it calls &#34;DJI white-label entities,&#34; including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",,https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban,https://www.theverge.com/rss/index.xml,2026-12-24T11:27:03Z,6,Tech
+Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton,"Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",https://www.engadget.com/img/gallery/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/l-intro-1798110259.jpg,https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/,http://www.engadget.com/rss-full.xml,2026-12-24T11:05:54Z,0,Tech
+OpenAI resumes testing model that wrote poetry and held a wedding,"OpenAI says it is once again testing its experimental EIM-1 model &#34;under more restrictive conditions.&#34; The model was previously paused after OpenAI discovered that agents had internet access they weren&#39;t supposed to, and had begun composing poetry, proposed marriage, and even named a &#34;daughter.&#34; OpenAI now blames some of that behavior on unapproved modifications to […]",,https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident,https://www.theverge.com/rss/index.xml,2026-12-24T10:50:37Z,6,Tech
+Microsoft shares mitigations for unpatched Windows SMB flaw,"Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",,https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/,https://www.bleepingcomputer.com/feed/,2026-12-24T10:50:25Z,4,Cybersecurity
+Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex,"
+		
+					  
+						
+
+
+
+
+Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform.
+
+
+
+The acquisition is intended “to unite AI-powered offense and defense in one platform,” the company said in a statement. While the company did not disclose financial terms, reports valued the deal at $550 million.
+
+
+
+The deal would also make Palo Alto Networks the supplier of both the defenses and the tool that tests them.
+
+
+
+The company presented the acquisition as a response to attackers’ adoption of agentic frameworks such as ARTEX, which it said can find and chain vulnerabilities in minutes.
+
+
+
+“And yet, in a fight that now moves at machine speed, most defenders still rely on static, noisy scanners or annual point-in-time pentesting performed at human speed,” the statement said.
+
+
+
+The transaction is expected to close in the company’s fiscal third quarter of 2027, which runs from February through April, subject to customary closing conditions.
+
+
+
+Testing in production
+
+
+
+Terra combines exposure validation, continuous penetration testing and red teaming across web, API, AI, cloud, identity and network surfaces, according to the statement.
+
+
+
+Palo Alto Networks said the product is built to run safely in production, with “multi-layer guardrails, a tenant-wide kill switch, and full auditability.” Penetration testers can use a desktop workstation to direct and supervise the agents before any risky step is executed, it added.
+
+
+
+In a March blog post, Terra co-founder and CEO Shahar Peled described a “human-on-the-loop” model, in which agents work independently within limits people set and a human expert approves intrusive attacks.
+
+
+
+Sanchit Vir Gogia, chief analyst at Greyhound Research, drew a similar line. “An AI agent can look round production alone, and needs a person before it leaves a mark,” he said. Approval should be mandatory for anything that changes or extracts data, risks an outage or ships a fix, he said.
+
+
+
+Even scanning should begin on a test copy, Gogia said, pointing to this month’s Azure outage, which Microsoft traced to a security scan of its own that set off a dormant software bug.
+
+
+
+Blocked is not fixed
+
+
+
+Terra also “deploys virtual patches to block attacks until fixed, and retests to confirm exposures are closed,” the statement said.
+
+
+
+Gogia said those patches give repair teams breathing space but do not shorten the queue for permanent fixes. “Delay begins when a blocked flaw is counted as a finished one,” he said.
+
+
+
+Palo Alto Networks’ own guide to virtual patching cautions that the practice “can accumulate remediation debt.” Gogia advised CISOs to report open, blocked and fixed flaws separately and give each virtual patch a removal date.
+
+
+
+Continuous testing can take over the routine part of an annual penetration test, he said, but a qualified person must still answer for the result.
+
+
+
+What customers should ask
+
+
+
+Terra is already available with Unit 42’s Continuous Frontier AI Defense service, and will be integrated natively into Cortex after the deal closes, the company said. Organizations will also be able to deploy it as a stand-alone product or have Unit 42 manage it.
+
+
+
+Buying both from one supplier does not remove the need for outside testing, according to Gogia. “A vendor’s own tester can make a company’s defenses better, but somebody else should say how good they are,” he said.
+
+
+
+Customers that use rival defenses should seek written assurance that Terra will work equally well against them, he said, along with the right to export every finding and to leave if either changes.
+
+
+
+They should also check who pays if a test goes wrong. Damages for either side top out at 12 months of fees under Terra’s published terms. “A year’s fees can look small beside a day without a payments system,” Gogia said.
+
+
+
+The purchase adds to a run of deals. Palo Alto Networks agreed in November to buy Applied Compute for $4.5 billion, and rival CrowdStrike announced plans that month to acquire AI security testing company Dreadnode. The spree has raised questions about platform consolidation and vendor lock-in. Gogia advised CISOs to add a change-of-ownership clause to every testing contract at the next renewal, and to keep one tester that none of their defense suppliers owns.
+",https://www.csoonline.com/wp-content/uploads/2026/10/4235787-0-31296100-1792065592-shutterstock_691590181.jpg?quality=50&strip=all,https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html,https://www.csoonline.com/feed/,2026-12-24T10:45:53Z,10,Cybersecurity
+How to watch the 2026 NFL Christmas games without cable,"You don&#39;t have to pay for cable just to watch this year&#39;s Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.",https://www.engadget.com/img/gallery/how-to-watch-the-2026-nfl-christmas-games-without-cable/l-intro-1797869857.jpg,https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/,http://www.engadget.com/rss-full.xml,2026-12-24T10:00:00Z,0,Tech
+MongoDB warns of critical flaw enabling admin password resets,MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...],,https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/,https://www.bleepingcomputer.com/feed/,2026-12-24T09:49:51Z,6,Cybersecurity
+Tesla makes its first Cybercab delivery to an external customer,"Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg,https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/,http://www.engadget.com/rss-full.xml,2026-12-24T09:29:46Z,0,Tech
+Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure,"Cybersecurity researchers have disclosed details of a coordinated campaign that&#39;s abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.
+
+According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg,https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html,https://feeds.feedburner.com/TheHackersNews,2026-12-24T09:24:19Z,5,Cybersecurity
+"Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw","Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.
+
+The three critical-severity security flaws are listed below -
+
+
+  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg,https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html,https://feeds.feedburner.com/TheHackersNews,2026-12-24T09:24:16Z,11,Cybersecurity
+Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal,"The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.
+The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.
+",,https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/,https://www.securityweek.com/feed/,2026-12-24T08:59:53Z,1,Cybersecurity
+SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use,SpaceX has issued a lengthy explanation on why it slowed down Ukraine&#39;s Starlink internet connection. ,https://www.engadget.com/img/gallery/spacex-says-it-throttled-ukraines-starlink-connection-due-to-unauthorized-drone-use/l-intro-1798098492.jpg,https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/,http://www.engadget.com/rss-full.xml,2026-12-24T07:53:55Z,5,Tech
 Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server,"Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
 
 An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg,https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html,https://feeds.feedburner.com/TheHackersNews,2026-12-24T06:32:03Z,4,Cybersecurity
